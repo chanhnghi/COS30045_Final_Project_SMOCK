@@ -1,0 +1,48 @@
+[
+  {
+    "file": "assets/pedestriancrossingaustralia.jpg",
+    "media": "image",
+    "ref": "openverse:8ced6eae-4941-469b-88c2-dce4e001a538",
+    "title": "Pedestriancrossingaustralia",
+    "creator": "The original uploader was DO'Neil at English Wikipedia.",
+    "creatorUrl": "https://en.wikipedia.org/wiki/User:DO%27Neil",
+    "date": null,
+    "license": "CC BY-SA 3.0",
+    "licenseCode": "by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "creditRequired": true,
+    "page": "https://commons.wikimedia.org/w/index.php?curid=17734826",
+    "via": "Wikimedia Commons",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pedestriancrossingaustralia.JPG/1920px-Pedestriancrossingaustralia.JPG",
+    "width": 1920,
+    "height": 1440,
+    "bytes": 540454,
+    "credit": "\"Pedestriancrossingaustralia\" by The original uploader was DO'Neil at English Wikipedia., CC BY-SA 3.0, via Wikimedia Commons",
+    "notes": [
+      "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+    ],
+    "saved": "2026-11-28T03:23:47.350Z"
+  },
+  {
+    "file": "assets/road-train-on-the-stuart-highway.jpg",
+    "media": "image",
+    "ref": "commons:4387274",
+    "title": "Road train on the Stuart Highway",
+    "creator": "Stephan",
+    "creatorUrl": null,
+    "date": "2008-05-02",
+    "license": "CC BY 2.0",
+    "licenseCode": "by",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "creditRequired": true,
+    "page": "https://commons.wikimedia.org/wiki/File:Road_train_on_the_Stuart_Highway.jpg",
+    "via": "Wikimedia Commons",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Road_train_on_the_Stuart_Highway.jpg",
+    "width": 1024,
+    "height": 768,
+    "bytes": 136371,
+    "credit": "\"Road train on the Stuart Highway\" by Stephan, CC BY 2.0, via Wikimedia Commons",
+    "notes": [],
+    "saved": "2026-11-28T03:23:53.479Z"
+  }
+]

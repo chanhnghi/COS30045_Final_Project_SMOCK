@@ -1,0 +1,1132 @@
+year,road_user,age_group,area,hospitalisations,bed_days,died_bed_days,count_of_cases,died_cases
+2011,Car driver,17-25,Major Cities,1776,5638,8,1783,7
+2011,Car driver,17-25,Regional,994,4433,34,1004,10
+2011,Car driver,17-25,Remote,88,285,2,90,2
+2011,Car driver,26-39,Major Cities,1861,6295,49,1866,5
+2011,Car driver,26-39,Regional,819,3580,40,822,3
+2011,Car driver,26-39,Remote,75,417,0,75,0
+2011,Car driver,40-64,Major Cities,2271,8339,7,2275,4
+2011,Car driver,40-64,Regional,1099,5926,49,1111,12
+2011,Car driver,40-64,Remote,75,478,1,76,1
+2011,Car driver,65-74,Major Cities,513,3336,31,519,6
+2011,Car driver,65-74,Regional,279,1838,45,283,4
+2011,Car driver,65-74,Remote,16,105,0,16,0
+2011,Car driver,75+,Major Cities,589,3575,112,603,14
+2011,Car driver,75+,Regional,285,2517,51,293,8
+2011,Car driver,75+,Remote,6,110,0,6,0
+2011,Car driver,8-16,Major Cities,32,196,6,34,2
+2011,Car driver,8-16,Regional,30,146,0,30,0
+2011,Car driver,8-16,Remote,11,46,0,11,0
+2011,Car passenger,0-7,Major Cities,140,640,3,143,3
+2011,Car passenger,0-7,Regional,119,307,2,121,2
+2011,Car passenger,0-7,Remote,13,81,0,13,0
+2011,Car passenger,17-25,Major Cities,843,2753,10,846,3
+2011,Car passenger,17-25,Regional,471,1956,7,477,6
+2011,Car passenger,17-25,Remote,72,294,0,72,0
+2011,Car passenger,26-39,Major Cities,537,1990,0,537,0
+2011,Car passenger,26-39,Regional,222,1376,3,223,1
+2011,Car passenger,26-39,Remote,43,342,0,43,0
+2011,Car passenger,40-64,Major Cities,604,2658,3,607,3
+2011,Car passenger,40-64,Regional,289,1405,18,291,2
+2011,Car passenger,40-64,Remote,43,312,0,43,0
+2011,Car passenger,65-74,Major Cities,216,972,12,217,1
+2011,Car passenger,65-74,Regional,85,562,15,85,0
+2011,Car passenger,65-74,Remote,4,6,0,4,0
+2011,Car passenger,75+,Major Cities,260,1779,45,269,9
+2011,Car passenger,75+,Regional,103,1002,18,107,4
+2011,Car passenger,75+,Remote,4,14,0,4,0
+2011,Car passenger,8-16,Major Cities,334,1026,19,337,3
+2011,Car passenger,8-16,Regional,250,1498,10,254,4
+2011,Car passenger,8-16,Remote,43,339,1,44,1
+2011,Motorcyclist,0-7,Major Cities,10,14,0,10,0
+2011,Motorcyclist,0-7,Regional,15,18,0,15,0
+2011,Motorcyclist,0-7,Remote,2,5,0,2,0
+2011,Motorcyclist,17-25,Major Cities,1183,5027,21,1187,4
+2011,Motorcyclist,17-25,Regional,722,3099,9,724,2
+2011,Motorcyclist,17-25,Remote,105,454,0,105,0
+2011,Motorcyclist,26-39,Major Cities,1411,6660,32,1419,8
+2011,Motorcyclist,26-39,Regional,660,3218,3,663,3
+2011,Motorcyclist,26-39,Remote,77,385,0,77,0
+2011,Motorcyclist,40-64,Major Cities,1600,9594,16,1610,10
+2011,Motorcyclist,40-64,Regional,946,5477,39,950,4
+2011,Motorcyclist,40-64,Remote,85,347,0,85,0
+2011,Motorcyclist,65-74,Major Cities,88,834,0,88,0
+2011,Motorcyclist,65-74,Regional,64,462,17,65,1
+2011,Motorcyclist,65-74,Remote,7,54,0,7,0
+2011,Motorcyclist,75+,Major Cities,31,387,0,31,0
+2011,Motorcyclist,75+,Regional,11,59,28,11,0
+2011,Motorcyclist,8-16,Major Cities,173,554,1,174,1
+2011,Motorcyclist,8-16,Regional,255,629,1,256,1
+2011,Motorcyclist,8-16,Remote,42,100,0,42,0
+2011,Pedal cyclist,0-7,Major Cities,124,178,0,124,0
+2011,Pedal cyclist,0-7,Regional,65,132,0,65,0
+2011,Pedal cyclist,0-7,Remote,13,36,0,13,0
+2011,Pedal cyclist,17-25,Major Cities,477,1198,0,477,0
+2011,Pedal cyclist,17-25,Regional,158,420,0,158,0
+2011,Pedal cyclist,17-25,Remote,12,18,0,12,0
+2011,Pedal cyclist,26-39,Major Cities,1066,2690,0,1066,0
+2011,Pedal cyclist,26-39,Regional,199,573,1,200,1
+2011,Pedal cyclist,26-39,Remote,21,132,0,21,0
+2011,Pedal cyclist,40-64,Major Cities,1592,4978,32,1600,8
+2011,Pedal cyclist,40-64,Regional,385,1370,1,386,1
+2011,Pedal cyclist,40-64,Remote,17,96,0,17,0
+2011,Pedal cyclist,65-74,Major Cities,166,808,17,168,2
+2011,Pedal cyclist,65-74,Regional,71,279,1,71,0
+2011,Pedal cyclist,65-74,Remote,2,23,18,3,1
+2011,Pedal cyclist,75+,Major Cities,62,471,17,65,3
+2011,Pedal cyclist,75+,Regional,24,130,0,24,0
+2011,Pedal cyclist,8-16,Major Cities,532,964,0,532,0
+2011,Pedal cyclist,8-16,Regional,306,557,2,306,0
+2011,Pedal cyclist,8-16,Remote,22,50,0,22,0
+2011,Pedestrian,0-7,Major Cities,110,542,2,112,2
+2011,Pedestrian,0-7,Regional,46,153,0,46,0
+2011,Pedestrian,0-7,Remote,7,17,1,8,1
+2011,Pedestrian,17-25,Major Cities,395,2016,18,400,5
+2011,Pedestrian,17-25,Regional,104,511,2,105,1
+2011,Pedestrian,17-25,Remote,14,101,0,14,0
+2011,Pedestrian,26-39,Major Cities,353,2574,6,357,4
+2011,Pedestrian,26-39,Regional,69,455,2,71,2
+2011,Pedestrian,26-39,Remote,23,159,0,23,0
+2011,Pedestrian,40-64,Major Cities,439,3524,64,451,12
+2011,Pedestrian,40-64,Regional,148,1343,3,151,3
+2011,Pedestrian,40-64,Remote,27,252,0,27,0
+2011,Pedestrian,65-74,Major Cities,182,1653,29,185,3
+2011,Pedestrian,65-74,Regional,43,677,1,44,1
+2011,Pedestrian,65-74,Remote,3,74,0,3,0
+2011,Pedestrian,75+,Major Cities,286,3473,120,310,24
+2011,Pedestrian,75+,Regional,67,731,23,69,2
+2011,Pedestrian,75+,Remote,2,54,0,2,0
+2011,Pedestrian,8-16,Major Cities,274,1841,0,274,0
+2011,Pedestrian,8-16,Regional,93,446,9,94,1
+2011,Pedestrian,8-16,Remote,4,20,0,4,0
+2012,Car driver,0-7,Major Cities,2,7,0,2,0
+2012,Car driver,17-25,Major Cities,1639,5065,9,1645,6
+2012,Car driver,17-25,Regional,1029,4129,42,1036,7
+2012,Car driver,17-25,Remote,89,653,8,90,1
+2012,Car driver,26-39,Major Cities,1745,5402,11,1753,8
+2012,Car driver,26-39,Regional,840,4341,28,847,7
+2012,Car driver,26-39,Remote,97,443,0,97,0
+2012,Car driver,40-64,Major Cities,2181,8738,16,2187,6
+2012,Car driver,40-64,Regional,1080,5616,49,1090,10
+2012,Car driver,40-64,Remote,106,644,1,107,1
+2012,Car driver,65-74,Major Cities,518,2506,26,522,4
+2012,Car driver,65-74,Regional,297,2215,13,299,2
+2012,Car driver,65-74,Remote,23,78,0,23,0
+2012,Car driver,75+,Major Cities,651,4371,144,672,21
+2012,Car driver,75+,Regional,274,2360,41,279,5
+2012,Car driver,75+,Remote,12,213,12,12,0
+2012,Car driver,8-16,Major Cities,26,80,0,26,0
+2012,Car driver,8-16,Regional,25,70,0,25,0
+2012,Car driver,8-16,Remote,7,56,0,7,0
+2012,Car passenger,0-7,Major Cities,167,857,1,167,0
+2012,Car passenger,0-7,Regional,115,623,1,116,1
+2012,Car passenger,0-7,Remote,21,91,6,21,0
+2012,Car passenger,17-25,Major Cities,767,2538,14,773,6
+2012,Car passenger,17-25,Regional,473,2275,8,477,4
+2012,Car passenger,17-25,Remote,64,264,0,64,0
+2012,Car passenger,26-39,Major Cities,517,1876,1,518,1
+2012,Car passenger,26-39,Regional,225,1052,3,228,3
+2012,Car passenger,26-39,Remote,82,419,0,82,0
+2012,Car passenger,40-64,Major Cities,566,2182,33,568,2
+2012,Car passenger,40-64,Regional,255,1420,8,257,2
+2012,Car passenger,40-64,Remote,52,236,3,53,1
+2012,Car passenger,65-74,Major Cities,184,791,16,188,4
+2012,Car passenger,65-74,Regional,88,652,18,89,1
+2012,Car passenger,65-74,Remote,7,53,0,7,0
+2012,Car passenger,75+,Major Cities,299,1745,25,307,8
+2012,Car passenger,75+,Regional,99,817,26,104,5
+2012,Car passenger,75+,Remote,4,9,0,4,0
+2012,Car passenger,8-16,Major Cities,322,981,1,323,1
+2012,Car passenger,8-16,Regional,201,601,3,204,3
+2012,Car passenger,8-16,Remote,41,190,0,41,0
+2012,Motorcyclist,0-7,Major Cities,17,27,0,17,0
+2012,Motorcyclist,0-7,Regional,27,47,0,27,0
+2012,Motorcyclist,0-7,Remote,3,3,0,3,0
+2012,Motorcyclist,17-25,Major Cities,1233,5320,16,1243,10
+2012,Motorcyclist,17-25,Regional,717,2664,3,720,3
+2012,Motorcyclist,17-25,Remote,97,379,0,97,0
+2012,Motorcyclist,26-39,Major Cities,1463,6931,31,1472,9
+2012,Motorcyclist,26-39,Regional,650,3091,31,652,2
+2012,Motorcyclist,26-39,Remote,91,376,0,91,0
+2012,Motorcyclist,40-64,Major Cities,1706,9674,10,1711,5
+2012,Motorcyclist,40-64,Regional,879,5055,49,890,11
+2012,Motorcyclist,40-64,Remote,79,347,2,81,2
+2012,Motorcyclist,65-74,Major Cities,81,503,0,81,0
+2012,Motorcyclist,65-74,Regional,78,685,5,78,0
+2012,Motorcyclist,65-74,Remote,3,8,0,3,0
+2012,Motorcyclist,75+,Major Cities,21,140,0,21,0
+2012,Motorcyclist,75+,Regional,18,114,0,18,0
+2012,Motorcyclist,75+,Remote,2,62,0,2,0
+2012,Motorcyclist,8-16,Major Cities,181,1092,0,181,0
+2012,Motorcyclist,8-16,Regional,256,684,0,256,0
+2012,Motorcyclist,8-16,Remote,41,112,0,41,0
+2012,Pedal cyclist,0-7,Major Cities,116,246,0,116,0
+2012,Pedal cyclist,0-7,Regional,76,165,0,76,0
+2012,Pedal cyclist,0-7,Remote,9,28,0,9,0
+2012,Pedal cyclist,17-25,Major Cities,538,1204,0,538,0
+2012,Pedal cyclist,17-25,Regional,156,263,0,156,0
+2012,Pedal cyclist,17-25,Remote,10,19,0,10,0
+2012,Pedal cyclist,26-39,Major Cities,1082,2467,9,1083,1
+2012,Pedal cyclist,26-39,Regional,197,437,0,197,0
+2012,Pedal cyclist,26-39,Remote,14,33,0,14,0
+2012,Pedal cyclist,40-64,Major Cities,1672,5361,4,1674,2
+2012,Pedal cyclist,40-64,Regional,436,1447,20,439,3
+2012,Pedal cyclist,40-64,Remote,25,66,0,25,0
+2012,Pedal cyclist,65-74,Major Cities,198,774,1,199,1
+2012,Pedal cyclist,65-74,Regional,78,661,0,78,0
+2012,Pedal cyclist,65-74,Remote,5,8,0,5,0
+2012,Pedal cyclist,75+,Major Cities,61,303,1,62,1
+2012,Pedal cyclist,75+,Regional,42,313,5,43,1
+2012,Pedal cyclist,75+,Remote,1,12,0,1,0
+2012,Pedal cyclist,8-16,Major Cities,513,1088,0,513,0
+2012,Pedal cyclist,8-16,Regional,287,571,0,287,0
+2012,Pedal cyclist,8-16,Remote,25,36,0,25,0
+2012,Pedestrian,0-7,Major Cities,99,462,9,101,2
+2012,Pedestrian,0-7,Regional,36,120,0,36,0
+2012,Pedestrian,0-7,Remote,9,67,2,9,0
+2012,Pedestrian,17-25,Major Cities,379,1425,10,385,6
+2012,Pedestrian,17-25,Regional,85,359,8,86,1
+2012,Pedestrian,17-25,Remote,10,133,1,11,1
+2012,Pedestrian,26-39,Major Cities,400,2271,2,402,2
+2012,Pedestrian,26-39,Regional,78,538,1,79,1
+2012,Pedestrian,26-39,Remote,15,261,0,15,0
+2012,Pedestrian,40-64,Major Cities,479,3662,4,482,3
+2012,Pedestrian,40-64,Regional,109,900,38,112,3
+2012,Pedestrian,40-64,Remote,43,389,5,44,1
+2012,Pedestrian,65-74,Major Cities,155,1835,24,166,11
+2012,Pedestrian,65-74,Regional,48,323,1,49,1
+2012,Pedestrian,65-74,Remote,1,19,0,1,0
+2012,Pedestrian,75+,Major Cities,288,3677,62,305,17
+2012,Pedestrian,75+,Regional,54,555,14,60,6
+2012,Pedestrian,75+,Remote,3,21,3,3,0
+2012,Pedestrian,8-16,Major Cities,220,1007,3,223,3
+2012,Pedestrian,8-16,Regional,88,921,0,88,0
+2012,Pedestrian,8-16,Remote,4,34,0,4,0
+2013,Car driver,0-7,Major Cities,2,2,0,2,0
+2013,Car driver,0-7,Regional,1,2,0,1,0
+2013,Car driver,0-7,Remote,1,2,0,1,0
+2013,Car driver,17-25,Major Cities,1630,4844,16,1636,6
+2013,Car driver,17-25,Regional,940,3555,8,944,4
+2013,Car driver,17-25,Remote,115,525,1,116,1
+2013,Car driver,26-39,Major Cities,1938,5158,19,1943,5
+2013,Car driver,26-39,Regional,735,3081,19,738,3
+2013,Car driver,26-39,Remote,93,475,0,93,0
+2013,Car driver,40-64,Major Cities,2316,7140,19,2322,6
+2013,Car driver,40-64,Regional,1036,4991,14,1041,5
+2013,Car driver,40-64,Remote,83,370,0,83,0
+2013,Car driver,65-74,Major Cities,569,2876,6,571,2
+2013,Car driver,65-74,Regional,296,1998,33,302,6
+2013,Car driver,65-74,Remote,19,46,0,19,0
+2013,Car driver,75+,Major Cities,621,4036,117,635,14
+2013,Car driver,75+,Regional,310,2287,90,318,8
+2013,Car driver,75+,Remote,10,47,1,10,0
+2013,Car driver,8-16,Major Cities,36,154,0,36,0
+2013,Car driver,8-16,Regional,21,70,0,21,0
+2013,Car driver,8-16,Remote,6,47,0,6,0
+2013,Car passenger,0-7,Major Cities,170,381,0,170,0
+2013,Car passenger,0-7,Regional,110,362,4,112,2
+2013,Car passenger,0-7,Remote,18,79,0,18,0
+2013,Car passenger,17-25,Major Cities,772,2766,39,778,6
+2013,Car passenger,17-25,Regional,391,1509,1,392,1
+2013,Car passenger,17-25,Remote,84,534,0,84,0
+2013,Car passenger,26-39,Major Cities,555,1691,17,556,1
+2013,Car passenger,26-39,Regional,217,1010,5,220,3
+2013,Car passenger,26-39,Remote,69,425,0,69,0
+2013,Car passenger,40-64,Major Cities,651,2565,19,653,2
+2013,Car passenger,40-64,Regional,246,1169,15,248,2
+2013,Car passenger,40-64,Remote,49,358,0,49,0
+2013,Car passenger,65-74,Major Cities,217,1079,0,217,0
+2013,Car passenger,65-74,Regional,109,688,7,109,0
+2013,Car passenger,65-74,Remote,5,12,0,5,0
+2013,Car passenger,75+,Major Cities,264,1635,29,272,8
+2013,Car passenger,75+,Regional,116,1005,10,117,1
+2013,Car passenger,75+,Remote,3,22,0,3,0
+2013,Car passenger,8-16,Major Cities,345,714,1,346,1
+2013,Car passenger,8-16,Regional,220,1021,1,221,1
+2013,Car passenger,8-16,Remote,36,100,2,38,2
+2013,Motorcyclist,0-7,Major Cities,15,40,0,15,0
+2013,Motorcyclist,0-7,Regional,19,37,0,19,0
+2013,Motorcyclist,0-7,Remote,3,10,0,3,0
+2013,Motorcyclist,17-25,Major Cities,1228,4430,18,1235,7
+2013,Motorcyclist,17-25,Regional,731,2603,0,731,0
+2013,Motorcyclist,17-25,Remote,96,269,0,96,0
+2013,Motorcyclist,26-39,Major Cities,1529,6516,6,1534,5
+2013,Motorcyclist,26-39,Regional,625,2647,4,626,1
+2013,Motorcyclist,26-39,Remote,88,603,0,88,0
+2013,Motorcyclist,40-64,Major Cities,1859,10380,9,1868,9
+2013,Motorcyclist,40-64,Regional,935,5332,32,939,4
+2013,Motorcyclist,40-64,Remote,70,347,10,72,2
+2013,Motorcyclist,65-74,Major Cities,117,1013,9,119,2
+2013,Motorcyclist,65-74,Regional,78,595,1,79,1
+2013,Motorcyclist,65-74,Remote,10,67,0,10,0
+2013,Motorcyclist,75+,Major Cities,49,557,2,50,1
+2013,Motorcyclist,75+,Regional,24,238,2,26,2
+2013,Motorcyclist,8-16,Major Cities,184,682,1,185,1
+2013,Motorcyclist,8-16,Regional,225,739,0,225,0
+2013,Motorcyclist,8-16,Remote,60,163,0,60,0
+2013,Pedal cyclist,0-7,Major Cities,122,199,0,122,0
+2013,Pedal cyclist,0-7,Regional,62,109,1,62,0
+2013,Pedal cyclist,0-7,Remote,10,21,0,10,0
+2013,Pedal cyclist,17-25,Major Cities,563,1366,1,564,1
+2013,Pedal cyclist,17-25,Regional,167,469,0,167,0
+2013,Pedal cyclist,17-25,Remote,6,9,0,6,0
+2013,Pedal cyclist,26-39,Major Cities,1211,2589,2,1212,1
+2013,Pedal cyclist,26-39,Regional,199,482,0,199,0
+2013,Pedal cyclist,26-39,Remote,19,49,0,19,0
+2013,Pedal cyclist,40-64,Major Cities,2025,5930,32,2029,4
+2013,Pedal cyclist,40-64,Regional,446,1669,1,447,1
+2013,Pedal cyclist,40-64,Remote,23,39,0,23,0
+2013,Pedal cyclist,65-74,Major Cities,232,1177,11,235,3
+2013,Pedal cyclist,65-74,Regional,80,383,5,81,1
+2013,Pedal cyclist,65-74,Remote,4,56,5,4,0
+2013,Pedal cyclist,75+,Major Cities,71,554,0,71,0
+2013,Pedal cyclist,75+,Regional,32,246,8,33,1
+2013,Pedal cyclist,8-16,Major Cities,536,1196,1,537,1
+2013,Pedal cyclist,8-16,Regional,301,506,0,301,0
+2013,Pedal cyclist,8-16,Remote,31,60,3,32,1
+2013,Pedestrian,0-7,Major Cities,104,382,0,104,0
+2013,Pedestrian,0-7,Regional,37,121,2,39,2
+2013,Pedestrian,0-7,Remote,7,24,0,7,0
+2013,Pedestrian,17-25,Major Cities,381,1849,26,385,4
+2013,Pedestrian,17-25,Regional,84,423,0,84,0
+2013,Pedestrian,17-25,Remote,10,66,0,10,0
+2013,Pedestrian,26-39,Major Cities,348,1872,9,350,2
+2013,Pedestrian,26-39,Regional,81,858,5,83,2
+2013,Pedestrian,26-39,Remote,28,177,0,28,0
+2013,Pedestrian,40-64,Major Cities,506,3782,18,514,8
+2013,Pedestrian,40-64,Regional,117,1019,5,119,2
+2013,Pedestrian,40-64,Remote,15,272,0,15,0
+2013,Pedestrian,65-74,Major Cities,204,2087,18,211,7
+2013,Pedestrian,65-74,Regional,34,244,2,35,1
+2013,Pedestrian,65-74,Remote,1,1,0,1,0
+2013,Pedestrian,75+,Major Cities,289,2746,98,315,26
+2013,Pedestrian,75+,Regional,58,785,4,60,2
+2013,Pedestrian,75+,Remote,3,7,0,3,0
+2013,Pedestrian,8-16,Major Cities,215,863,1,216,1
+2013,Pedestrian,8-16,Regional,58,342,0,58,0
+2013,Pedestrian,8-16,Remote,3,13,0,3,0
+2014,Car driver,0-7,Major Cities,3,15,0,3,0
+2014,Car driver,0-7,Regional,2,6,0,2,0
+2014,Car driver,17-25,Major Cities,1647,4084,17,1650,3
+2014,Car driver,17-25,Regional,895,2924,30,900,5
+2014,Car driver,17-25,Remote,90,412,0,90,0
+2014,Car driver,26-39,Major Cities,1883,4798,11,1885,2
+2014,Car driver,26-39,Regional,781,3428,49,787,6
+2014,Car driver,26-39,Remote,87,623,0,87,0
+2014,Car driver,40-64,Major Cities,2384,8029,30,2391,7
+2014,Car driver,40-64,Regional,1073,5329,25,1079,6
+2014,Car driver,40-64,Remote,105,659,0,105,0
+2014,Car driver,65-74,Major Cities,611,2239,25,616,5
+2014,Car driver,65-74,Regional,295,2150,11,299,4
+2014,Car driver,65-74,Remote,19,101,0,19,0
+2014,Car driver,75+,Major Cities,679,3933,141,692,13
+2014,Car driver,75+,Regional,311,2472,102,325,14
+2014,Car driver,75+,Remote,16,92,0,16,0
+2014,Car driver,8-16,Major Cities,24,57,0,24,0
+2014,Car driver,8-16,Regional,16,62,0,16,0
+2014,Car driver,8-16,Remote,6,28,0,6,0
+2014,Car passenger,0-7,Major Cities,161,626,1,162,1
+2014,Car passenger,0-7,Regional,115,814,1,116,1
+2014,Car passenger,0-7,Remote,15,86,4,15,0
+2014,Car passenger,17-25,Major Cities,746,2421,9,750,4
+2014,Car passenger,17-25,Regional,402,1730,2,403,1
+2014,Car passenger,17-25,Remote,80,446,0,80,0
+2014,Car passenger,26-39,Major Cities,469,1500,2,471,2
+2014,Car passenger,26-39,Regional,245,1022,0,245,0
+2014,Car passenger,26-39,Remote,53,304,8,55,2
+2014,Car passenger,40-64,Major Cities,622,1963,2,623,1
+2014,Car passenger,40-64,Regional,225,1115,3,227,2
+2014,Car passenger,40-64,Remote,45,487,20,46,1
+2014,Car passenger,65-74,Major Cities,240,1163,11,241,1
+2014,Car passenger,65-74,Regional,97,684,2,98,1
+2014,Car passenger,65-74,Remote,11,84,0,11,0
+2014,Car passenger,75+,Major Cities,277,1724,41,287,10
+2014,Car passenger,75+,Regional,106,868,34,111,5
+2014,Car passenger,75+,Remote,6,39,3,7,1
+2014,Car passenger,8-16,Major Cities,275,570,6,277,2
+2014,Car passenger,8-16,Regional,190,896,0,190,0
+2014,Car passenger,8-16,Remote,29,147,0,29,0
+2014,Motorcyclist,0-7,Major Cities,16,44,0,16,0
+2014,Motorcyclist,0-7,Regional,18,60,0,18,0
+2014,Motorcyclist,0-7,Remote,2,2,0,2,0
+2014,Motorcyclist,17-25,Major Cities,1291,4594,9,1296,5
+2014,Motorcyclist,17-25,Regional,687,2257,4,687,0
+2014,Motorcyclist,17-25,Remote,86,260,0,86,0
+2014,Motorcyclist,26-39,Major Cities,1620,6670,24,1623,3
+2014,Motorcyclist,26-39,Regional,671,2655,0,671,0
+2014,Motorcyclist,26-39,Remote,79,455,0,79,0
+2014,Motorcyclist,40-64,Major Cities,1927,9972,57,1935,8
+2014,Motorcyclist,40-64,Regional,1011,5338,38,1014,3
+2014,Motorcyclist,40-64,Remote,71,436,0,71,0
+2014,Motorcyclist,65-74,Major Cities,140,717,27,143,3
+2014,Motorcyclist,65-74,Regional,82,526,18,84,2
+2014,Motorcyclist,65-74,Remote,6,21,3,6,0
+2014,Motorcyclist,75+,Major Cities,38,328,2,39,1
+2014,Motorcyclist,75+,Regional,32,362,0,32,0
+2014,Motorcyclist,8-16,Major Cities,172,527,0,172,0
+2014,Motorcyclist,8-16,Regional,226,546,0,226,0
+2014,Motorcyclist,8-16,Remote,53,122,0,53,0
+2014,Pedal cyclist,0-7,Major Cities,148,236,1,149,1
+2014,Pedal cyclist,0-7,Regional,70,83,0,70,0
+2014,Pedal cyclist,0-7,Remote,5,9,0,5,0
+2014,Pedal cyclist,17-25,Major Cities,587,1080,1,588,1
+2014,Pedal cyclist,17-25,Regional,148,368,1,148,0
+2014,Pedal cyclist,17-25,Remote,5,7,0,5,0
+2014,Pedal cyclist,26-39,Major Cities,1393,3177,2,1395,2
+2014,Pedal cyclist,26-39,Regional,179,436,0,179,0
+2014,Pedal cyclist,26-39,Remote,21,54,0,21,0
+2014,Pedal cyclist,40-64,Major Cities,2060,5463,30,2064,4
+2014,Pedal cyclist,40-64,Regional,526,1806,1,527,1
+2014,Pedal cyclist,40-64,Remote,25,148,0,25,0
+2014,Pedal cyclist,65-74,Major Cities,266,1263,4,268,2
+2014,Pedal cyclist,65-74,Regional,112,551,2,114,2
+2014,Pedal cyclist,65-74,Remote,6,27,0,6,0
+2014,Pedal cyclist,75+,Major Cities,96,667,6,97,1
+2014,Pedal cyclist,75+,Regional,32,178,1,33,1
+2014,Pedal cyclist,8-16,Major Cities,537,894,0,537,0
+2014,Pedal cyclist,8-16,Regional,304,709,1,305,1
+2014,Pedal cyclist,8-16,Remote,32,103,0,32,0
+2014,Pedestrian,0-7,Major Cities,90,325,2,92,2
+2014,Pedestrian,0-7,Regional,31,45,3,32,1
+2014,Pedestrian,0-7,Remote,9,55,0,9,0
+2014,Pedestrian,17-25,Major Cities,308,1422,44,314,6
+2014,Pedestrian,17-25,Regional,88,578,10,89,1
+2014,Pedestrian,17-25,Remote,12,98,0,12,0
+2014,Pedestrian,26-39,Major Cities,346,1912,21,349,3
+2014,Pedestrian,26-39,Regional,83,520,2,85,2
+2014,Pedestrian,26-39,Remote,25,184,0,25,0
+2014,Pedestrian,40-64,Major Cities,489,3852,27,497,8
+2014,Pedestrian,40-64,Regional,95,755,11,100,5
+2014,Pedestrian,40-64,Remote,16,140,0,16,0
+2014,Pedestrian,65-74,Major Cities,225,2336,25,229,4
+2014,Pedestrian,65-74,Regional,45,305,1,46,1
+2014,Pedestrian,65-74,Remote,4,15,0,4,0
+2014,Pedestrian,75+,Major Cities,276,3391,88,293,17
+2014,Pedestrian,75+,Regional,67,652,5,70,3
+2014,Pedestrian,75+,Remote,4,31,0,4,0
+2014,Pedestrian,8-16,Major Cities,200,747,3,202,2
+2014,Pedestrian,8-16,Regional,62,185,1,63,1
+2014,Pedestrian,8-16,Remote,4,21,0,4,0
+2015,Car driver,0-7,Major Cities,1,3,0,1,0
+2015,Car driver,0-7,Regional,2,2,0,2,0
+2015,Car driver,17-25,Major Cities,1830,6434,6,1833,3
+2015,Car driver,17-25,Regional,927,4043,30,932,5
+2015,Car driver,17-25,Remote,78,332,1,78,0
+2015,Car driver,26-39,Major Cities,2111,6784,24,2116,5
+2015,Car driver,26-39,Regional,885,4642,27,892,7
+2015,Car driver,26-39,Remote,96,454,2,97,1
+2015,Car driver,40-64,Major Cities,2540,10000,60,2553,13
+2015,Car driver,40-64,Regional,1169,7895,14,1172,3
+2015,Car driver,40-64,Remote,112,725,2,114,2
+2015,Car driver,65-74,Major Cities,670,3258,52,676,6
+2015,Car driver,65-74,Regional,331,2760,18,334,3
+2015,Car driver,65-74,Remote,16,58,1,17,1
+2015,Car driver,75+,Major Cities,750,6126,108,762,12
+2015,Car driver,75+,Regional,358,3614,119,377,19
+2015,Car driver,75+,Remote,8,94,0,8,0
+2015,Car driver,8-16,Major Cities,24,33,0,24,0
+2015,Car driver,8-16,Regional,28,70,7,29,1
+2015,Car driver,8-16,Remote,6,9,0,6,0
+2015,Car passenger,0-7,Major Cities,203,1113,1,204,1
+2015,Car passenger,0-7,Regional,114,358,3,117,3
+2015,Car passenger,0-7,Remote,20,85,1,21,1
+2015,Car passenger,17-25,Major Cities,772,2540,2,772,0
+2015,Car passenger,17-25,Regional,379,1880,16,382,3
+2015,Car passenger,17-25,Remote,63,371,1,64,1
+2015,Car passenger,26-39,Major Cities,560,3034,5,563,3
+2015,Car passenger,26-39,Regional,216,1058,12,218,2
+2015,Car passenger,26-39,Remote,67,322,0,67,0
+2015,Car passenger,40-64,Major Cities,619,2370,1,620,1
+2015,Car passenger,40-64,Regional,277,1394,0,277,0
+2015,Car passenger,40-64,Remote,51,439,0,51,0
+2015,Car passenger,65-74,Major Cities,231,1173,2,233,2
+2015,Car passenger,65-74,Regional,123,1169,2,124,1
+2015,Car passenger,65-74,Remote,9,115,0,9,0
+2015,Car passenger,75+,Major Cities,297,2591,22,301,4
+2015,Car passenger,75+,Regional,115,1146,22,118,3
+2015,Car passenger,75+,Remote,4,11,0,4,0
+2015,Car passenger,8-16,Major Cities,358,930,11,362,4
+2015,Car passenger,8-16,Regional,230,1142,3,232,2
+2015,Car passenger,8-16,Remote,31,185,0,31,0
+2015,Motorcyclist,0-7,Major Cities,15,28,0,15,0
+2015,Motorcyclist,0-7,Regional,13,20,0,13,0
+2015,Motorcyclist,0-7,Remote,7,25,0,7,0
+2015,Motorcyclist,17-25,Major Cities,1268,5727,2,1270,2
+2015,Motorcyclist,17-25,Regional,677,2377,16,680,3
+2015,Motorcyclist,17-25,Remote,79,327,0,79,0
+2015,Motorcyclist,26-39,Major Cities,1596,8115,37,1604,8
+2015,Motorcyclist,26-39,Regional,616,3330,10,622,6
+2015,Motorcyclist,26-39,Remote,69,308,0,69,0
+2015,Motorcyclist,40-64,Major Cities,1977,13643,54,1987,10
+2015,Motorcyclist,40-64,Regional,1006,5687,44,1013,7
+2015,Motorcyclist,40-64,Remote,87,605,0,87,0
+2015,Motorcyclist,65-74,Major Cities,136,1131,1,137,1
+2015,Motorcyclist,65-74,Regional,83,756,27,84,1
+2015,Motorcyclist,65-74,Remote,6,38,0,6,0
+2015,Motorcyclist,75+,Major Cities,38,467,3,39,1
+2015,Motorcyclist,75+,Regional,47,318,37,49,2
+2015,Motorcyclist,75+,Remote,1,3,0,1,0
+2015,Motorcyclist,8-16,Major Cities,183,723,0,183,0
+2015,Motorcyclist,8-16,Regional,239,665,2,239,0
+2015,Motorcyclist,8-16,Remote,43,85,0,43,0
+2015,Pedal cyclist,0-7,Major Cities,132,213,0,132,0
+2015,Pedal cyclist,0-7,Regional,77,108,0,77,0
+2015,Pedal cyclist,0-7,Remote,10,13,0,10,0
+2015,Pedal cyclist,17-25,Major Cities,569,1100,11,570,1
+2015,Pedal cyclist,17-25,Regional,127,308,0,127,0
+2015,Pedal cyclist,17-25,Remote,14,37,0,14,0
+2015,Pedal cyclist,26-39,Major Cities,1254,3005,1,1255,1
+2015,Pedal cyclist,26-39,Regional,220,482,0,220,0
+2015,Pedal cyclist,26-39,Remote,26,52,0,26,0
+2015,Pedal cyclist,40-64,Major Cities,2160,6605,3,2162,2
+2015,Pedal cyclist,40-64,Regional,504,1830,49,508,4
+2015,Pedal cyclist,40-64,Remote,33,118,0,33,0
+2015,Pedal cyclist,65-74,Major Cities,318,1722,5,319,1
+2015,Pedal cyclist,65-74,Regional,75,362,1,76,1
+2015,Pedal cyclist,65-74,Remote,3,8,0,3,0
+2015,Pedal cyclist,75+,Major Cities,96,534,3,97,1
+2015,Pedal cyclist,75+,Regional,43,378,3,44,1
+2015,Pedal cyclist,8-16,Major Cities,569,1202,0,569,0
+2015,Pedal cyclist,8-16,Regional,330,545,0,330,0
+2015,Pedal cyclist,8-16,Remote,31,48,0,31,0
+2015,Pedestrian,0-7,Major Cities,91,338,1,92,1
+2015,Pedestrian,0-7,Regional,25,155,5,26,1
+2015,Pedestrian,0-7,Remote,5,32,0,5,0
+2015,Pedestrian,17-25,Major Cities,340,1840,2,342,2
+2015,Pedestrian,17-25,Regional,61,352,0,61,0
+2015,Pedestrian,17-25,Remote,11,96,0,11,0
+2015,Pedestrian,26-39,Major Cities,365,1959,34,371,6
+2015,Pedestrian,26-39,Regional,69,417,1,70,1
+2015,Pedestrian,26-39,Remote,29,253,0,29,0
+2015,Pedestrian,40-64,Major Cities,486,4766,71,500,14
+2015,Pedestrian,40-64,Regional,114,818,1,115,1
+2015,Pedestrian,40-64,Remote,36,485,1,37,1
+2015,Pedestrian,65-74,Major Cities,205,2430,45,211,6
+2015,Pedestrian,65-74,Regional,41,862,1,42,1
+2015,Pedestrian,65-74,Remote,3,34,26,4,1
+2015,Pedestrian,75+,Major Cities,284,4687,42,294,10
+2015,Pedestrian,75+,Regional,91,1280,6,95,4
+2015,Pedestrian,75+,Remote,2,4,1,3,1
+2015,Pedestrian,8-16,Major Cities,205,876,2,206,1
+2015,Pedestrian,8-16,Regional,59,331,2,60,1
+2015,Pedestrian,8-16,Remote,2,3,0,2,0
+2016,Car driver,0-7,Major Cities,1,1,0,1,0
+2016,Car driver,0-7,Regional,2,3,0,2,0
+2016,Car driver,17-25,Major Cities,1995,7192,44,2001,6
+2016,Car driver,17-25,Regional,1050,4443,22,1058,8
+2016,Car driver,17-25,Remote,79,446,9,79,0
+2016,Car driver,26-39,Major Cities,2450,8788,40,2457,7
+2016,Car driver,26-39,Regional,872,4799,27,881,9
+2016,Car driver,26-39,Remote,88,457,0,88,0
+2016,Car driver,40-64,Major Cities,2868,12875,90,2881,13
+2016,Car driver,40-64,Regional,1172,8409,25,1180,8
+2016,Car driver,40-64,Remote,84,610,0,84,0
+2016,Car driver,65-74,Major Cities,764,5340,35,769,5
+2016,Car driver,65-74,Regional,324,2833,13,325,1
+2016,Car driver,65-74,Remote,25,132,1,26,1
+2016,Car driver,75+,Major Cities,768,8009,94,782,14
+2016,Car driver,75+,Regional,382,4215,81,396,14
+2016,Car driver,75+,Remote,13,122,2,14,1
+2016,Car driver,8-16,Major Cities,21,30,0,21,0
+2016,Car driver,8-16,Regional,25,82,0,25,0
+2016,Car driver,8-16,Remote,3,6,0,3,0
+2016,Car passenger,0-7,Major Cities,181,1006,2,182,1
+2016,Car passenger,0-7,Regional,109,289,2,110,1
+2016,Car passenger,0-7,Remote,22,64,0,22,0
+2016,Car passenger,17-25,Major Cities,869,3852,10,873,4
+2016,Car passenger,17-25,Regional,426,2529,3,427,1
+2016,Car passenger,17-25,Remote,86,301,3,88,2
+2016,Car passenger,26-39,Major Cities,560,2380,26,561,1
+2016,Car passenger,26-39,Regional,253,1596,0,253,0
+2016,Car passenger,26-39,Remote,59,289,0,59,0
+2016,Car passenger,40-64,Major Cities,646,2799,19,647,1
+2016,Car passenger,40-64,Regional,239,1717,17,242,3
+2016,Car passenger,40-64,Remote,60,434,22,62,2
+2016,Car passenger,65-74,Major Cities,219,1283,0,219,0
+2016,Car passenger,65-74,Regional,113,827,0,113,0
+2016,Car passenger,65-74,Remote,4,29,0,4,0
+2016,Car passenger,75+,Major Cities,300,2782,58,306,6
+2016,Car passenger,75+,Regional,138,1453,22,145,7
+2016,Car passenger,75+,Remote,4,28,3,5,1
+2016,Car passenger,8-16,Major Cities,353,891,6,356,3
+2016,Car passenger,8-16,Regional,211,719,14,213,2
+2016,Car passenger,8-16,Remote,37,214,0,37,0
+2016,Motorcyclist,0-7,Major Cities,4,4,0,4,0
+2016,Motorcyclist,0-7,Regional,19,29,0,19,0
+2016,Motorcyclist,0-7,Remote,3,3,0,3,0
+2016,Motorcyclist,17-25,Major Cities,1364,6795,29,1369,5
+2016,Motorcyclist,17-25,Regional,712,2956,2,714,2
+2016,Motorcyclist,17-25,Remote,88,263,0,88,0
+2016,Motorcyclist,26-39,Major Cities,1710,10453,72,1719,9
+2016,Motorcyclist,26-39,Regional,604,3882,3,606,2
+2016,Motorcyclist,26-39,Remote,73,542,0,73,0
+2016,Motorcyclist,40-64,Major Cities,2068,14864,66,2077,9
+2016,Motorcyclist,40-64,Regional,940,7016,40,947,7
+2016,Motorcyclist,40-64,Remote,69,639,1,69,0
+2016,Motorcyclist,65-74,Major Cities,154,1955,0,154,0
+2016,Motorcyclist,65-74,Regional,102,1161,2,103,1
+2016,Motorcyclist,65-74,Remote,3,13,0,3,0
+2016,Motorcyclist,75+,Major Cities,52,425,0,52,0
+2016,Motorcyclist,75+,Regional,32,476,0,32,0
+2016,Motorcyclist,8-16,Major Cities,151,465,1,152,1
+2016,Motorcyclist,8-16,Regional,222,623,2,222,0
+2016,Motorcyclist,8-16,Remote,50,139,0,50,0
+2016,Pedal cyclist,0-7,Major Cities,136,175,0,136,0
+2016,Pedal cyclist,0-7,Regional,56,92,0,56,0
+2016,Pedal cyclist,0-7,Remote,9,11,0,9,0
+2016,Pedal cyclist,17-25,Major Cities,538,1091,2,539,1
+2016,Pedal cyclist,17-25,Regional,135,247,0,135,0
+2016,Pedal cyclist,17-25,Remote,9,18,0,9,0
+2016,Pedal cyclist,26-39,Major Cities,1271,2583,2,1272,1
+2016,Pedal cyclist,26-39,Regional,205,579,0,205,0
+2016,Pedal cyclist,26-39,Remote,17,54,0,17,0
+2016,Pedal cyclist,40-64,Major Cities,2213,7442,16,2218,5
+2016,Pedal cyclist,40-64,Regional,546,2259,0,546,0
+2016,Pedal cyclist,40-64,Remote,24,113,0,24,0
+2016,Pedal cyclist,65-74,Major Cities,358,2223,37,362,4
+2016,Pedal cyclist,65-74,Regional,106,658,12,107,1
+2016,Pedal cyclist,65-74,Remote,5,71,0,5,0
+2016,Pedal cyclist,75+,Major Cities,110,819,3,112,2
+2016,Pedal cyclist,75+,Regional,37,304,13,37,0
+2016,Pedal cyclist,75+,Remote,2,19,0,2,0
+2016,Pedal cyclist,8-16,Major Cities,658,1007,0,658,0
+2016,Pedal cyclist,8-16,Regional,285,502,1,286,1
+2016,Pedal cyclist,8-16,Remote,45,94,0,45,0
+2016,Pedestrian,0-7,Major Cities,96,332,2,98,2
+2016,Pedestrian,0-7,Regional,30,152,1,31,1
+2016,Pedestrian,0-7,Remote,2,2,0,2,0
+2016,Pedestrian,17-25,Major Cities,345,2418,18,354,9
+2016,Pedestrian,17-25,Regional,75,584,0,75,0
+2016,Pedestrian,17-25,Remote,11,58,0,11,0
+2016,Pedestrian,26-39,Major Cities,395,3357,2,397,2
+2016,Pedestrian,26-39,Regional,83,900,4,86,3
+2016,Pedestrian,26-39,Remote,21,266,0,21,0
+2016,Pedestrian,40-64,Major Cities,564,7396,58,574,10
+2016,Pedestrian,40-64,Regional,103,1095,4,107,4
+2016,Pedestrian,40-64,Remote,27,341,0,27,0
+2016,Pedestrian,65-74,Major Cities,193,3119,44,199,6
+2016,Pedestrian,65-74,Regional,49,960,13,51,2
+2016,Pedestrian,65-74,Remote,2,21,0,2,0
+2016,Pedestrian,75+,Major Cities,285,6179,98,306,21
+2016,Pedestrian,75+,Regional,68,1095,15,72,4
+2016,Pedestrian,75+,Remote,2,28,0,2,0
+2016,Pedestrian,8-16,Major Cities,240,1275,2,241,1
+2016,Pedestrian,8-16,Regional,66,181,0,66,0
+2016,Pedestrian,8-16,Remote,6,10,0,6,0
+2017,Car driver,0-7,Major Cities,3,5,0,3,0
+2017,Car driver,0-7,Regional,0,1,0,0,0
+2017,Car driver,17-25,Major Cities,2012,5852,7,2017,5
+2017,Car driver,17-25,Regional,1055,5032,25,1056,1
+2017,Car driver,17-25,Remote,83,469,8,83,0
+2017,Car driver,26-39,Major Cities,2383,8597,33,2387,4
+2017,Car driver,26-39,Regional,899,4859,10,902,3
+2017,Car driver,26-39,Remote,74,397,0,74,0
+2017,Car driver,40-64,Major Cities,2848,11217,81,2855,7
+2017,Car driver,40-64,Regional,1250,6613,37,1254,4
+2017,Car driver,40-64,Remote,84,659,0,84,0
+2017,Car driver,65-74,Major Cities,693,4230,5,694,1
+2017,Car driver,65-74,Regional,377,3122,44,380,3
+2017,Car driver,65-74,Remote,19,240,0,19,0
+2017,Car driver,75+,Major Cities,791,6963,163,806,15
+2017,Car driver,75+,Regional,374,4119,66,392,18
+2017,Car driver,75+,Remote,17,202,0,17,0
+2017,Car driver,8-16,Major Cities,34,96,0,34,0
+2017,Car driver,8-16,Regional,20,45,0,20,0
+2017,Car driver,8-16,Remote,8,62,0,8,0
+2017,Car passenger,0-7,Major Cities,192,414,0,192,0
+2017,Car passenger,0-7,Regional,136,565,1,137,1
+2017,Car passenger,0-7,Remote,14,35,0,14,0
+2017,Car passenger,17-25,Major Cities,807,2713,18,810,3
+2017,Car passenger,17-25,Regional,443,2136,5,443,0
+2017,Car passenger,17-25,Remote,54,288,0,54,0
+2017,Car passenger,26-39,Major Cities,615,2004,1,616,1
+2017,Car passenger,26-39,Regional,226,1664,0,226,0
+2017,Car passenger,26-39,Remote,34,217,1,35,1
+2017,Car passenger,40-64,Major Cities,590,2622,34,593,3
+2017,Car passenger,40-64,Regional,274,1833,13,275,1
+2017,Car passenger,40-64,Remote,64,287,0,64,0
+2017,Car passenger,65-74,Major Cities,235,1559,5,237,2
+2017,Car passenger,65-74,Regional,125,878,20,128,3
+2017,Car passenger,65-74,Remote,3,30,3,4,1
+2017,Car passenger,75+,Major Cities,299,2579,69,308,9
+2017,Car passenger,75+,Regional,146,1573,40,149,3
+2017,Car passenger,75+,Remote,5,139,0,5,0
+2017,Car passenger,8-16,Major Cities,367,1234,0,367,0
+2017,Car passenger,8-16,Regional,214,780,0,214,0
+2017,Car passenger,8-16,Remote,26,117,0,26,0
+2017,Motorcyclist,0-7,Major Cities,19,21,0,19,0
+2017,Motorcyclist,0-7,Regional,12,31,0,12,0
+2017,Motorcyclist,0-7,Remote,4,10,6,4,0
+2017,Motorcyclist,17-25,Major Cities,1352,6716,8,1353,1
+2017,Motorcyclist,17-25,Regional,673,3000,3,675,2
+2017,Motorcyclist,17-25,Remote,76,315,0,76,0
+2017,Motorcyclist,26-39,Major Cities,1712,10467,9,1714,2
+2017,Motorcyclist,26-39,Regional,636,3621,15,637,1
+2017,Motorcyclist,26-39,Remote,71,545,0,71,0
+2017,Motorcyclist,40-64,Major Cities,2080,14025,11,2087,7
+2017,Motorcyclist,40-64,Regional,1032,7512,56,1038,6
+2017,Motorcyclist,40-64,Remote,67,422,1,68,1
+2017,Motorcyclist,65-74,Major Cities,190,1671,2,191,1
+2017,Motorcyclist,65-74,Regional,131,1292,43,132,1
+2017,Motorcyclist,65-74,Remote,8,98,1,9,1
+2017,Motorcyclist,75+,Major Cities,48,456,0,48,0
+2017,Motorcyclist,75+,Regional,34,567,0,34,0
+2017,Motorcyclist,75+,Remote,1,23,0,1,0
+2017,Motorcyclist,8-16,Major Cities,159,474,0,159,0
+2017,Motorcyclist,8-16,Regional,229,466,0,229,0
+2017,Motorcyclist,8-16,Remote,53,221,0,53,0
+2017,Pedal cyclist,0-7,Major Cities,127,163,0,127,0
+2017,Pedal cyclist,0-7,Regional,59,81,0,59,0
+2017,Pedal cyclist,0-7,Remote,4,4,0,4,0
+2017,Pedal cyclist,17-25,Major Cities,594,1104,5,596,2
+2017,Pedal cyclist,17-25,Regional,130,214,1,131,1
+2017,Pedal cyclist,17-25,Remote,8,13,0,8,0
+2017,Pedal cyclist,26-39,Major Cities,1279,2554,0,1279,0
+2017,Pedal cyclist,26-39,Regional,208,643,0,208,0
+2017,Pedal cyclist,26-39,Remote,13,53,0,13,0
+2017,Pedal cyclist,40-64,Major Cities,2313,8013,12,2317,4
+2017,Pedal cyclist,40-64,Regional,509,2451,0,509,0
+2017,Pedal cyclist,40-64,Remote,32,74,0,32,0
+2017,Pedal cyclist,65-74,Major Cities,343,1821,1,343,0
+2017,Pedal cyclist,65-74,Regional,131,669,1,131,0
+2017,Pedal cyclist,65-74,Remote,2,12,0,2,0
+2017,Pedal cyclist,75+,Major Cities,118,782,3,119,1
+2017,Pedal cyclist,75+,Regional,36,377,0,36,0
+2017,Pedal cyclist,8-16,Major Cities,635,1353,2,636,1
+2017,Pedal cyclist,8-16,Regional,319,720,0,319,0
+2017,Pedal cyclist,8-16,Remote,33,47,0,33,0
+2017,Pedestrian,0-7,Major Cities,94,326,1,95,1
+2017,Pedestrian,0-7,Regional,33,119,1,34,1
+2017,Pedestrian,0-7,Remote,6,49,0,6,0
+2017,Pedestrian,17-25,Major Cities,309,2430,8,311,2
+2017,Pedestrian,17-25,Regional,71,1187,2,72,1
+2017,Pedestrian,17-25,Remote,11,72,0,11,0
+2017,Pedestrian,26-39,Major Cities,382,3262,24,387,5
+2017,Pedestrian,26-39,Regional,66,967,1,67,1
+2017,Pedestrian,26-39,Remote,31,120,0,31,0
+2017,Pedestrian,40-64,Major Cities,570,7545,50,579,9
+2017,Pedestrian,40-64,Regional,105,1474,4,105,0
+2017,Pedestrian,40-64,Remote,42,582,25,44,2
+2017,Pedestrian,65-74,Major Cities,216,3872,86,226,10
+2017,Pedestrian,65-74,Regional,47,531,1,48,1
+2017,Pedestrian,65-74,Remote,4,61,0,4,0
+2017,Pedestrian,75+,Major Cities,253,5882,85,271,18
+2017,Pedestrian,75+,Regional,63,1262,5,66,3
+2017,Pedestrian,75+,Remote,7,17,0,7,0
+2017,Pedestrian,8-16,Major Cities,231,1107,0,231,0
+2017,Pedestrian,8-16,Regional,65,326,0,65,0
+2017,Pedestrian,8-16,Remote,3,31,0,3,0
+2018,Car driver,0-7,Major Cities,1,1,0,1,0
+2018,Car driver,0-7,Regional,2,96,0,2,0
+2018,Car driver,17-25,Major Cities,2025,5184,8,2029,4
+2018,Car driver,17-25,Regional,1103,6024,61,1109,6
+2018,Car driver,17-25,Remote,110,477,0,110,0
+2018,Car driver,26-39,Major Cities,2438,7413,4,2440,2
+2018,Car driver,26-39,Regional,947,5162,18,949,2
+2018,Car driver,26-39,Remote,127,572,0,127,0
+2018,Car driver,40-64,Major Cities,2770,9538,45,2774,4
+2018,Car driver,40-64,Regional,1282,7654,54,1291,9
+2018,Car driver,40-64,Remote,94,423,0,94,0
+2018,Car driver,65-74,Major Cities,757,4423,45,762,5
+2018,Car driver,65-74,Regional,385,3141,39,388,3
+2018,Car driver,65-74,Remote,23,93,0,23,0
+2018,Car driver,75+,Major Cities,822,7381,108,833,11
+2018,Car driver,75+,Regional,399,4596,89,405,6
+2018,Car driver,75+,Remote,9,82,0,9,0
+2018,Car driver,8-16,Major Cities,32,94,0,32,0
+2018,Car driver,8-16,Regional,20,161,0,20,0
+2018,Car driver,8-16,Remote,6,19,0,6,0
+2018,Car passenger,0-7,Major Cities,195,350,1,196,1
+2018,Car passenger,0-7,Regional,130,512,0,130,0
+2018,Car passenger,0-7,Remote,19,151,0,19,0
+2018,Car passenger,17-25,Major Cities,794,2745,16,798,4
+2018,Car passenger,17-25,Regional,402,2670,9,404,2
+2018,Car passenger,17-25,Remote,95,519,24,97,2
+2018,Car passenger,26-39,Major Cities,564,1749,46,567,3
+2018,Car passenger,26-39,Regional,223,1521,27,227,4
+2018,Car passenger,26-39,Remote,80,537,0,80,0
+2018,Car passenger,40-64,Major Cities,620,2878,12,620,0
+2018,Car passenger,40-64,Regional,272,1491,10,273,1
+2018,Car passenger,40-64,Remote,47,352,1,48,1
+2018,Car passenger,65-74,Major Cities,266,2089,36,270,4
+2018,Car passenger,65-74,Regional,100,900,0,100,0
+2018,Car passenger,65-74,Remote,11,28,0,11,0
+2018,Car passenger,75+,Major Cities,361,3382,78,365,4
+2018,Car passenger,75+,Regional,123,1303,21,126,3
+2018,Car passenger,75+,Remote,6,20,0,6,0
+2018,Car passenger,8-16,Major Cities,366,1226,1,367,1
+2018,Car passenger,8-16,Regional,256,1032,2,258,2
+2018,Car passenger,8-16,Remote,51,258,6,52,1
+2018,Motorcyclist,0-7,Major Cities,14,28,0,14,0
+2018,Motorcyclist,0-7,Regional,17,30,0,17,0
+2018,Motorcyclist,0-7,Remote,3,5,0,3,0
+2018,Motorcyclist,17-25,Major Cities,1243,5252,4,1245,2
+2018,Motorcyclist,17-25,Regional,628,3133,3,630,2
+2018,Motorcyclist,17-25,Remote,62,166,0,62,0
+2018,Motorcyclist,26-39,Major Cities,1682,9195,63,1691,9
+2018,Motorcyclist,26-39,Regional,697,3184,0,697,0
+2018,Motorcyclist,26-39,Remote,73,253,0,73,0
+2018,Motorcyclist,40-64,Major Cities,2074,14597,34,2080,6
+2018,Motorcyclist,40-64,Regional,1072,7583,14,1077,5
+2018,Motorcyclist,40-64,Remote,74,383,0,74,0
+2018,Motorcyclist,65-74,Major Cities,214,2450,20,216,2
+2018,Motorcyclist,65-74,Regional,126,1659,4,127,1
+2018,Motorcyclist,65-74,Remote,7,59,0,7,0
+2018,Motorcyclist,75+,Major Cities,51,694,0,51,0
+2018,Motorcyclist,75+,Regional,31,508,7,32,1
+2018,Motorcyclist,75+,Remote,3,50,0,3,0
+2018,Motorcyclist,8-16,Major Cities,144,636,0,144,0
+2018,Motorcyclist,8-16,Regional,198,494,0,198,0
+2018,Motorcyclist,8-16,Remote,34,55,0,34,0
+2018,Pedal cyclist,0-7,Major Cities,118,159,0,118,0
+2018,Pedal cyclist,0-7,Regional,55,101,2,56,1
+2018,Pedal cyclist,0-7,Remote,7,9,0,7,0
+2018,Pedal cyclist,17-25,Major Cities,531,1134,0,531,0
+2018,Pedal cyclist,17-25,Regional,121,224,0,121,0
+2018,Pedal cyclist,17-25,Remote,8,11,0,8,0
+2018,Pedal cyclist,26-39,Major Cities,1223,2632,9,1225,2
+2018,Pedal cyclist,26-39,Regional,221,688,1,222,1
+2018,Pedal cyclist,26-39,Remote,17,22,0,17,0
+2018,Pedal cyclist,40-64,Major Cities,2315,8343,31,2318,3
+2018,Pedal cyclist,40-64,Regional,505,1591,20,507,2
+2018,Pedal cyclist,40-64,Remote,19,31,0,19,0
+2018,Pedal cyclist,65-74,Major Cities,351,1803,6,352,1
+2018,Pedal cyclist,65-74,Regional,144,769,10,145,1
+2018,Pedal cyclist,65-74,Remote,4,4,0,4,0
+2018,Pedal cyclist,75+,Major Cities,144,840,3,145,1
+2018,Pedal cyclist,75+,Regional,45,381,2,46,1
+2018,Pedal cyclist,75+,Remote,2,19,0,2,0
+2018,Pedal cyclist,8-16,Major Cities,638,1014,0,638,0
+2018,Pedal cyclist,8-16,Regional,276,548,2,277,1
+2018,Pedal cyclist,8-16,Remote,26,32,0,26,0
+2018,Pedestrian,0-7,Major Cities,97,630,0,97,0
+2018,Pedestrian,0-7,Regional,28,110,1,29,1
+2018,Pedestrian,0-7,Remote,2,7,0,2,0
+2018,Pedestrian,17-25,Major Cities,305,2258,12,310,5
+2018,Pedestrian,17-25,Regional,69,597,4,70,1
+2018,Pedestrian,17-25,Remote,12,52,0,12,0
+2018,Pedestrian,26-39,Major Cities,356,2296,11,360,4
+2018,Pedestrian,26-39,Regional,95,1060,3,96,1
+2018,Pedestrian,26-39,Remote,18,108,0,18,0
+2018,Pedestrian,40-64,Major Cities,509,6616,63,517,8
+2018,Pedestrian,40-64,Regional,165,1794,0,165,0
+2018,Pedestrian,40-64,Remote,27,142,0,27,0
+2018,Pedestrian,65-74,Major Cities,205,2998,28,211,6
+2018,Pedestrian,65-74,Regional,50,656,6,51,1
+2018,Pedestrian,65-74,Remote,2,6,0,2,0
+2018,Pedestrian,75+,Major Cities,258,4898,94,274,16
+2018,Pedestrian,75+,Regional,64,716,22,65,1
+2018,Pedestrian,75+,Remote,1,41,0,1,0
+2018,Pedestrian,8-16,Major Cities,210,580,24,215,5
+2018,Pedestrian,8-16,Regional,66,191,1,67,1
+2018,Pedestrian,8-16,Remote,6,13,0,6,0
+2019,Car driver,0-7,Major Cities,4,8,0,4,0
+2019,Car driver,0-7,Regional,1,1,0,1,0
+2019,Car driver,17-25,Major Cities,1791,5378,23,1797,6
+2019,Car driver,17-25,Regional,1052,5270,8,1057,5
+2019,Car driver,17-25,Remote,117,444,1,118,1
+2019,Car driver,26-39,Major Cities,2409,7105,18,2414,5
+2019,Car driver,26-39,Regional,883,4165,7,887,4
+2019,Car driver,26-39,Remote,90,388,10,91,1
+2019,Car driver,40-64,Major Cities,2865,10844,120,2877,12
+2019,Car driver,40-64,Regional,1292,7329,9,1296,4
+2019,Car driver,40-64,Remote,97,704,0,97,0
+2019,Car driver,65-74,Major Cities,792,3960,2,794,2
+2019,Car driver,65-74,Regional,411,3575,3,412,1
+2019,Car driver,65-74,Remote,17,100,0,17,0
+2019,Car driver,75+,Major Cities,879,6838,59,890,11
+2019,Car driver,75+,Regional,447,3971,59,456,9
+2019,Car driver,75+,Remote,20,254,0,20,0
+2019,Car driver,8-16,Major Cities,23,94,0,23,0
+2019,Car driver,8-16,Regional,20,70,0,20,0
+2019,Car driver,8-16,Remote,8,62,0,8,0
+2019,Car passenger,0-7,Major Cities,194,725,18,196,2
+2019,Car passenger,0-7,Regional,93,462,0,93,0
+2019,Car passenger,0-7,Remote,21,110,0,21,0
+2019,Car passenger,17-25,Major Cities,774,3694,18,779,5
+2019,Car passenger,17-25,Regional,373,1817,10,376,3
+2019,Car passenger,17-25,Remote,59,223,0,59,0
+2019,Car passenger,26-39,Major Cities,557,1818,3,559,2
+2019,Car passenger,26-39,Regional,233,1105,0,233,0
+2019,Car passenger,26-39,Remote,65,216,0,65,0
+2019,Car passenger,40-64,Major Cities,618,2287,0,618,0
+2019,Car passenger,40-64,Regional,261,1360,0,261,0
+2019,Car passenger,40-64,Remote,47,364,1,48,1
+2019,Car passenger,65-74,Major Cities,250,1964,33,253,3
+2019,Car passenger,65-74,Regional,113,827,19,116,3
+2019,Car passenger,65-74,Remote,9,57,0,9,0
+2019,Car passenger,75+,Major Cities,334,2846,107,344,10
+2019,Car passenger,75+,Regional,137,1272,27,142,5
+2019,Car passenger,75+,Remote,2,71,0,2,0
+2019,Car passenger,8-16,Major Cities,348,981,1,349,1
+2019,Car passenger,8-16,Regional,211,1181,0,211,0
+2019,Car passenger,8-16,Remote,36,70,0,36,0
+2019,Motorcyclist,0-7,Major Cities,10,10,0,10,0
+2019,Motorcyclist,0-7,Regional,21,112,0,21,0
+2019,Motorcyclist,0-7,Remote,3,88,0,3,0
+2019,Motorcyclist,17-25,Major Cities,1351,7744,5,1355,4
+2019,Motorcyclist,17-25,Regional,642,2515,0,642,0
+2019,Motorcyclist,17-25,Remote,67,256,0,67,0
+2019,Motorcyclist,26-39,Major Cities,1720,9903,43,1728,8
+2019,Motorcyclist,26-39,Regional,602,2799,6,603,1
+2019,Motorcyclist,26-39,Remote,62,144,0,62,0
+2019,Motorcyclist,40-64,Major Cities,2111,14031,35,2114,3
+2019,Motorcyclist,40-64,Regional,1062,9025,16,1064,2
+2019,Motorcyclist,40-64,Remote,58,495,0,58,0
+2019,Motorcyclist,65-74,Major Cities,214,1743,39,218,4
+2019,Motorcyclist,65-74,Regional,159,1281,1,160,1
+2019,Motorcyclist,65-74,Remote,7,18,0,7,0
+2019,Motorcyclist,75+,Major Cities,58,1025,3,59,1
+2019,Motorcyclist,75+,Regional,70,523,4,73,3
+2019,Motorcyclist,75+,Remote,2,2,0,2,0
+2019,Motorcyclist,8-16,Major Cities,178,529,1,179,1
+2019,Motorcyclist,8-16,Regional,222,590,0,222,0
+2019,Motorcyclist,8-16,Remote,57,155,0,57,0
+2019,Pedal cyclist,0-7,Major Cities,128,251,0,128,0
+2019,Pedal cyclist,0-7,Regional,66,86,0,66,0
+2019,Pedal cyclist,0-7,Remote,9,23,0,9,0
+2019,Pedal cyclist,17-25,Major Cities,530,1362,0,530,0
+2019,Pedal cyclist,17-25,Regional,117,277,0,117,0
+2019,Pedal cyclist,17-25,Remote,13,22,0,13,0
+2019,Pedal cyclist,26-39,Major Cities,1259,3166,1,1260,1
+2019,Pedal cyclist,26-39,Regional,219,636,0,219,0
+2019,Pedal cyclist,26-39,Remote,17,44,0,17,0
+2019,Pedal cyclist,40-64,Major Cities,2394,7784,5,2396,2
+2019,Pedal cyclist,40-64,Regional,530,2063,2,531,1
+2019,Pedal cyclist,40-64,Remote,29,191,0,29,0
+2019,Pedal cyclist,65-74,Major Cities,427,2564,0,427,0
+2019,Pedal cyclist,65-74,Regional,131,658,0,131,0
+2019,Pedal cyclist,65-74,Remote,3,10,0,3,0
+2019,Pedal cyclist,75+,Major Cities,131,1161,23,133,2
+2019,Pedal cyclist,75+,Regional,43,413,0,43,0
+2019,Pedal cyclist,75+,Remote,1,8,0,1,0
+2019,Pedal cyclist,8-16,Major Cities,689,1121,0,689,0
+2019,Pedal cyclist,8-16,Regional,315,535,0,315,0
+2019,Pedal cyclist,8-16,Remote,33,53,0,33,0
+2019,Pedestrian,0-7,Major Cities,87,464,0,87,0
+2019,Pedestrian,0-7,Regional,25,56,0,25,0
+2019,Pedestrian,0-7,Remote,6,52,0,6,0
+2019,Pedestrian,17-25,Major Cities,317,2754,43,323,6
+2019,Pedestrian,17-25,Regional,65,604,10,67,2
+2019,Pedestrian,17-25,Remote,7,52,0,7,0
+2019,Pedestrian,26-39,Major Cities,386,2956,12,388,2
+2019,Pedestrian,26-39,Regional,86,666,2,87,1
+2019,Pedestrian,26-39,Remote,18,199,0,18,0
+2019,Pedestrian,40-64,Major Cities,545,5942,69,553,8
+2019,Pedestrian,40-64,Regional,120,1400,8,121,1
+2019,Pedestrian,40-64,Remote,29,155,0,29,0
+2019,Pedestrian,65-74,Major Cities,224,3393,25,230,6
+2019,Pedestrian,65-74,Regional,53,658,0,53,0
+2019,Pedestrian,65-74,Remote,5,61,0,5,0
+2019,Pedestrian,75+,Major Cities,279,5848,93,298,19
+2019,Pedestrian,75+,Regional,62,1115,23,64,2
+2019,Pedestrian,8-16,Major Cities,220,835,0,220,0
+2019,Pedestrian,8-16,Regional,59,324,2,60,1
+2019,Pedestrian,8-16,Remote,5,53,0,5,0
+2020,Car driver,0-7,Major Cities,2,2,0,2,0
+2020,Car driver,0-7,Regional,4,4,0,4,0
+2020,Car driver,17-25,Major Cities,1815,5247,9,1818,3
+2020,Car driver,17-25,Regional,1066,3775,24,1069,3
+2020,Car driver,17-25,Remote,112,452,0,112,0
+2020,Car driver,26-39,Major Cities,2164,6746,17,2167,3
+2020,Car driver,26-39,Regional,894,4006,25,894,0
+2020,Car driver,26-39,Remote,108,494,0,108,0
+2020,Car driver,40-64,Major Cities,2449,8971,16,2450,1
+2020,Car driver,40-64,Regional,1121,7763,5,1121,0
+2020,Car driver,40-64,Remote,113,722,0,113,0
+2020,Car driver,65-74,Major Cities,648,3730,9,650,2
+2020,Car driver,65-74,Regional,314,2521,13,317,3
+2020,Car driver,65-74,Remote,19,108,2,20,1
+2020,Car driver,75+,Major Cities,741,5458,43,746,5
+2020,Car driver,75+,Regional,367,4173,27,371,4
+2020,Car driver,75+,Remote,13,94,9,14,1
+2020,Car driver,8-16,Major Cities,29,171,0,29,0
+2020,Car driver,8-16,Regional,32,136,0,32,0
+2020,Car driver,8-16,Remote,4,4,0,4,0
+2020,Car passenger,0-7,Major Cities,170,431,1,171,1
+2020,Car passenger,0-7,Regional,107,876,0,107,0
+2020,Car passenger,0-7,Remote,12,29,0,12,0
+2020,Car passenger,17-25,Major Cities,750,3579,10,751,1
+2020,Car passenger,17-25,Regional,410,2740,15,411,1
+2020,Car passenger,17-25,Remote,57,246,0,57,0
+2020,Car passenger,26-39,Major Cities,478,1592,1,479,1
+2020,Car passenger,26-39,Regional,242,915,0,242,0
+2020,Car passenger,26-39,Remote,64,354,0,64,0
+2020,Car passenger,40-64,Major Cities,469,2596,1,470,1
+2020,Car passenger,40-64,Regional,251,1304,0,251,0
+2020,Car passenger,40-64,Remote,46,443,0,46,0
+2020,Car passenger,65-74,Major Cities,177,1469,0,177,0
+2020,Car passenger,65-74,Regional,109,1379,0,109,0
+2020,Car passenger,65-74,Remote,4,19,0,4,0
+2020,Car passenger,75+,Major Cities,234,2025,22,238,4
+2020,Car passenger,75+,Regional,97,982,2,98,1
+2020,Car passenger,75+,Remote,3,42,0,3,0
+2020,Car passenger,8-16,Major Cities,308,1274,0,308,0
+2020,Car passenger,8-16,Regional,196,700,0,196,0
+2020,Car passenger,8-16,Remote,22,55,0,22,0
+2020,Motorcyclist,0-7,Major Cities,7,8,0,7,0
+2020,Motorcyclist,0-7,Regional,17,100,0,17,0
+2020,Motorcyclist,0-7,Remote,8,8,0,8,0
+2020,Motorcyclist,17-25,Major Cities,1245,5540,6,1248,3
+2020,Motorcyclist,17-25,Regional,681,2479,7,681,0
+2020,Motorcyclist,17-25,Remote,91,460,0,91,0
+2020,Motorcyclist,26-39,Major Cities,1611,8686,21,1614,3
+2020,Motorcyclist,26-39,Regional,744,3565,0,744,0
+2020,Motorcyclist,26-39,Remote,78,281,0,78,0
+2020,Motorcyclist,40-64,Major Cities,1959,12660,23,1963,4
+2020,Motorcyclist,40-64,Regional,1016,6863,1,1017,1
+2020,Motorcyclist,40-64,Remote,67,338,0,67,0
+2020,Motorcyclist,65-74,Major Cities,214,2081,9,215,1
+2020,Motorcyclist,65-74,Regional,157,1186,0,157,0
+2020,Motorcyclist,65-74,Remote,6,14,0,6,0
+2020,Motorcyclist,75+,Major Cities,43,819,5,45,2
+2020,Motorcyclist,75+,Regional,31,570,0,31,0
+2020,Motorcyclist,75+,Remote,1,4,0,1,0
+2020,Motorcyclist,8-16,Major Cities,186,528,0,186,0
+2020,Motorcyclist,8-16,Regional,284,806,0,284,0
+2020,Motorcyclist,8-16,Remote,64,193,0,64,0
+2020,Pedal cyclist,0-7,Major Cities,189,240,0,189,0
+2020,Pedal cyclist,0-7,Regional,62,91,0,62,0
+2020,Pedal cyclist,0-7,Remote,7,15,0,7,0
+2020,Pedal cyclist,17-25,Major Cities,580,1071,0,580,0
+2020,Pedal cyclist,17-25,Regional,140,301,0,140,0
+2020,Pedal cyclist,17-25,Remote,3,4,0,3,0
+2020,Pedal cyclist,26-39,Major Cities,1323,3013,18,1325,2
+2020,Pedal cyclist,26-39,Regional,244,551,0,244,0
+2020,Pedal cyclist,26-39,Remote,14,17,0,14,0
+2020,Pedal cyclist,40-64,Major Cities,2674,7798,14,2677,3
+2020,Pedal cyclist,40-64,Regional,590,2635,9,593,3
+2020,Pedal cyclist,40-64,Remote,27,68,0,27,0
+2020,Pedal cyclist,65-74,Major Cities,522,2859,16,523,1
+2020,Pedal cyclist,65-74,Regional,155,883,0,155,0
+2020,Pedal cyclist,65-74,Remote,10,13,0,10,0
+2020,Pedal cyclist,75+,Major Cities,168,1219,8,169,1
+2020,Pedal cyclist,75+,Regional,80,728,0,80,0
+2020,Pedal cyclist,75+,Remote,3,6,0,3,0
+2020,Pedal cyclist,8-16,Major Cities,967,1858,0,967,0
+2020,Pedal cyclist,8-16,Regional,347,653,0,347,0
+2020,Pedal cyclist,8-16,Remote,29,48,0,29,0
+2020,Pedestrian,0-7,Major Cities,78,188,0,78,0
+2020,Pedestrian,0-7,Regional,20,65,0,20,0
+2020,Pedestrian,0-7,Remote,1,1,0,1,0
+2020,Pedestrian,17-25,Major Cities,226,1760,4,227,1
+2020,Pedestrian,17-25,Regional,73,416,0,73,0
+2020,Pedestrian,17-25,Remote,9,23,0,9,0
+2020,Pedestrian,26-39,Major Cities,256,2449,36,259,3
+2020,Pedestrian,26-39,Regional,93,672,1,93,0
+2020,Pedestrian,26-39,Remote,20,129,0,20,0
+2020,Pedestrian,40-64,Major Cities,408,4506,29,411,3
+2020,Pedestrian,40-64,Regional,115,1365,13,117,2
+2020,Pedestrian,40-64,Remote,28,204,1,29,1
+2020,Pedestrian,65-74,Major Cities,176,2930,8,178,2
+2020,Pedestrian,65-74,Regional,47,545,0,47,0
+2020,Pedestrian,65-74,Remote,6,72,0,6,0
+2020,Pedestrian,75+,Major Cities,188,3958,24,193,5
+2020,Pedestrian,75+,Regional,49,725,60,53,4
+2020,Pedestrian,75+,Remote,1,29,0,1,0
+2020,Pedestrian,8-16,Major Cities,185,868,5,186,1
+2020,Pedestrian,8-16,Regional,45,147,0,45,0
+2020,Pedestrian,8-16,Remote,2,2,0,2,0
+2021,Car driver,0-7,Major Cities,5,14,0,5,0
+2021,Car driver,0-7,Regional,4,8,0,4,0
+2021,Car driver,17-25,Major Cities,1932,5665,0,1932,0
+2021,Car driver,17-25,Regional,1181,5790,0,1181,0
+2021,Car driver,17-25,Remote,111,360,0,111,0
+2021,Car driver,26-39,Major Cities,2424,7303,0,2424,0
+2021,Car driver,26-39,Regional,968,4678,0,968,0
+2021,Car driver,26-39,Remote,95,938,0,95,0
+2021,Car driver,40-64,Major Cities,2704,9619,0,2704,0
+2021,Car driver,40-64,Regional,1201,6938,0,1201,0
+2021,Car driver,40-64,Remote,103,720,0,103,0
+2021,Car driver,65-74,Major Cities,743,3468,0,743,0
+2021,Car driver,65-74,Regional,350,2880,0,350,0
+2021,Car driver,65-74,Remote,21,167,0,21,0
+2021,Car driver,75+,Major Cities,834,6811,0,834,0
+2021,Car driver,75+,Regional,401,4286,0,401,0
+2021,Car driver,75+,Remote,14,659,0,14,0
+2021,Car driver,8-16,Major Cities,39,207,0,39,0
+2021,Car driver,8-16,Regional,21,163,0,21,0
+2021,Car driver,8-16,Remote,6,73,0,6,0
+2021,Car passenger,0-7,Major Cities,172,419,0,172,0
+2021,Car passenger,0-7,Regional,96,420,0,96,0
+2021,Car passenger,0-7,Remote,13,24,0,13,0
+2021,Car passenger,17-25,Major Cities,711,2587,0,711,0
+2021,Car passenger,17-25,Regional,395,1807,0,395,0
+2021,Car passenger,17-25,Remote,68,242,0,68,0
+2021,Car passenger,26-39,Major Cities,537,2057,0,537,0
+2021,Car passenger,26-39,Regional,204,1016,0,204,0
+2021,Car passenger,26-39,Remote,48,261,0,48,0
+2021,Car passenger,40-64,Major Cities,578,2563,0,578,0
+2021,Car passenger,40-64,Regional,285,1248,0,285,0
+2021,Car passenger,40-64,Remote,48,385,0,48,0
+2021,Car passenger,65-74,Major Cities,174,864,0,174,0
+2021,Car passenger,65-74,Regional,97,1057,0,97,0
+2021,Car passenger,65-74,Remote,14,46,0,14,0
+2021,Car passenger,75+,Major Cities,260,2245,0,260,0
+2021,Car passenger,75+,Regional,111,1312,0,111,0
+2021,Car passenger,75+,Remote,4,16,0,4,0
+2021,Car passenger,8-16,Major Cities,345,1273,0,345,0
+2021,Car passenger,8-16,Regional,217,921,0,217,0
+2021,Car passenger,8-16,Remote,29,85,0,29,0
+2021,Motorcyclist,0-7,Major Cities,10,15,0,10,0
+2021,Motorcyclist,0-7,Regional,21,29,0,21,0
+2021,Motorcyclist,0-7,Remote,5,9,0,5,0
+2021,Motorcyclist,17-25,Major Cities,1234,6044,0,1234,0
+2021,Motorcyclist,17-25,Regional,641,2848,0,641,0
+2021,Motorcyclist,17-25,Remote,76,246,0,76,0
+2021,Motorcyclist,26-39,Major Cities,1662,8245,0,1662,0
+2021,Motorcyclist,26-39,Regional,673,2959,0,673,0
+2021,Motorcyclist,26-39,Remote,85,323,0,85,0
+2021,Motorcyclist,40-64,Major Cities,2091,14471,0,2091,0
+2021,Motorcyclist,40-64,Regional,1086,7077,0,1086,0
+2021,Motorcyclist,40-64,Remote,57,339,0,57,0
+2021,Motorcyclist,65-74,Major Cities,249,2061,0,249,0
+2021,Motorcyclist,65-74,Regional,147,1183,0,147,0
+2021,Motorcyclist,65-74,Remote,6,52,0,6,0
+2021,Motorcyclist,75+,Major Cities,65,586,0,65,0
+2021,Motorcyclist,75+,Regional,45,681,0,45,0
+2021,Motorcyclist,75+,Remote,2,5,0,2,0
+2021,Motorcyclist,8-16,Major Cities,208,935,0,208,0
+2021,Motorcyclist,8-16,Regional,307,779,0,307,0
+2021,Motorcyclist,8-16,Remote,59,156,0,59,0
+2021,Pedal cyclist,0-7,Major Cities,162,275,0,162,0
+2021,Pedal cyclist,0-7,Regional,46,76,0,46,0
+2021,Pedal cyclist,0-7,Remote,9,20,0,9,0
+2021,Pedal cyclist,17-25,Major Cities,566,1207,0,566,0
+2021,Pedal cyclist,17-25,Regional,133,444,0,133,0
+2021,Pedal cyclist,17-25,Remote,6,10,0,6,0
+2021,Pedal cyclist,26-39,Major Cities,1244,2922,0,1244,0
+2021,Pedal cyclist,26-39,Regional,225,886,0,225,0
+2021,Pedal cyclist,26-39,Remote,10,30,0,10,0
+2021,Pedal cyclist,40-64,Major Cities,2713,8785,0,2713,0
+2021,Pedal cyclist,40-64,Regional,620,2741,0,620,0
+2021,Pedal cyclist,40-64,Remote,26,82,0,26,0
+2021,Pedal cyclist,65-74,Major Cities,554,3445,0,554,0
+2021,Pedal cyclist,65-74,Regional,192,1186,0,192,0
+2021,Pedal cyclist,65-74,Remote,2,23,0,2,0
+2021,Pedal cyclist,75+,Major Cities,209,1090,0,209,0
+2021,Pedal cyclist,75+,Regional,73,731,0,73,0
+2021,Pedal cyclist,75+,Remote,2,8,0,2,0
+2021,Pedal cyclist,8-16,Major Cities,864,1369,0,864,0
+2021,Pedal cyclist,8-16,Regional,356,903,0,356,0
+2021,Pedal cyclist,8-16,Remote,28,51,0,28,0
+2021,Pedestrian,0-7,Major Cities,86,260,0,86,0
+2021,Pedestrian,0-7,Regional,31,132,0,31,0
+2021,Pedestrian,0-7,Remote,6,43,0,6,0
+2021,Pedestrian,17-25,Major Cities,245,1427,0,245,0
+2021,Pedestrian,17-25,Regional,56,732,0,56,0
+2021,Pedestrian,17-25,Remote,22,121,0,22,0
+2021,Pedestrian,26-39,Major Cities,320,3100,0,320,0
+2021,Pedestrian,26-39,Regional,82,672,0,82,0
+2021,Pedestrian,26-39,Remote,18,123,0,18,0
+2021,Pedestrian,40-64,Major Cities,455,4696,0,455,0
+2021,Pedestrian,40-64,Regional,132,1508,0,132,0
+2021,Pedestrian,40-64,Remote,20,254,0,20,0
+2021,Pedestrian,65-74,Major Cities,192,3270,0,192,0
+2021,Pedestrian,65-74,Regional,45,506,0,45,0
+2021,Pedestrian,65-74,Remote,2,14,0,2,0
+2021,Pedestrian,75+,Major Cities,222,3561,0,222,0
+2021,Pedestrian,75+,Regional,55,884,0,55,0
+2021,Pedestrian,8-16,Major Cities,210,620,0,210,0
+2021,Pedestrian,8-16,Regional,66,278,0,66,0
+2021,Pedestrian,8-16,Remote,5,16,0,5,0

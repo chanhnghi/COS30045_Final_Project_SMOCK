@@ -1,0 +1,29 @@
+road_user,counterparty_group,hospitalisations
+Car driver,"Car, pick-up or van",73697
+Car driver,Fixed object,32732
+Car driver,Heavy vehicle or bus,5842
+Car driver,No collision,19494
+Car driver,Other or unspecified,1612
+Car driver,Other vehicle or person,1686
+Car passenger,"Car, pick-up or van",27538
+Car passenger,Fixed object,11148
+Car passenger,Heavy vehicle or bus,1956
+Car passenger,No collision,11074
+Car passenger,Other or unspecified,836
+Car passenger,Other vehicle or person,689
+Motorcyclist,"Car, pick-up or van",23724
+Motorcyclist,Fixed object,8676
+Motorcyclist,Heavy vehicle or bus,919
+Motorcyclist,No collision,37934
+Motorcyclist,Other or unspecified,16910
+Motorcyclist,Other vehicle or person,4159
+Pedal cyclist,"Car, pick-up or van",16124
+Pedal cyclist,Fixed object,4207
+Pedal cyclist,Heavy vehicle or bus,626
+Pedal cyclist,No collision,33421
+Pedal cyclist,Other or unspecified,16270
+Pedal cyclist,Other vehicle or person,4714
+Pedestrian,"Car, pick-up or van",25056
+Pedestrian,Heavy vehicle or bus,1185
+Pedestrian,Other or unspecified,805
+Pedestrian,Other vehicle or person,1486

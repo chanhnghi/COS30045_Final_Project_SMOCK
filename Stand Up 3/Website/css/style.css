@@ -1,0 +1,229 @@
+/* Team SMOCK story page: white ground, near-black text, soft red for the one focus mark, soft yellow bands.
+   Anton for h1/h2 only; Work Sans everywhere else. Everything sits in a centred container. */
+
+:root {
+  --bg: #ffffff;
+  --ink: #1f1f1d;
+  --muted: #5b5b57;
+  --red: #c4524a;          /* focus marks and graphics */
+  --red-text: #a8403a;     /* red as text: 6:1 on white, 5:1 on the yellow band */
+  --yellow-band: #fbefc6;
+  --yellow: #f2cf66;       /* small accents only, never text on white */
+  --grey: #bdbbb5;         /* context fill */
+  --grey-line: #a8a6a0;    /* context lines */
+  --grey-dark: #8f8d87;    /* neutral marks */
+  --grey-deep: #4a4a47;    /* darkest context fill (stacked bars) */
+  --grey-pale: #dedcd6;    /* lightest context fill */
+  --surface: #f6f5f1;
+
+  --gutter: clamp(16px, 5vw, 32px);
+  --section: clamp(56px, 8vw, 104px);
+  --chart-font: clamp(12px, 0.7rem + 0.25vw, 14px);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Work Sans", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 3px; }
+p { margin: 0 0 1em; max-width: 62ch; }
+strong { font-weight: 600; }
+
+.wrap { width: min(100% - 2 * var(--gutter), 1180px); margin-inline: auto; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.skip { position: absolute; left: 8px; top: -60px; background: var(--ink); color: #fff; padding: 10px 16px; z-index: 20; }
+.skip:focus { top: 8px; }
+
+h1, h2, .wordmark {
+  font-family: "Anton", Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  line-height: 1.12;
+  margin: 0 0 20px;
+}
+h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 3.75rem); }
+h2 { font-size: clamp(1.5rem, 1rem + 2.4vw, 2.75rem); margin-bottom: 28px; }
+h3 { font-size: 1.125rem; font-weight: 600; margin: 0 0 6px; }
+.note { color: var(--muted); font-size: 1rem; }
+.hint { color: var(--muted); font-size: 1rem; margin-bottom: 12px; max-width: none; }
+.lead { font-size: 1.1875rem; max-width: 60ch; }
+
+/* Navigation */
+.nav { background: var(--bg); }
+.nav__bar { display: flex; align-items: center; gap: 24px; padding-block: 12px; }
+.wordmark { font-size: 1.375rem; text-decoration: none; margin: 0; }
+.nav nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-left: auto; }
+.nav nav a { text-decoration: none; font-weight: 600; font-size: 1rem; padding: 6px 0; }
+.nav nav a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .nav__bar { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .nav nav { margin-left: 0; gap: 2px 16px; }
+}
+
+/* Buttons and filters */
+.button, .buttons button, .filters select {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+.button { background: var(--ink); color: #fff; }
+.button--quiet { background: var(--bg); color: var(--ink); }
+.buttons button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.button:hover, .buttons button:hover, .filters select:hover { background: var(--grey-pale); color: var(--ink); }
+.buttons button[aria-pressed="true"]:hover { background: #3a3a37; color: #fff; }
+.button:focus-visible, .buttons button:focus-visible, a:focus-visible, summary:focus-visible,
+select:focus-visible, svg [tabindex]:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.focus-note { display: inline-block; white-space: nowrap; font-weight: 600; color: var(--ink); }
+.user-pick {
+  font: inherit; font-weight: 600; min-height: 44px; margin-left: 6px; padding: 6px 10px;
+  border: 2px solid var(--ink); border-radius: 8px; background: var(--bg); color: var(--ink); cursor: pointer;
+}
+.user-pick:hover { background: var(--grey-pale); }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.controls-label { font-weight: 600; margin: 24px 0 10px; }
+
+/* Hero */
+.hero { padding-block: clamp(32px, 6vw, 72px) var(--section); }
+.hero__grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+@media (min-width: 900px) { .hero__grid { grid-template-columns: 6fr 5fr; gap: 56px; } }
+.hero__lead { font-size: 1.1875rem; margin-bottom: 1em; }
+.counter { margin: 0 0 24px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+#counter { font-size: clamp(3rem, 2rem + 4.5vw, 4.75rem); font-weight: 600; line-height: 1.05; color: var(--red-text); font-variant-numeric: tabular-nums; }
+.counter__unit { font-size: 1.375rem; font-weight: 600; }
+.hero__photo { margin: 0; border-bottom: 8px solid var(--yellow); }
+.hero__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px 8px 0 0; }
+
+/* Sections: heading on top, text left, chart right (stacked on phones) */
+.section { padding-block: var(--section) 0; }
+.section:last-of-type { padding-bottom: var(--section); }
+.band { background: var(--yellow-band); padding-block: var(--section); margin-top: var(--section); }
+.band + .section { padding-top: var(--section); }
+.story { display: grid; grid-template-columns: 1fr; gap: 24px 48px; align-items: start; }
+@media (min-width: 900px) {
+  .story { grid-template-columns: 5fr 7fr; }
+  .story--stack { grid-template-columns: 1fr; }
+  .story--stack .story__text { max-width: 760px; }
+}
+.story__chart { margin: 0; min-width: 0; }
+/* Chart title: says what is plotted, the unit and the years; the section heading carries the finding */
+.chart-title { font-size: 1.125rem; font-weight: 600; line-height: 1.35; color: var(--ink); margin: 0 0 12px; max-width: 60ch; }
+.chart { width: 100%; }
+.chart svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.photo { margin: 24px 0 0; }
+.photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+
+/* Chart text: 12px or more, a little larger on wide screens */
+.chart svg { color: var(--muted); fill: var(--muted); }
+.chart text { font-family: "Work Sans", system-ui, sans-serif; font-size: var(--chart-font); }
+.axis line, .axis path { stroke: var(--grey-line); }
+.chart .value-label--strong { fill: var(--ink); font-weight: 600; }
+.chart .value-label--focus { fill: var(--red-text); }
+.chart .annotation { fill: var(--ink); }
+.cell-value { font-variant-numeric: tabular-nums; }
+.chart circle, .chart rect, .chart path { transition: opacity 200ms; }
+.tooltip {
+  position: absolute; z-index: 10; pointer-events: none; opacity: 0;
+  background: var(--ink); color: #fff; padding: 8px 12px; border-radius: 6px;
+  font-size: 0.9375rem; line-height: 1.4; max-width: min(280px, calc(100vw - 16px));
+}
+
+/* Show the data */
+.data { margin-top: 16px; }
+.data summary, .faq summary { cursor: pointer; font-weight: 600; padding: 8px 0; min-height: 44px; }
+/* A white framed card, the same on white and yellow sections */
+.table-wrap {
+  overflow: auto; max-height: 440px; margin-top: 8px;
+  background: #ffffff; border: 1px solid var(--grey-pale); border-radius: 8px;
+}
+.table-wrap table { border-collapse: collapse; font-size: 1rem; width: 100%; font-variant-numeric: tabular-nums; }
+.table-wrap th, .table-wrap td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #ecebe6; vertical-align: bottom; }
+.table-wrap th { position: sticky; top: 0; background: #ffffff; font-size: 0.9375rem; font-weight: 600; line-height: 1.35; border-bottom: 2px solid var(--ink); }
+.table-wrap td:first-child { white-space: nowrap; }
+/* Numbers line up on the right; labels and years stay left */
+.table-wrap .num { text-align: right; }
+.table-wrap tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .table-wrap table { font-size: 0.875rem; }
+  .table-wrap th, .table-wrap td { padding: 8px 10px; }
+}
+
+/* Research box and photo: grey surface, no yellow, so the First Nations section avoids flag colours */
+.research { margin-top: 56px; background: var(--surface); border-left: 6px solid var(--grey-dark); padding: 24px clamp(16px, 4vw, 40px); border-radius: 0 8px 8px 0; }
+.research h3 { font-size: 1.375rem; margin-bottom: 12px; }
+.research ul { margin: 0; padding-left: 1.2em; max-width: 78ch; }
+.research li { margin-bottom: 0.8em; }
+
+/* What each of us can do: a plain list */
+.actions { list-style: none; margin: 0; padding: 0; max-width: 860px; }
+.actions li { padding: 0 0 28px; }
+.actions p { margin: 0; max-width: 70ch; }
+.actions a { font-weight: 600; display: inline-block; margin-top: 4px; }
+
+/* Explore */
+.filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; margin: 8px 0 24px; padding: 20px; background: var(--surface); border-radius: 8px; }
+.filters label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.filters select { appearance: auto; min-width: 190px; font-weight: 400; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 24px; }
+.summary div { border-top: 4px solid var(--yellow); padding-top: 10px; }
+.summary dt { color: var(--muted); font-size: 1rem; }
+.summary dd { margin: 4px 0 0; font-size: clamp(1.75rem, 1.2rem + 2vw, 2.5rem); font-weight: 600; color: var(--red-text); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.explore__chart { margin: 0; }
+@media (max-width: 640px) { .summary { grid-template-columns: 1fr; } .filters select { min-width: 0; width: 100%; } .filters label { width: 100%; } }
+
+/* FAQ */
+.faq__list { display: grid; gap: 8px 24px; align-items: start; }
+@media (min-width: 900px) { .faq__list { grid-template-columns: 1fr 1fr; } }
+.faq details { background: var(--surface); border-radius: 8px; padding: 4px 16px; }
+.faq details p { margin: 4px 0 16px; }
+
+/* Footer */
+/* Dark block so the page clearly ends here. Neutral greys only: black with yellow or red beside the
+   Acknowledgement of Country would echo the Aboriginal flag, which the First Nations section also avoids. */
+.footer {
+  margin-top: var(--section); padding-block: 56px 40px;
+  background: var(--ink); color: #e9e7e1;
+}
+.footer p { font-size: 1rem; max-width: none; }
+.footer strong { color: #ffffff; }
+.footer a { color: #ffffff; text-decoration-thickness: 1px; }
+.footer a:hover { text-decoration-thickness: 2px; }
+.footer a:focus-visible { outline-color: #ffffff; }
+.footer__country {
+  max-width: 70ch; font-size: 1.0625rem; font-weight: 600; color: #ffffff;
+  margin-bottom: 32px; padding-left: 16px; border-left: 4px solid var(--grey-dark);
+}
+.footer__cols { display: grid; grid-template-columns: 1fr; gap: 0 40px; padding-top: 28px; border-top: 1px solid #4a4a47; }
+@media (min-width: 760px) { .footer__cols { grid-template-columns: 1fr 1fr; } }
+.footer__top { display: inline-block; margin-top: 8px; font-weight: 600; }
+
+/* Motion: only for readers who have not asked for less. Without it the page is complete and still. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  /* No section entrances: content is never hidden, so full-page screenshots and printouts are complete.
+     The storytelling motion is the hero counter and the line draw-in. */
+  .button, .buttons button { transition: background-color 160ms var(--ease), color 160ms var(--ease); }
+}
