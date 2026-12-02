@@ -114,6 +114,9 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
    First Nations section avoids the colours of the Aboriginal flag. */
 .photo { margin: 0; }
 .photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+.photo--small { margin-top: 16px; }
+.photo--small img { aspect-ratio: 16 / 9; }
+.photo--small figcaption { margin-top: 6px; font-size: 0.9375rem; }
 .research { margin-top: 32px; background: var(--surface); border-left: 6px solid var(--grey-dark); padding: 20px clamp(16px, 3vw, 32px); border-radius: 0 4px 4px 0; }
 .research h3 { font-size: 1.25rem; margin: 0 0 10px; }
 .research ul { margin: 0; padding-left: 1.2em; max-width: 82ch; }
