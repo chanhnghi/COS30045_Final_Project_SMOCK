@@ -1,6 +1,6 @@
-road_user,hospitalisations,bed_days_per_case,deaths_per_1000,share_of_cases_pct,share_of_deaths_pct
-Car driver,135063,4.53,4.9,32.9,31.5
-Car passenger,53241,4.77,6.3,13.0,15.8
-Motorcyclist,92322,5.44,3.5,22.5,15.0
-Pedal cyclist,75362,2.94,1.6,18.3,5.8
-Pedestrian,28532,9.1,19.3,6.9,26.4
+"road_user","hospitalisations","bed_days_per_case","deaths_per_1000","share_of_cases_pct","share_of_deaths_pct"
+"Car driver",135063,4.53,4.9,32.9,31.5
+"Car passenger",53241,4.77,6.3,13,15.8
+"Motorcyclist",92322,5.44,3.5,22.5,15
+"Pedal cyclist",75362,2.94,1.6,18.3,5.8
+"Pedestrian",28532,9.1,19.3,6.9,26.4

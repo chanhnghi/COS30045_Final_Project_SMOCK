@@ -2,7 +2,7 @@
 
 All files come from BITRE's *Hospitalised Injury* publication (September 2023), sheet `raw`, filtered to `Cause of injury = Traffic` (410,884 admissions, 2011 to 2021). Blank `Count of cases`, `Died_cases` and `Died_bed_days` cells are zero.
 
-The team must rebuild each file in KNIME with a **CSV Writer** node, using the same file name and the same columns, so the website keeps working.
+Every file is written by a **CSV Writer** node (the last row of each section box) in `Final/SMOCK_FinalProject_v2.knwf` into the workflow's `data/export/` folder, then copied here unchanged. All 5,943 values were checked against an independent recalculation from the BITRE raw sheet.
 
 | File | Columns | How it was derived |
 | --- | --- | --- |
