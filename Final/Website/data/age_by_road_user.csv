@@ -1,0 +1,36 @@
+"age_group","road_user","hospitalisations","bed_days_per_case"
+"0-7","Car driver",44,4.18
+"0-7","Car passenger",3423,3.94
+"0-7","Motorcyclist",382,2.4
+"0-7","Pedal cyclist",2297,1.59
+"0-7","Pedestrian",1450,4.1
+"17-25","Car driver",33297,3.56
+"17-25","Car passenger",14810,4.29
+"17-25","Motorcyclist",23005,4.31
+"17-25","Pedal cyclist",8127,2.16
+"17-25","Pedestrian",4807,6.21
+"26-39","Car driver",35255,3.69
+"26-39","Car passenger",9693,4.29
+"26-39","Motorcyclist",26312,5.07
+"26-39","Pedal cyclist",16735,2.34
+"26-39","Pedestrian",5338,7.34
+"40-64","Car driver",42381,4.43
+"40-64","Car passenger",10395,4.71
+"40-64","Motorcyclist",33479,6.43
+"40-64","Pedal cyclist",30364,3.3
+"40-64","Pedestrian",7307,10.27
+"65-74","Car driver",11219,6.19
+"65-74","Car passenger",3768,6.55
+"65-74","Motorcyclist",3100,8.91
+"65-74","Pedal cyclist",5115,5.45
+"65-74","Pedestrian",2772,13.43
+"75+","Car driver",12210,8.41
+"75+","Car passenger",4566,8.33
+"75+","Motorcyclist",885,11.8
+"75+","Pedal cyclist",1784,7.13
+"75+","Pedestrian",3656,15.76
+"8-16","Car driver",657,4.11
+"8-16","Car passenger",6586,3.64
+"8-16","Motorcyclist",5159,3.05
+"8-16","Pedal cyclist",10940,1.87
+"8-16","Pedestrian",3202,4.61

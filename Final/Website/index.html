@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<!--
+  COS30045 Final Project, Team SMOCK.
+  GenAI: page structure and text drafted with Claude (prompt: "plain-English data story page, 'Who gets hurt on our roads?',
+  from the team's website spec"). Text, design choices and numbers reviewed and edited by the team.
+-->
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Road safety is everyone's job: road crash hospital admissions in Australia</title>
+  <meta name="description" content="A data story about who is admitted to hospital after road crashes in Australia, 2011 to 2021, and what it means for every road user and for First Nations people in remote areas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the story</a>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="wordmark" href="#top">SMOCK</a>
+      <nav aria-label="Sections">
+        <a href="#trend">Overview</a>
+        <a href="#who">Everyone</a>
+        <a href="#collisions">Collisions</a>
+        <a href="#severity">On foot</a>
+        <a href="#ages">Ages</a>
+        <a href="#where">Remote</a>
+        <a href="#explore">Explore</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-title">Road safety is everyone's job</h1>
+          <p class="hero__lead">
+            Every day, about 100 Australians are admitted to hospital after a road crash: drivers, passengers, riders, cyclists and people on foot.
+            Many crashes involve no other vehicle, people walking are hurt hardest, and First Nations people in remote areas carry a growing share.
+            This story shows who gets hurt, and what each of us can do.
+          </p>
+          <p class="counter"><span id="counter" aria-hidden="true">410,884</span><span class="sr-only">410,884</span> <span class="counter__unit">people admitted to hospital after a road crash, 2011 to 2021</span></p>
+          <a class="button" href="#trend">Start the story</a>
+        </div>
+        <figure class="hero__photo">
+          <img src="assets/pedestriancrossingaustralia.jpg" width="1920" height="1440"
+               alt="A quiet suburban street with a marked pedestrian crossing, two yellow walking-figure signs and a car approaching">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section reveal" id="trend" aria-labelledby="trend-title">
+      <div class="wrap">
+        <h2 id="trend-title">Admissions rose 16% in ten years</h2>
+        <div class="story">
+          <div class="story__text">
+            <p>Yearly admissions after road crashes went from <strong>34,033</strong> in 2011 to <strong>39,505</strong> in 2021.</p>
+            <p>The one clear dip was 2020, when COVID-19 restrictions kept many people at home.</p>
+            <p class="hint" id="hint-trend">Hover over a point, or press Tab and then the arrow keys, to read each year.</p>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">Road crash hospital admissions per year, Australia, 2011–2021</h3>
+            <div id="chart-trend" class="chart"></div>
+            <details class="data"><summary>Show the data</summary><div id="table-trend" class="table-wrap"></div></details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="who" aria-labelledby="who-title">
+      <div class="wrap">
+        <h2 id="who-title">Almost half are people in cars</h2>
+        <div class="story">
+          <div class="story__text">
+            <p>Car drivers and passengers make up <strong>46%</strong> of all admissions. This is not only a story about people on foot or on bikes.</p>
+            <p>Pedal cyclists grew fastest: up <strong>51%</strong> in ten years. In 2020, when most groups fell, cyclist cases rose by 14%.</p>
+            <p class="controls-label" id="user-label">Pick a group to follow through the page</p>
+            <div id="user-selector" class="buttons" role="group" aria-labelledby="user-label"></div>
+            <p class="hint">Your choice is highlighted in the next four charts.</p>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">Admissions per year by road user, 2011–2021</h3>
+            <p class="hint" id="hint-who">Click the buttons, hover over the dots, or use the Tab key and arrow keys.</p>
+            <div id="chart-road-users" class="chart"></div>
+            <figcaption class="note">These are counts, not rates. They do not show how many people walk, ride or drive.</figcaption>
+            <details class="data"><summary>Show the data</summary><div id="table-road-users" class="table-wrap"></div></details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="collisions" aria-labelledby="collisions-title">
+      <div class="wrap">
+        <h2 id="collisions-title">4 in 10 crash injuries involve no other vehicle</h2>
+        <div class="story story--stack">
+          <div class="story__text">
+            <p>Across these five groups, <strong>41%</strong> of people admitted hit a fixed object, like a tree or a pole, or had no collision at all. For motorcyclists and cyclists it is about half. Tiredness, speed and distraction matter, whoever we are.</p>
+            <p>People on foot are different: <strong>88%</strong> were hit by a car, pick-up or van.</p>
+            <p class="note">The data shows what people hit, never who was at fault.</p>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">What people hit, as a share of each group's admissions, 2011–2021</h3>
+            <p class="hint" id="hint-collisions">Each bar is one group of people, split by what they hit. Hover over a segment, or use Tab and the arrow keys. <label class="focus-note">Highlighted group: <select class="user-pick"></select></label></p>
+            <div id="chart-collisions" class="chart"></div>
+            <details class="data"><summary>Show the data</summary><div id="table-collisions" class="table-wrap"></div></details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band reveal" id="severity" aria-labelledby="severity-title">
+      <div class="wrap">
+        <h2 id="severity-title">People on foot: fewest cases, hardest hit</h2>
+        <div class="story">
+          <div class="story__text">
+            <p>Pedestrians are <strong>7%</strong> of admissions but <strong>26%</strong> of deaths in hospital.</p>
+            <p>They also stay longest: <strong>9.1 days</strong> per admission, against 2.9 days for cyclists.</p>
+            <p class="note">Days in hospital leave out stays that ended in death. The counting rules changed in July 2015, so compare groups, not years.</p>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">How badly each road user group is hurt, 2011–2021</h3>
+            <div class="buttons toggle" role="group" aria-label="Choose a measure">
+              <button type="button" data-metric="bed_days_per_case" aria-pressed="true">Days in hospital</button>
+              <button type="button" data-metric="deaths_per_1000" aria-pressed="false">Deaths per 1,000</button>
+              <button type="button" data-metric="share" aria-pressed="false">Cases vs deaths</button>
+            </div>
+            <p class="hint" id="hint-severity">Click a button, hover over a bar, or use the Tab key and arrow keys. <label class="focus-note">Highlighted group: <select class="user-pick"></select></label></p>
+            <div id="chart-severity" class="chart"></div>
+            <details class="data"><summary>Show the data</summary><div id="table-severity" class="table-wrap"></div></details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="ages" aria-labelledby="ages-title">
+      <div class="wrap">
+        <h2 id="ages-title">Older people on foot stay in hospital longest</h2>
+        <div class="story">
+          <div class="story__text">
+            <p>Most car drivers admitted are aged 17 to 64. Children aged 8 to 16 are most often hurt on bikes.</p>
+            <p>At age 75 and over, people on foot spend about <strong>16 days</strong> in hospital per admission.</p>
+            <p class="note">Each number is for one age group and one road user, 2011 to 2021.</p>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">Age group by road user, 2011–2021</h3>
+            <div class="buttons toggle" role="group" aria-label="Choose what the colours show">
+              <button type="button" data-metric="bed_days_per_case" aria-pressed="true">Days in hospital</button>
+              <button type="button" data-metric="hospitalisations" aria-pressed="false">Admissions</button>
+            </div>
+            <p class="hint" id="hint-ages">Click a button, hover over a square, or use Tab and the arrow keys. <label class="focus-note">Highlighted group: <select class="user-pick"></select></label></p>
+            <div id="chart-ages" class="chart"></div>
+            <details class="data"><summary>Show the data</summary><div id="table-ages" class="table-wrap"></div></details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section where reveal" id="where" aria-labelledby="where-title">
+      <div class="wrap">
+        <h2 id="where-title">In remote areas, almost half of patients are First Nations people</h2>
+        <div class="story">
+          <div class="story__text">
+            <p>Among people from remote Australia admitted after a road crash in 2021, <strong>45.6%</strong> were First Nations people. In 2011 it was 29.5%.</p>
+            <p>Official road safety reports point to conditions and access, not blame. See the box below.</p>
+            <figure class="photo">
+              <img src="assets/road-train-on-the-stuart-highway.jpg" width="1024" height="768" loading="lazy"
+                   alt="A long road train driving along the Stuart Highway through dry red country">
+            </figure>
+          </div>
+          <figure class="story__chart">
+            <h3 class="chart-title">First Nations patients by remoteness of home, 2011 and 2021</h3>
+            <div class="buttons toggle" role="group" aria-label="Choose share or count">
+              <button type="button" data-measure="first_nations_share_pct" aria-pressed="true">Share (%)</button>
+              <button type="button" data-measure="first_nations" aria-pressed="false">Number of cases</button>
+            </div>
+            <p class="hint" id="hint-remoteness">Click a button, hover over a bar, or use the Tab key and arrow keys.</p>
+            <div id="chart-remoteness" class="chart"></div>
+            <figcaption class="note">Remoteness is where the patient usually lives, not where the crash happened. Shares leave out cases with unknown Indigenous status. They are shares of hospital cases, not population rates.</figcaption>
+            <details class="data"><summary>Show the data</summary><div id="table-remoteness" class="table-wrap"></div></details>
+          </figure>
+        </div>
+
+        <!-- Accessibility: a section, not an aside, because a complementary landmark must not sit inside <main>. -->
+        <section class="research" aria-labelledby="rules-title">
+          <h3 id="rules-title">Are the road rules different?</h3>
+          <ul>
+            <li>The Australian Road Rules are a national model law. Every state and territory adopts them, with minor local variations
+              (<a href="https://www.ntc.gov.au/laws-and-regulations/australian-road-rules">NTC, Australian Road Rules</a>;
+              <a href="https://www.infrastructure.gov.au/infrastructure-transport-vehicles/road-transport-infrastructure/road-transport-legislation/road-rules">infrastructure.gov.au</a>).</li>
+            <li>The clearest difference is speed. In the Northern Territory the default limit outside built-up areas is 110 km/h, and some sections of the Barkly, Stuart, Victoria and Arnhem highways allow 130 km/h
+              (<a href="https://nt.gov.au/driving/safety/speed-limits">NT Government, Speed limits</a>).</li>
+            <li>We found no evidence that differences in the rules explain the rise in First Nations hospitalisations. The official strategy points to <strong>conditions and access</strong> instead: higher-speed roads with fewer safety features, a very high share of unsealed roads, longer distances and fatigue, older and overcrowded vehicles, difficulty getting a licence, and longer waits for emergency care
+              (<a href="https://www.roadsafety.gov.au/nrss/fact-sheets/remote-road-safety">NRSS fact sheet: Remote road safety</a>;
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/aboriginal-torres-strait-islander-road-safety">NRSS fact sheet: Aboriginal and Torres Strait Islander road safety</a>).</li>
+            <li>Aboriginal and Torres Strait Islander road users are about 30% more likely to be hospitalised after a road crash than other Australians. Access to licensing is a key barrier. Tailored programs such as the NT's Drivesafe Remote and SA's On the Right Track have helped (same NRSS fact sheet).</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="section band reveal" id="actions" aria-labelledby="actions-title">
+      <div class="wrap">
+        <h2 id="actions-title">What each of us can do</h2>
+        <ul class="actions">
+          <li>
+            <h3>Drivers and passengers</h3>
+            <p>Slow down: in a 60 km/h zone the risk of a fatal crash doubles with every 5 km/h over the limit. Rest: drivers with 4–5 hours' sleep are 4.5 times more likely to crash. Put the phone away: distraction is behind 16% of serious casualty crashes.
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/risky-road-use">NRSS: Risky road use</a></p>
+          </li>
+          <li>
+            <h3>People walking, and drivers near them</h3>
+            <p>Speed decides the outcome: about a 10% chance of death if hit at 30 km/h, and over 90% at 50 km/h. Most pedestrian deaths happen in 50–60 km/h zones. Children and older people are most at risk.
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users">NRSS: Vulnerable road users</a></p>
+          </li>
+          <li>
+            <h3>Cyclists</h3>
+            <p>56% of cyclist deaths happen at intersections. There are fewer deaths in 40 km/h or lower zones.
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users">NRSS: Vulnerable road users</a></p>
+          </li>
+          <li>
+            <h3>Motorcyclists</h3>
+            <p>44% of motorcyclist deaths in 2020 were single-vehicle crashes. Per kilometre, riders face nearly 30 times the fatality rate of car occupants.
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users">NRSS: Vulnerable road users</a></p>
+          </li>
+          <li>
+            <h3>Travelling in remote areas</h3>
+            <p>Plan the trip, take rest stops, choose a safer vehicle (ANCAP / Used Car Safety Ratings) and use child restraints. Support community transport and local licensing programs.
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/remote-road-safety">NRSS: Remote road safety</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="explore" aria-labelledby="explore-title">
+      <div class="wrap">
+        <h2 id="explore-title">Explore the data yourself</h2>
+        <p class="lead">Start with everyone, then narrow it down. Pick a road user, an age group or an area.</p>
+        <div class="filters" role="group" aria-label="Filters">
+          <label>Road user <select id="f-user"></select></label>
+          <label>Age group <select id="f-age"></select></label>
+          <label>Area <select id="f-area"></select></label>
+          <button type="button" id="f-reset" class="button button--quiet">Reset filters</button>
+        </div>
+        <dl class="summary" aria-label="Summary for the chosen filters">
+          <div><dt>Admissions, 2011-2021</dt><dd id="sum-admissions">0</dd></div>
+          <div><dt>Days in hospital per admission</dt><dd id="sum-days">0</dd></div>
+          <div><dt>Deaths in hospital per 1,000</dt><dd id="sum-deaths">0</dd></div>
+        </dl>
+        <figure class="explore__chart">
+          <h3 class="chart-title">Admissions per year for the chosen filters</h3>
+          <p class="hint" id="hint-explore">Change a filter, hover over a dot, or use the Tab key and arrow keys.</p>
+          <div id="chart-explore" class="chart"></div>
+          <details class="data"><summary>Show the data</summary><div id="table-explore" class="table-wrap"></div></details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section faq reveal" id="limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <h2 id="limits-title">What this data can't tell you</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Are these numbers a measure of risk?</summary>
+            <p>No. They count hospital admissions. A group with more people, or more trips, will have more admissions without being more at risk. Comparing risk needs population or travel data, which this dataset does not include.</p>
+          </details>
+          <details>
+            <summary>Does "remote" mean the crash happened there?</summary>
+            <p>No. Remoteness describes where the patient usually lives. A person from a remote community can be hurt in a city, and the other way round.</p>
+          </details>
+          <details>
+            <summary>Why do NSW numbers fall after 2017?</summary>
+            <p>From June 2017, NSW stopped counting care given only in emergency departments as a hospital admission. Victoria made a similar change in 2012. These are changes in counting, not proof that roads became safer.</p>
+          </details>
+          <details>
+            <summary>What do "days in hospital" measure?</summary>
+            <p>Bed days divided by admissions, leaving out stays that ended in death. It shows how much hospital care a group needs. It is not a clinical measure of how severe each injury was, and the counting rules changed in July 2015.</p>
+          </details>
+          <details>
+            <summary>Does the data say who caused a crash?</summary>
+            <p>No. It records who was hurt and what they collided with, never who was at fault. In 88% of pedestrian admissions the other party was a car, pick-up truck or van.</p>
+          </details>
+          <details>
+            <summary>What did we leave out?</summary>
+            <p>The charts cover the five main road user groups: car drivers, car passengers, motorcyclists, pedal cyclists and pedestrians. In the Explore section we also dropped rows where the age group or the remoteness area is recorded as "Missing", so Explore totals are a little lower than the charts above (376,255 admissions instead of 384,520).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__country">We acknowledge Aboriginal and Torres Strait Islander peoples as the Traditional Custodians of the lands where this project was made and where the roads in this story run. We pay our respects to Elders past and present.</p>
+      <div class="footer__cols">
+        <p><strong>Data.</strong> <a href="https://www.bitre.gov.au/resource/road-safety/hospitalised-injury">BITRE, Hospitalised injury (2023)</a>, hospital data from AIHW. Traffic crashes only, 2011 to 2021.</p>
+        <p><strong>Photos.</strong> "Pedestriancrossingaustralia" by DO'Neil, CC BY-SA 3.0; "Road train on the Stuart Highway" by Stephan, CC BY 2.0. Via Wikimedia Commons.</p>
+        <p><strong>Team SMOCK.</strong> Châu Chánh Nghị and Ngô Gia Hy. COS30045 Data Visualisation, 2026. <a href="https://github.com/chanhnghi/COS30045_Final_Project_SMOCK">Code on GitHub</a></p>
+        <p><strong>GenAI.</strong> Claude helped draft the code and text. The team reviewed and edited everything.</p>
+      </div>
+      <a class="footer__top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip" aria-hidden="true"></div>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="js/shared-constants.js"></script>
+  <script src="js/tooltip.js"></script>
+  <script src="js/chart-trend.js"></script>
+  <script src="js/chart-road-users.js"></script>
+  <script src="js/chart-collisions.js"></script>
+  <script src="js/chart-severity.js"></script>
+  <script src="js/chart-ages.js"></script>
+  <script src="js/chart-remoteness.js"></script>
+  <script src="js/chart-explore.js"></script>
+  <script src="js/page.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
