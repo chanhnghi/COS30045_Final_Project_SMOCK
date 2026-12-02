@@ -178,7 +178,8 @@ function drawDashboard() {
   const opts = [
     { rel: s.days / s.avgDays - 1, text: `${fmtOne(s.days)} days in hospital per admission, ${s.days >= s.avgDays ? "above" : "below"} the average of ${fmtOne(s.avgDays)}.` },
     { rel: s.deaths / s.avgDeaths - 1, text: `${fmtOne(s.deaths)} deaths in hospital per 1,000 admissions, ${s.deaths >= s.avgDeaths ? "above" : "below"} the average of ${fmtOne(s.avgDeaths)}.` },
-    { rel: (1 + s.change / 100) / (1 + s.allChange / 100) - 1, text: `${s.change >= 0 ? "Up" : "Down"} ${Math.abs(Math.round(s.change))}% since 2011, against ${sgn(s.allChange)} for all road users.` },
+    // Usability test (P1, P2): a filtered total covers only the five main groups, so it must not be called "all road users".
+    { rel: (1 + s.change / 100) / (1 + s.allChange / 100) - 1, text: `${s.change >= 0 ? "Up" : "Down"} ${Math.abs(Math.round(s.change))}% since 2011, against ${sgn(s.allChange)} for ${s.none ? "all road users" : "the five main road user groups with the same filter"}.` },
   ].filter(o => Number.isFinite(o.rel));
   const best = d3.greatest(opts, o => Math.abs(o.rel));
   d3.select(`#stand-${k}`).text(best ? best.text : "");
@@ -188,7 +189,8 @@ function drawDashboard() {
   if (old) d3.select(`#big-pedestrian-2`).text(`${fmtOne(old.bed_days_per_case)} days`);
 
   const small = s.total / 11 < 20;
-  d3.select(`#note-${k}`).text([s.none ? "" : "Filtered numbers leave out admissions with no recorded home area.", small ? "Small numbers: read with care." : ""].filter(Boolean).join(" "));
+  const filterNote = "Filtered numbers count only the five main road user groups and leave out admissions with no recorded age group or home area, so they add up to less than the totals above.";
+  d3.select(`#note-${k}`).text([s.none ? "" : filterNote, small ? "Small numbers: read with care." : ""].filter(Boolean).join(" "));
 
   if (DASH[user].remote) {
     const fn = dash.data.firstNations.find(d => d.year === 2021 && d.area === "Remote");
