@@ -35,7 +35,8 @@ const DASH = {
   ] },
   "Motorcyclist": { hook: "Gear and speed decide the outcome", cards: [
     { action: "Wear a helmet and full gear.", big: "−42%", line: "risk of death with a helmet (−69% head injury).", src: [SRC.liu] },
-    { action: "Slow down on open roads.", ...speed(100), note: "Half of rider deaths in 2020 were in 100–110 km/h zones.", src: [POWER, SRC.vulnerable] },
+    // Source check: NRSS says 56% of 2020 rider deaths were in zones over 60 km/h, and half of THOSE in 100–110 km/h zones (53 of 190).
+    { action: "Slow down on open roads.", ...speed(100), note: "56% of rider deaths in 2020 were in zones over 60 km/h, half of them in 100–110 km/h zones.", src: [POWER, SRC.vulnerable] },
     { action: "Ride to the conditions.", big: "44%", line: "of rider deaths in 2020 were single-vehicle crashes.", src: [SRC.vulnerable] },
   ] },
   "Pedal cyclist": { hook: "Intersections and helmets matter most", cards: [
