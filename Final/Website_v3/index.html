@@ -26,6 +26,7 @@
         <a href="#trend">The problem</a>
         <a href="#collisions">What people hit</a>
         <a href="#severity">How severe</a>
+        <a href="#remote">Remote</a>
         <a href="#act">What should I do?</a>
       </nav>
     </div>
@@ -117,6 +118,39 @@
       </div>
     </section>
 
+    <!-- From v1, for the tutor's Stand-up 1 note "rule and recommendation for remote area": text, photo and research
+         box only (no extra chart, after the Stand-up 3 note "too many charts"). White ground, no yellow, so the section
+         does not echo the Aboriginal flag. Shares: data/first_nations_by_remoteness.csv (KNIME), 2011 and 2021, Remote. -->
+    <section class="block" id="remote" aria-labelledby="remote-title">
+      <div class="wrap">
+        <div class="story">
+          <div class="story__text">
+            <h2 id="remote-title">In remote areas, almost half of patients are First Nations people</h2>
+            <p>Among people from remote Australia admitted after a road crash in 2021, <strong>45.6%</strong> were First Nations people, up from <strong>29.5%</strong> in 2011.</p>
+            <p>Official road safety reports point to conditions and access, not blame: see the box below.</p>
+            <p class="note">Remoteness is where the patient usually lives, not where the crash happened. Shares leave out cases with unknown Indigenous status. They are shares of hospital cases, not population rates.</p>
+          </div>
+          <figure class="photo">
+            <img src="assets/road-train-on-the-stuart-highway.jpg" width="1024" height="768" loading="lazy"
+                 alt="A long road train driving along the Stuart Highway through dry red country">
+          </figure>
+        </div>
+        <section class="research" aria-labelledby="rules-title">
+          <h3 id="rules-title">Are the road rules different?</h3>
+          <ul>
+            <li>The Australian Road Rules are a national model law. Every state and territory adopts them, with minor local variations
+              (<a href="https://www.ntc.gov.au/laws-and-regulations/australian-road-rules" rel="noopener">NTC, Australian Road Rules</a>).</li>
+            <li>The clearest difference is speed. In the Northern Territory the default limit outside built-up areas is 110 km/h, and some sections of the Barkly, Stuart, Victoria and Arnhem highways allow 130 km/h
+              (<a href="https://nt.gov.au/driving/safety/speed-limits" rel="noopener">NT Government, Speed limits</a>).</li>
+            <li>We found no evidence that differences in the rules explain the rise in First Nations hospitalisations. The national strategy points to <strong>conditions and access</strong> instead: higher-speed roads with fewer safety features, many unsealed roads, long distances and fatigue, older and overcrowded vehicles, difficulty getting a licence, and longer waits for emergency care
+              (<a href="https://www.roadsafety.gov.au/nrss/fact-sheets/remote-road-safety" rel="noopener">NRSS fact sheet: Remote road safety</a>;
+              <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/aboriginal-torres-strait-islander-road-safety" rel="noopener">NRSS fact sheet: Aboriginal and Torres Strait Islander road safety</a>).</li>
+            <li>Aboriginal and Torres Strait Islander road users are about 30% more likely to be hospitalised after a road crash than other Australians. Access to licensing is a key barrier, and tailored programs such as the NT's Drivesafe Remote and SA's On the Right Track have helped (same fact sheet).</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
     <section class="act" id="act" aria-labelledby="act-title">
       <div class="act__head">
         <div class="wrap act__bar">
@@ -144,7 +178,7 @@
         <div>
           <h3>Sources</h3>
           <p><a href="https://www.bitre.gov.au/resource/road-safety/hospitalised-injury">BITRE, Hospitalised injury (2023)</a>, hospital data from AIHW. Traffic crashes only, 2011–2021. Research numbers: see references.</p>
-          <p>Photo: "Pedestriancrossingaustralia" by DO'Neil, CC BY-SA 3.0, via Wikimedia Commons.</p>
+          <p>Photos: "Pedestriancrossingaustralia" by DO'Neil, CC BY-SA 3.0; "Road train on the Stuart Highway" by Stephan, CC BY 2.0. Via Wikimedia Commons.</p>
           <p><strong>Team SMOCK.</strong> Châu Chánh Nghị and Ngô Gia Hy. COS30045 Data Visualisation, 2026. <a href="https://github.com/chanhnghi/COS30045_Final_Project_SMOCK">Code on GitHub</a></p>
           <p><strong>GenAI.</strong> Claude helped draft the code and text. The team reviewed and edited everything.</p>
         </div>
