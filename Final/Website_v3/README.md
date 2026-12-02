@@ -39,7 +39,14 @@ For Stand-up 1, the team has:
 
 For Stand-up 3, the team rebuilt the website around the theme "Road safety is everyone's job": a guided story for every road user and for First Nations people in remote Australia, with pedestrians as one surprising highlight. It has seven charts (yearly trend, road user lines, 100% stacked bars of what each road user hit, severity bars, age by road user heatmap, First Nations by remoteness, and an Explore panel with filters). A global road-user selector highlights the chosen group across four of them.
 
-For the final submission (this folder), the site was shortened to lead readers to "What should I do?" faster. Readers first choose how they usually travel; three story charts then highlight that group and add a "For you" line: a waffle of 100 people by road user, 100% stacked bars of what each road user hit, and paired bars of share of admissions vs share of deaths. The page ends with one dashboard per road user: three research-backed action cards (with a speed what-if tool and 30 vs 50 km/h icon arrays) and a "Narrow it down" filter by age and home area.
+For the final submission, the team iterated in three versions kept side by side in `Final/`: **v1** (`Website`, the seven-chart story used in the usability test on 2 December 2026), **v2** (`Website_v2`, Hy's redesign after the Stand-up 3 feedback) and **v3** (`Website_v3`, this folder, the submitted version). v2 shortened the site to lead readers to "What should I do?" faster. Readers first choose how they usually travel; three story charts then highlight that group and add a "For you" line: a waffle of 100 people by road user, 100% stacked bars of what each road user hit, and paired bars of share of admissions vs share of deaths. The page ends with one dashboard per road user: three research-backed action cards (with a speed what-if tool and 30 vs 50 km/h icon arrays) and a "Narrow it down" filter by age and home area.
+
+v3 starts from v2 and adds:
+
+- **Data from KNIME:** the seven CSV files are the ones written by `Final/SMOCK_FinalProject_v2.knwf`.
+- **Usability fixes (v1 test, 3 participants):** the hero shows the real 102 admissions a day; "unspecified" in the stacked bars is white with an outline so it no longer looks like "other vehicle", and the chart uses whole-number percentages; a "how to read it" line above the severity chart; filtered dashboard numbers say they cover the five main groups and explain why they are lower.
+- **Tutor feedback (Stand-ups 1 and 3):** the remote-areas section from v1 (First Nations share, road-rules research box, photo) without an extra chart; a "Why it is hard to fix" section that leads to one action, slowing down; a 40 km/h school-zone photo in the pedestrian section.
+- **Source check:** every research number was checked against its source; the motorcyclist speed-zone figure was corrected.
 
 ## Running the website
 
@@ -67,13 +74,13 @@ Then open http://localhost:8000.
 | `js/page.js` | Hero counter, travel chooser and section entrances |
 | `js/main.js` | Loads the CSV files, draws the charts and redraws on resize or a new choice |
 | `data/*.csv` | Chart data (see `data/README.md`) |
-| `assets/` | Two openly licensed photographs; `credits.json` lists each source and licence (also credited in the page footer) |
+| `assets/` | Three openly licensed photographs; `credits.json` lists each source and licence (also credited in the page footer) |
 
-Every chart is an SVG `role="group"` with a title and a description generated from the data, focusable marks (Tab, then arrow keys), a live-region announcement of the focused value, and a "Show the data" table. All motion is inside `prefers-reduced-motion: no-preference`: with reduced motion the page is shown complete and still.
+Every chart is an SVG `role="group"` with a title and a description generated from the data, focusable marks (Tab, then arrow keys), a live-region announcement of the focused value, and a "Show the data" table. All motion is inside `prefers-reduced-motion: no-preference`: with reduced motion the page is shown complete and still. An axe-core 4.10 scan (WCAG 2.2 AA and best-practice rules) reports no violations at 1,024 px and 375 px, with each of the five dashboards open.
 
 ## Data notes
 
-Seven CSV files in `data/` feed the charts. `data/README.md` lists each file, its columns and how it was derived. The team must rebuild each file in KNIME with a CSV Writer node, using the same file names and columns. The three newest files (`collisions.csv`, `age_by_road_user.csv`, `explore.csv`) were first produced with a Python script from the BITRE raw workbook so the numbers could be checked; the KNIME workflow must reproduce them.
+Seven CSV files in `data/` feed the charts. `data/README.md` lists each file, its columns and how it was derived. Each file is written by a CSV Writer node in `Final/SMOCK_FinalProject_v2.knwf` (the last row of each section box) and copied here unchanged; all 5,943 values match an independent recalculation from the BITRE raw sheet.
 
 ## Important Data Limitations
 
