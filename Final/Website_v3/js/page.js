@@ -6,7 +6,8 @@ const DAYS_2011_2021 = 4018; // 11 years, three leap years
 function initCounter(total) {
   const el = document.querySelector("#counter");
   el.textContent = fmtInt(total);
-  d3.select("#per-day").text(`about ${Math.round(total / DAYS_2011_2021 / 10) * 10}`);
+  // Usability test (P1): rounding to "about 100" hid the real 102 shown further down; use the same figure.
+  d3.select("#per-day").text(`about ${Math.round(total / DAYS_2011_2021)}`);
   if (!motionOK()) return;
   const duration = 2200;
   const start = performance.now();
