@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!--
+  COS30045 Final Project, Team SMOCK.
+  GenAI: page structure and text drafted with Claude (prompt: "short plain-English data story, 'Road safety is everyone's job',
+  hero, problem, two complications, tabbed dashboards, footer, from the team's redesign spec"). Text, design choices and numbers reviewed and edited by the team.
+-->
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Road safety is everyone's job: road crash hospital admissions in Australia</title>
+  <meta name="description" content="A short data story about who is admitted to hospital after road crashes in Australia, 2011 to 2021, and what each road user can do.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the story</a>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="wordmark" href="#top">SMOCK</a>
+      <button type="button" class="chip" id="chip"><span id="chip-text">Choose how you travel</span></button>
+      <nav aria-label="Sections">
+        <a href="#trend">The problem</a>
+        <a href="#collisions">What people hit</a>
+        <a href="#severity">How severe</a>
+        <a href="#act">What should I do?</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="block block--yellow hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-title">Road safety is everyone's job</h1>
+          <p class="hero__lead">Every day <span id="per-day">about 100</span> Australians are admitted to hospital after a road crash. Find the advice that fits how you travel.</p>
+          <div class="chooser" id="chooser" role="group" aria-labelledby="chooser-q">
+            <p class="chooser__q" id="chooser-q">How do you usually get around?</p>
+            <div class="chooser__row">
+            <button type="button" data-user="Car driver" aria-pressed="false" aria-label="I drive (car driver)"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28l4-11a4 4 0 0 1 4-3h20a4 4 0 0 1 4 3l4 11v9h-6v-4H12v4H6zM13 20l-2 6h26l-2-6z" fill="currentColor"/><circle cx="14" cy="30" r="2.5" fill="#fff"/><circle cx="34" cy="30" r="2.5" fill="#fff"/></svg><span>I drive</span></button>
+            <button type="button" data-user="Car passenger" aria-pressed="false" aria-label="I'm a passenger (car passenger)"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="12" r="6" fill="currentColor"/><path d="M13 42V30a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v12h-6V32h-2v10H21V32h-2v10z" fill="currentColor"/><path d="M14 24l20 14" stroke="#fff" stroke-width="3"/></svg><span>I'm a passenger</span></button>
+            <button type="button" data-user="Motorcyclist" aria-pressed="false" aria-label="I ride a motorbike (motorcyclist)"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="11" cy="32" r="7" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="37" cy="32" r="7" fill="none" stroke="currentColor" stroke-width="4"/><path d="M11 32l8-12h10l8 12M29 20l-3-8h-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg><span>I ride a motorbike</span></button>
+            <button type="button" data-user="Pedal cyclist" aria-pressed="false" aria-label="I ride a bike (pedal cyclist)"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="11" cy="32" r="7" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="37" cy="32" r="7" fill="none" stroke="currentColor" stroke-width="4"/><path d="M11 32l9-14h12l5 14M20 18l6 14 6-14M18 12h6" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg><span>I ride a bike</span></button>
+            <button type="button" data-user="Pedestrian" aria-pressed="false" aria-label="I walk (pedestrian)"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="26" cy="9" r="5" fill="currentColor"/><path d="M22 18l-8 8 3 3 6-5v8l-7 13h5l6-11 5 11h5l-6-14v-9l5 5 3-3-8-9z" fill="currentColor"/></svg><span>I walk</span></button>
+            </div>
+            <button type="button" class="chooser__all" aria-pressed="true">Show me everyone</button>
+          </div>
+          <p class="counter"><span id="counter" aria-hidden="true">410,884</span><span class="sr-only">410,884</span> <span class="counter__unit">people admitted to hospital after a road crash, 2011–2021</span></p>
+          <div class="hero__buttons">
+            <a class="button" href="#act">What should I do?</a>
+            <a class="button button--quiet" href="#trend">See why</a>
+          </div>
+        </div>
+        <figure class="hero__photo">
+          <img src="assets/pedestriancrossingaustralia.jpg" width="1920" height="1440"
+               alt="A quiet suburban street with a marked pedestrian crossing, two yellow walking-figure signs and a car approaching">
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="trend" aria-labelledby="trend-title">
+      <div class="wrap story">
+        <div class="story__text">
+          <h2 id="trend-title">Of every 100 people admitted after a crash, 46 were in a car</h2>
+          <p>From 2011 to 2021, <strong id="trend-total">410,884</strong> people were admitted to hospital after a road crash: about <strong id="trend-day">102</strong> a day. Yearly admissions changed by <strong id="trend-change">+16%</strong> over those years.</p>
+          <p class="foryou" id="foryou-trend" aria-live="polite"></p>
+          <p class="hint">Hover over a person, or press Tab and then the arrow keys, to read each group.</p>
+        </div>
+        <figure class="story__chart">
+          <h3 class="chart-title">Of every 100 people admitted to hospital after a road crash, by road user, Australia, 2011–2021</h3>
+          <div id="chart-trend" class="chart"></div>
+          <figcaption class="note">Each figure is one person in 100 admissions, 2011–2021 combined. Counts, not rates: they do not show how many people drive, ride or walk.</figcaption>
+          <details class="data"><summary>Show the data</summary><div id="table-trend" class="table-wrap" tabindex="0" role="region" aria-label="Admissions 2011 to 2021 by road user"></div></details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block block--yellow" id="collisions" aria-labelledby="collisions-title">
+      <div class="wrap story">
+        <div class="story__text">
+          <h2 id="collisions-title">4 in 10 crash injuries involve no other vehicle</h2>
+          <p><strong id="coll-solo">41%</strong> of people admitted hit a fixed object, like a tree or a pole, or had no collision at all. For motorcyclists and cyclists it is <strong id="coll-half">50% and 50%</strong>.</p>
+          <p>People on foot are different: <strong id="coll-ped">88%</strong> were hit by a car, pick-up or van.</p>
+          <p class="foryou" id="foryou-collisions" aria-live="polite"></p>
+          <p class="note">The data shows what people hit, never who was at fault.</p>
+        </div>
+        <figure class="story__chart">
+          <h3 class="chart-title">What people hit, as a share of each group's admissions, 2011–2021</h3>
+          <div id="chart-collisions" class="chart"></div>
+          <details class="data"><summary>Show the data</summary><div id="table-collisions" class="table-wrap" tabindex="0" role="region" aria-label="What people hit, by road user"></div></details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="severity" aria-labelledby="severity-title">
+      <div class="wrap story">
+        <div class="story__text">
+          <h2 id="severity-title">People on foot: fewest cases, hardest hit</h2>
+          <p>Pedestrians are <strong id="sev-cases">7%</strong> of admissions but <strong id="sev-deaths">26%</strong> of deaths in hospital.</p>
+          <p class="foryou" id="foryou-severity" aria-live="polite"></p>
+          <div class="callouts">
+            <p class="callout"><span class="callout__num"><span id="sev-days">9.1</span> days</span> in hospital per admission for people on foot (cyclists <span id="sev-cyc">2.9</span>)</p>
+            <p class="callout"><span class="callout__num"><span id="sev-old">15.8</span> days</span> for people aged 75+ on foot</p>
+          </div>
+          <p class="note">Days in hospital leave out stays that ended in death. The counting rules changed in July 2015, so compare groups, not years.</p>
+        </div>
+        <figure class="story__chart">
+          <h3 class="chart-title">Share of admissions and share of deaths in hospital, by road user, 2011–2021</h3>
+          <div id="chart-severity" class="chart"></div>
+          <details class="data"><summary>Show the data</summary><div id="table-severity" class="table-wrap" tabindex="0" role="region" aria-label="How severe, by road user"></div></details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="act" id="act" aria-labelledby="act-title">
+      <div class="act__head">
+        <div class="wrap act__bar">
+          <h2 id="act-title">What should I do?</h2>
+          <div id="tabs" class="tabs" role="tablist" aria-label="Choose how you travel"></div>
+        </div>
+      </div>
+      <div class="wrap act__body" id="panels"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__country">We acknowledge Aboriginal and Torres Strait Islander peoples as the Traditional Custodians of the lands where this project was made and where the roads in this story run. We pay our respects to Elders past and present.</p>
+      <div class="footer__cols">
+        <div>
+          <h3>About the data</h3>
+          <ul>
+            <li>These are counts of admissions, not rates per person or per kilometre.</li>
+            <li>Remoteness is where a patient lives, not where the crash happened.</li>
+            <li>Bed-day counting changed in July 2015, so compare groups, not years.</li>
+            <li>The data shows what people hit, never who was at fault.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sources</h3>
+          <p><a href="https://www.bitre.gov.au/resource/road-safety/hospitalised-injury">BITRE, Hospitalised injury (2023)</a>, hospital data from AIHW. Traffic crashes only, 2011–2021. Research numbers: see references.</p>
+          <p>Photo: "Pedestriancrossingaustralia" by DO'Neil, CC BY-SA 3.0, via Wikimedia Commons.</p>
+          <p><strong>Team SMOCK.</strong> Châu Chánh Nghị and Ngô Gia Hy. COS30045 Data Visualisation, 2026. <a href="https://github.com/chanhnghi/COS30045_Final_Project_SMOCK">Code on GitHub</a></p>
+          <p><strong>GenAI.</strong> Claude helped draft the code and text. The team reviewed and edited everything.</p>
+        </div>
+      </div>
+      <details class="refs">
+        <summary>References</summary>
+        <ul>
+          <li>Elvik, R., Christensen, P., &amp; Amundsen, A. (2004). <em>Speed and road accidents: An evaluation of the Power Model</em> (TØI report 740/2004). Institute of Transport Economics.</li>
+          <li>Liu, B. C., Ivers, R., Norton, R., Boufous, S., Blows, S., &amp; Lo, S. K. (2008). Helmets for preventing injury in motorcycle riders. <em>Cochrane Database of Systematic Reviews</em>, CD004333.</li>
+          <li>McEvoy, S. P., Stevenson, M. R., McCartt, A. T., Woodward, M., Haworth, C., Palamara, P., &amp; Cercarelli, R. (2005). Role of mobile phones in motor vehicle crashes resulting in hospital attendance: A case-crossover study. <em>BMJ, 331</em>, 428–432.</li>
+          <li>Office of Road Safety. (n.d.). Fact sheets: <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/risky-road-use">Risky road use</a>; <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users">Vulnerable road users</a>; <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/remote-road-safety">Remote road safety</a>. National Road Safety Strategy 2021–30.</li>
+          <li>Olivier, J., &amp; Creighton, P. (2017). Bicycle injuries and helmet use: A systematic review and meta-analysis. <em>International Journal of Epidemiology, 46</em>(1), 278–292.</li>
+          <li>UN News. (2023, June). <em>Buckling up to save lives: UN celebrates five decades of seat belt laws</em> (citing WHO).</li>
+        </ul>
+      </details>
+      <a class="footer__top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip" aria-hidden="true"></div>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="js/shared-constants.js"></script>
+  <script src="js/tooltip.js"></script>
+  <script src="js/chart-trend-users.js"></script>
+  <script src="js/chart-collisions.js"></script>
+  <script src="js/chart-severity.js"></script>
+  <script src="js/whatif.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/page.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
