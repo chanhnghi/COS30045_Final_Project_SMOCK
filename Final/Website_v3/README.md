@@ -45,8 +45,10 @@ v3 starts from v2 and adds:
 
 - **Data from KNIME:** the seven CSV files are the ones written by `Final/SMOCK_FinalProject_v2.knwf`.
 - **Usability fixes (v1 test, 3 participants):** the hero shows the real 102 admissions a day; a "how to read it" line under the severity chart; filtered dashboard numbers say they cover the five main groups and explain why they are lower.
-- **Tutor feedback (Stand-ups 1 and 3):** the remote-areas section from v1 (First Nations share in dark callouts, road-rules research box, photo) without an extra chart; a "Why it is hard to fix" section that leads to one action, slowing down; a 40 km/h school-zone photo in the pedestrian section.
+- **Tutor feedback (Stand-ups 1 and 3):** the remote-areas section from v1 (First Nations share in dark callouts, road-rules research box, photo) without an extra chart; a "Why it is hard to fix" section that leads to one action, slowing down; a 40 km/h school-zone photo.
 - **Team review:** the age and home-area filter sits right under the dashboard numbers it changes. A white, outlined "unspecified" segment with whole-number labels in the stacked bars was tried and reverted: v2's grey shades and one-decimal labels showed more detail.
+- **Team review (Hy):** one big number per section (the 75+ figure lives in the pedestrian dashboard card; the city and regional shares are in the remote text); pedestrians stay red in the severity chart and the reader's group gets a bold label; the "how to read it" line is one sentence in the text column; notes on limits sit inside "Show the data" and "About these numbers"; the road-rules box opens on request; a shorter "Why it is hard to fix" with the school-zone photo.
+- **References:** in-text citations use APA style (author, year) and jump to the reference list in the footer, which opens automatically; each entry's DOI or web link opens in a new tab.
 - **Source check:** every research number was checked against its source; the motorcyclist speed-zone figure was corrected.
 
 ## Running the website
@@ -77,7 +79,7 @@ Then open http://localhost:8000.
 | `data/*.csv` | Chart data (see `data/README.md`) |
 | `assets/` | Three openly licensed photographs; `credits.json` lists each source and licence (also credited in the page footer) |
 
-Every chart is an SVG `role="group"` with a title and a description generated from the data, focusable marks (Tab, then arrow keys), a live-region announcement of the focused value, and a "Show the data" table. All motion is inside `prefers-reduced-motion: no-preference`: with reduced motion the page is shown complete and still. An axe-core 4.10 scan (WCAG 2.2 AA and best-practice rules) reports no violations at 1,024 px and 375 px, with each of the five dashboards open.
+Every chart is an SVG `role="group"` with a title and a description generated from the data, focusable marks (Tab, then arrow keys), a live-region announcement of the focused value, and a "Show the data" table. All motion is inside `prefers-reduced-motion: no-preference`: with reduced motion the page is shown complete and still. An axe-core 4.10 scan (WCAG 2.2 AA and best-practice rules) reports no violations at 375, 822 and 1,440 px on the live site (3 December 2026), with every disclosure open and each of the five dashboards checked.
 
 ## Data notes
 
