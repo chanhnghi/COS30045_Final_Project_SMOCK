@@ -133,11 +133,16 @@
         <div class="story">
           <div class="story__text">
             <h2 id="remote-title">In remote areas, almost half of patients are First Nations people</h2>
-            <p>Among people from remote Australia admitted after a road crash in 2021, <strong>45.6%</strong> were First Nations people, up from <strong>29.5%</strong> in 2011.</p>
-            <p>Official road safety reports point to conditions and access, not blame: see the box below.</p>
+            <!-- Team review: the remote section was a big photo and plain text, so the key shares get the same dark
+                 callouts as the severity section (values from data/first_nations_by_remoteness.csv, 2011 and 2021). -->
+            <div class="callouts">
+              <p class="callout"><span class="callout__num">45.6%</span> of road-crash patients from remote areas were First Nations people in 2021, up from 29.5% in 2011</p>
+              <p class="callout"><span class="callout__num">3.1% and 7.9%</span> in Major Cities and in regional areas (2021)</p>
+            </div>
+            <p>The share has risen in most years since 2011. Official road safety reports point to conditions and access, not blame: see the box below.</p>
             <p class="note">Remoteness is where the patient usually lives, not where the crash happened. Shares leave out cases with unknown Indigenous status. They are shares of hospital cases, not population rates.</p>
           </div>
-          <figure class="photo">
+          <figure class="photo photo--remote">
             <img src="assets/road-train-on-the-stuart-highway.jpg" width="1024" height="768" loading="lazy"
                  alt="A long road train driving along the Stuart Highway through dry red country">
           </figure>
