@@ -117,16 +117,18 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 .photo--remote img { aspect-ratio: 21 / 9; }
 .remote__side { min-width: 0; }
 .remote__side .research { margin-top: 20px; }
-.photo--small { margin-top: 16px; }
-.photo--small img { aspect-ratio: 16 / 9; }
-.photo--small figcaption { margin-top: 6px; font-size: 0.9375rem; }
-.research { margin-top: 32px; background: var(--surface); border-left: 6px solid var(--grey-dark); padding: 20px clamp(16px, 3vw, 32px); border-radius: 0 4px 4px 0; }
-.research h3 { font-size: 1.25rem; margin: 0 0 10px; }
+.research { margin-top: 32px; background: #fff; border-left: 6px solid var(--grey-dark); padding: 16px clamp(16px, 3vw, 28px); border-radius: 0 4px 4px 0; }
+.research summary { font-weight: 700; font-size: 1.125rem; cursor: pointer; }
+.research[open] summary { margin-bottom: 12px; }
 .research ul { margin: 0; padding-left: 1.2em; max-width: 82ch; }
 .research li { margin-bottom: 0.6em; }
 
-/* Why it is hard to fix: four short reasons in a grid, then the speed line that leads to the dashboards */
-.hardlist { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 16px 32px; grid-template-columns: 1fr; max-width: 980px; }
+/* Why it is hard to fix: short reasons and the speed line on the left, the school-zone photo on the right */
+.block--short { min-height: 0; padding-block: 56px; }
+.why { display: grid; gap: 32px 48px; align-items: center; }
+@media (min-width: 900px) { .why { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.why__photo figcaption { margin-top: 6px; font-size: 0.9375rem; }
+.hardlist { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 16px 32px; grid-template-columns: 1fr; }
 @media (min-width: 640px) { .hardlist { grid-template-columns: 1fr 1fr; } }
 .hardlist li { border-top: 4px solid var(--ink); padding-top: 10px; }
 .speedline { font-size: 1.1875rem; max-width: 72ch; margin-bottom: 20px; }

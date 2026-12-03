@@ -73,8 +73,9 @@
         <figure class="story__chart">
           <h3 class="chart-title">Of every 100 people admitted to hospital after a road crash, by road user, Australia, 2011–2021</h3>
           <div id="chart-trend" class="chart"></div>
-          <figcaption class="note">Each figure is one person in 100 admissions, 2011–2021 combined. Counts, not rates: they do not show how many people drive, ride or walk.</figcaption>
-          <details class="data"><summary>Show the data</summary><div id="table-trend" class="table-wrap" tabindex="0" role="region" aria-label="Admissions 2011 to 2021 by road user"></div></details>
+          <figcaption class="note">Each figure is one person in 100 admissions, 2011–2021 combined.</figcaption>
+          <!-- Review: data caveats sit inside "Show the data", so the reader sees headline, one line and the chart first. -->
+          <details class="data"><summary>Show the data</summary><p class="note">Counts, not rates: they do not show how many people drive, ride or walk.</p><div id="table-trend" class="table-wrap" tabindex="0" role="region" aria-label="Admissions 2011 to 2021 by road user"></div></details>
         </figure>
       </div>
     </section>
@@ -86,12 +87,11 @@
           <p><strong id="coll-solo">41%</strong> of people admitted hit a fixed object, like a tree or a pole, or had no collision at all. For motorcyclists and cyclists it is <strong id="coll-half">50% and 50%</strong>.</p>
           <p>People on foot are different: <strong id="coll-ped">88%</strong> were hit by a car, pick-up or van.</p>
           <p class="foryou" id="foryou-collisions" aria-live="polite"></p>
-          <p class="note">The data shows what people hit, never who was at fault.</p>
         </div>
         <figure class="story__chart">
           <h3 class="chart-title">What people hit, as a share of each group's admissions, 2011–2021</h3>
           <div id="chart-collisions" class="chart"></div>
-          <details class="data"><summary>Show the data</summary><div id="table-collisions" class="table-wrap" tabindex="0" role="region" aria-label="What people hit, by road user"></div></details>
+          <details class="data"><summary>Show the data</summary><p class="note">The data shows what people hit, never who was at fault.</p><div id="table-collisions" class="table-wrap" tabindex="0" role="region" aria-label="What people hit, by road user"></div></details>
         </figure>
       </div>
     </section>
@@ -102,25 +102,18 @@
           <h2 id="severity-title">People on foot: fewest cases, hardest hit</h2>
           <p>Pedestrians are <strong id="sev-cases">7%</strong> of admissions but <strong id="sev-deaths">26%</strong> of deaths in hospital.</p>
           <p class="foryou" id="foryou-severity" aria-live="polite"></p>
+          <!-- Review: one big number per section. The 75+ figure (15.8 days) is in the pedestrian dashboard card. -->
           <div class="callouts">
             <p class="callout"><span class="callout__num"><span id="sev-days">9.1</span> days</span> in hospital per admission for people on foot (cyclists <span id="sev-cyc">2.9</span>)</p>
-            <p class="callout"><span class="callout__num"><span id="sev-old">15.8</span> days</span> for people aged 75+ on foot</p>
           </div>
-          <p class="note">Days in hospital leave out stays that ended in death. The counting rules changed in July 2015, so compare groups, not years.</p>
-          <!-- Usability test (P1) and tutor: the "hardest hit" section had no picture. A lower limit where people walk
-               links this section to the speed message. -->
-          <figure class="photo photo--small">
-            <img src="assets/40-kmh-school-zone-wagga-wagga.jpg" width="1280" height="960" loading="lazy"
-                 alt="A 40 km/h school zone sign beside a quiet suburban street, with a large 40 painted on the road">
-            <figcaption class="note">Where people walk, limits drop to 40 km/h or less: a school zone in Wagga Wagga, NSW.</figcaption>
-          </figure>
+          <!-- Usability test (P3): readers mixed up number of cases and deaths, so say how to read the two bars.
+               Review: it sits in the text column, which was much shorter than the chart and left a gap. -->
+          <p class="hint">How to read it: a dark bar longer than the light bar means that group is hurt worse than its number of cases suggests.</p>
         </div>
         <figure class="story__chart">
           <h3 class="chart-title">Share of admissions and share of deaths in hospital, by road user, 2011–2021</h3>
           <div id="chart-severity" class="chart"></div>
-          <!-- Usability test (P3): readers mixed up number of cases and deaths, so say how to read the two bars (below the chart, team review). -->
-          <p class="hint">How to read it: the light bar is the group's share of all road-crash admissions; the dark bar is its share of all deaths in hospital. When the dark bar is longer, that group is hurt more severely than its number of cases suggests.</p>
-          <details class="data"><summary>Show the data</summary><div id="table-severity" class="table-wrap" tabindex="0" role="region" aria-label="How severe, by road user"></div></details>
+          <details class="data"><summary>Show the data</summary><p class="note">Days in hospital leave out stays that ended in death. The counting rules changed in July 2015, so compare groups, not years.</p><div id="table-severity" class="table-wrap" tabindex="0" role="region" aria-label="How severe, by road user"></div></details>
         </figure>
       </div>
     </section>
@@ -137,30 +130,29 @@
                  callouts as the severity section (values from data/first_nations_by_remoteness.csv, 2011 and 2021). -->
             <div class="callouts">
               <p class="callout"><span class="callout__num">45.6%</span> of road-crash patients from remote areas were First Nations people in 2021, up from 29.5% in 2011</p>
-              <p class="callout"><span class="callout__num">3.1% and 7.9%</span> in Major Cities and in regional areas (2021)</p>
             </div>
-            <p>The share has risen in most years since 2011. Official road safety reports point to conditions and access, not blame: see the road-rules box.</p>
-            <p class="note">Remoteness is where the patient usually lives, not where the crash happened. Shares leave out cases with unknown Indigenous status. They are shares of hospital cases, not population rates.</p>
+            <p>In Major Cities the share is 3.1% and in regional areas 7.9% (2021). Official road safety reports point to conditions and access, not blame.</p>
+            <details class="data"><summary>About these numbers</summary><p class="note">Remoteness is where the patient usually lives, not where the crash happened. Shares leave out cases with unknown Indigenous status. They are shares of hospital cases, not population rates. The share has risen in most years since 2011.</p></details>
           </div>
-          <!-- Team review: photo and road-rules box share the right column, so it is not left empty on wide screens. -->
+          <!-- Team review: photo and road-rules box share the right column. -->
           <div class="remote__side">
             <figure class="photo photo--remote">
               <img src="assets/road-train-on-the-stuart-highway.jpg" width="1024" height="768" loading="lazy"
                    alt="A long road train driving along the Stuart Highway through dry red country">
             </figure>
-            <section class="research" aria-labelledby="rules-title">
-              <h3 id="rules-title">Are the road rules different?</h3>
+            <!-- Review: the four long points made the section read like a report, so they open on request. -->
+            <details class="research">
+              <summary>Are the road rules different in remote areas?</summary>
               <ul>
                 <li>The Australian Road Rules are a national model law. Every state and territory adopts them, with minor local variations
-                  (<a href="https://www.ntc.gov.au/laws-and-regulations/australian-road-rules" rel="noopener">NTC, Australian Road Rules</a>).</li>
+                  (<a href="#ref-ntc">National Transport Commission, n.d.</a>).</li>
                 <li>The clearest difference is speed. In the Northern Territory the default limit outside built-up areas is 110 km/h, and some sections of the Barkly, Stuart, Victoria and Arnhem highways allow 130 km/h
-                  (<a href="https://nt.gov.au/driving/safety/speed-limits" rel="noopener">NT Government, Speed limits</a>).</li>
+                  (<a href="#ref-nt-speed">Northern Territory Government, n.d.</a>).</li>
                 <li>We found no evidence that differences in the rules explain the rise in First Nations hospitalisations. The national strategy points to <strong>conditions and access</strong> instead: higher-speed roads with fewer safety features, many unsealed roads, long distances and fatigue, older and overcrowded vehicles, difficulty getting a licence, and longer waits for emergency care
-                  (<a href="https://www.roadsafety.gov.au/nrss/fact-sheets/remote-road-safety" rel="noopener">NRSS fact sheet: Remote road safety</a>;
-                  <a href="https://www.roadsafety.gov.au/nrss/fact-sheets/aboriginal-torres-strait-islander-road-safety" rel="noopener">NRSS fact sheet: Aboriginal and Torres Strait Islander road safety</a>).</li>
-                <li>Aboriginal and Torres Strait Islander road users are about 30% more likely to be hospitalised after a road crash than other Australians. Access to licensing is a key barrier, and tailored programs such as the NT's Drivesafe Remote and SA's On the Right Track have helped (same fact sheet).</li>
+                  (Office of Road Safety, <a href="#ref-nrss-atsi">n.d.-a</a>, <a href="#ref-nrss-remote">n.d.-b</a>).</li>
+                <li>Aboriginal and Torres Strait Islander road users are about 30% more likely to be hospitalised after a road crash than other Australians. Access to licensing is a key barrier, and tailored programs such as the NT's Drivesafe Remote and SA's On the Right Track have helped (<a href="#ref-nrss-atsi">Office of Road Safety, n.d.-a</a>).</li>
               </ul>
-            </section>
+            </details>
           </div>
         </div>
       </div>
@@ -168,20 +160,27 @@
 
     <!-- Tutor, Stand-up 3: say why the problem is hard to solve and lead the reader to one action (slow down).
          Numbers: yearly_total.csv, road_users_by_year.csv, collisions.csv (KNIME); speed figures: NRSS fact sheet. -->
-    <section class="block block--yellow" id="why" aria-labelledby="why-title">
-      <div class="wrap">
-        <h2 id="why-title">Why it is hard to fix, and the one change that helps everyone</h2>
-        <ul class="hardlist">
-          <li><strong>The numbers are not falling.</strong> Admissions rose 16% from 2011 to 2021 (34,033 to 39,505), and cyclist admissions rose 51%. These are counts, not rates, but more people are being hurt, not fewer.</li>
-          <li><strong>Many crashes involve no one else.</strong> 41% of admissions involved no other vehicle, so rules aimed at other road users cannot prevent them. They depend on each person's speed, tiredness and attention.</li>
-          <li><strong>People outside a car have no protection.</strong> Deaths of pedestrians and cyclists have shown little or no fall over the past decade
-            (<a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users" rel="noopener">NRSS: Vulnerable road users</a>).</li>
-          <li><strong>Distance.</strong> In remote areas roads are faster, many are unsealed and help is further away.</li>
-        </ul>
-        <p class="speedline"><strong>Speed links them all.</strong> A person hit by a car at 30 km/h has about a 10% chance of being killed; at 50 km/h it is over 90%, and most pedestrian deaths happen in 50–60 km/h zones
-          (<a href="https://www.roadsafety.gov.au/nrss/fact-sheets/vulnerable-road-users" rel="noopener">NRSS: Vulnerable road users</a>).
-          Slowing down is the one thing every driver can do today.</p>
-        <a class="button" href="#act">What should I do?</a>
+    <!-- Review: shorter, so the reader reaches the dashboards sooner. The 30 vs 50 km/h figures live in the dashboards,
+         not here as well. The school-zone photo (usability test P1 and tutor) moved here from the severity section. -->
+    <section class="block block--yellow block--short" id="why" aria-labelledby="why-title">
+      <div class="wrap why">
+        <div>
+          <h2 id="why-title">Why it is hard to fix, and the one change that helps everyone</h2>
+          <ul class="hardlist">
+            <li><strong>The numbers are not falling.</strong> Admissions rose 16% from 2011 to 2021; cyclists' rose 51%.</li>
+            <li><strong>Many crashes involve no one else.</strong> 41% involved no other vehicle, so only each person's speed, tiredness and attention can prevent them.</li>
+            <li><strong>No protection outside a car.</strong> Pedestrian and cyclist deaths have barely fallen in a decade
+              (<a href="#ref-nrss-vulnerable">Office of Road Safety, n.d.-d</a>).</li>
+            <li><strong>Distance.</strong> In remote areas roads are faster, many are unsealed and help is further away.</li>
+          </ul>
+          <p class="speedline"><strong>Speed links them all.</strong> Slower traffic means fewer crashes and less harm for everyone: in a car, on a bike or on foot.</p>
+          <a class="button" href="#act">What should I do?</a>
+        </div>
+        <figure class="photo why__photo">
+          <img src="assets/40-kmh-school-zone-wagga-wagga.jpg" width="1280" height="960" loading="lazy"
+               alt="A 40 km/h school zone sign beside a quiet suburban street, with a large 40 painted on the road">
+          <figcaption class="note">Where people walk, limits drop to 40 km/h or less: a school zone in Wagga Wagga, NSW.</figcaption>
+        </figure>
       </div>
     </section>
 
