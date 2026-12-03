@@ -40,7 +40,7 @@ function drawCollisions(collisionData) {
   d3.select("#coll-solo").text(`${Math.round(allSolo)}%`);
   d3.select("#coll-ped").text(`${Math.round(ped.pct)}%`);
   const half = ["Motorcyclist", "Pedal cyclist"].map(u => Math.round(rows.find(r => r.user === u).solo));
-  d3.select("#coll-half").text(`${half[0]}% and ${half[1]}%`);
+  d3.select("#coll-half").text(half[0] === half[1] ? `${half[0]}% each` : `${half[0]}% and ${half[1]}%`);
 
   const desc = "Stacked bar chart: one bar per road user, each split by what they hit or whether there was no collision. " +
     `Share involving no other vehicle (fixed object or no collision): ${rows.map(r => `${r.user} ${fmtOne(r.solo)}%`).join(", ")}; ${fmtOne(allSolo)}% across all five groups. ` +
@@ -111,7 +111,8 @@ function drawCollisions(collisionData) {
     const r = rows.find(x => x.user === focus);
     // Only real other parties count here: not "no other vehicle" and not "Other or unspecified" (unknown).
     const top = d3.greatest(r.segs.filter(s => !NO_VEHICLE.includes(s.group) && s.group !== "Other or unspecified"), s => s.n);
-    foryou.html(`<strong>For you:</strong> ${fmtOne(r.solo)}% of ${PLURAL[focus]} admitted hit a fixed object or had no collision at all, so your own speed, tiredness and attention matter most. When another party was involved, it was most often a ${top.group.toLowerCase()} (${Math.round(top.pct)}% of admissions).`);
+    // Whole number, like the text beside it ("50% each"); the chart keeps one decimal for detail.
+    foryou.html(`<strong>For you:</strong> ${Math.round(r.solo)}% of ${PLURAL[focus]} admitted hit a fixed object or had no collision at all, so your own speed, tiredness and attention matter most. When another party was involved, it was most often a ${top.group.toLowerCase()} (${Math.round(top.pct)}% of admissions).`);
   }
 
   fillTable("#table-collisions", ["Road user", "Hit or involved", "Admissions", "Share of road user's admissions"],

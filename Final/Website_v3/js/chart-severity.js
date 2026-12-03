@@ -4,7 +4,11 @@
 
 function drawSeverity(severity, ages) {
   const c = chartColors();
-  const focus = selection.user || "Pedestrian";
+  // Pedestrians are the story of this section, so they stay red whatever the reader chose;
+  // the reader's own group only gets a bold label, so the two highlights do not compete.
+  const RED = "Pedestrian";
+  const focus = selection.user || RED;
+  const labelClass = name => (name === RED ? "value-label value-label--strong value-label--focus" : name === focus ? "value-label value-label--strong" : "value-label");
   const rows = [...severity].sort((a, b) => b.share_of_deaths_pct - a.share_of_deaths_pct);
   const ped = severity.find(d => d.road_user === "Pedestrian");
   const cyc = severity.find(d => d.road_user === "Pedal cyclist");
@@ -13,7 +17,6 @@ function drawSeverity(severity, ages) {
   // Callouts and text numbers.
   d3.select("#sev-days").text(fmtOne(ped.bed_days_per_case));
   d3.select("#sev-cyc").text(fmtOne(cyc.bed_days_per_case));
-  d3.select("#sev-old").text(fmtOne(oldPed.bed_days_per_case));
   d3.select("#sev-cases").text(`${Math.round(ped.share_of_cases_pct)}%`);
   d3.select("#sev-deaths").text(`${Math.round(ped.share_of_deaths_pct)}%`);
 
@@ -33,7 +36,7 @@ function drawSeverity(severity, ages) {
     .call(d3.axisBottom(x).ticks(4).tickSizeOuter(0).tickFormat(d => `${d}%`));
   valueAxis(g, d3.axisLeft(y0).tickSize(0).tickPadding(10));
   g.selectAll(".axis text").attr("class", function () {
-    return d3.select(this).text() === focus ? "value-label value-label--strong value-label--focus" : "value-label";
+    return labelClass(d3.select(this).text());
   });
 
   const key = g.append("g").attr("transform", "translate(0,-36)");
@@ -46,7 +49,7 @@ function drawSeverity(severity, ages) {
   const cells = rows.flatMap(d => measures.map(m => ({ d, m })));
   const light = d3.interpolateRgb(c.focus, "#ffffff")(0.55);
   const style = ({ d, m }) => {
-    const on = d.road_user === focus, cases = m.key === "share_of_cases_pct";
+    const on = d.road_user === RED, cases = m.key === "share_of_cases_pct";
     return on ? { fill: cases ? light : c.focus, stroke: c.focus } : cases ? { fill: c.context, stroke: c.contextLine } : { fill: c.neutral, stroke: c.neutral };
   };
   const bars = g.selectAll(".cell").data(cells).join("rect")
@@ -58,7 +61,7 @@ function drawSeverity(severity, ages) {
     ({ d, m }) => `<strong>${d.road_user}</strong><br>${fmtOne(d[m.key])}% ${m.words}`);
 
   g.selectAll(".bar-value").data(cells).join("text")
-    .attr("class", ({ d }) => (d.road_user === focus ? "value-label value-label--strong value-label--focus" : "value-label"))
+    .attr("class", ({ d }) => labelClass(d.road_user))
     .attr("x", ({ d, m }) => x(d[m.key]) + 8).attr("y", ({ d, m }) => y0(d.road_user) + y1(m.key) + y1.bandwidth() / 2).attr("dy", "0.35em")
     .text(({ d, m }) => `${fmtOne(d[m.key])}%`);
 
