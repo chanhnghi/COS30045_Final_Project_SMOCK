@@ -86,6 +86,21 @@ function buildPanel(parent, user, active) {
   panel.append("p").attr("class", "dash__stand").attr("id", `stand-${k}`);
   panel.append("p").attr("class", "dash__note").attr("id", `note-${k}`);
 
+  // Team review: below the cards the filter seemed to change nothing; it only changes the three lines above, so it sits right under them.
+  const more = panel.append("details").attr("class", "narrow");
+  more.append("summary").text("Narrow these numbers down by age or home area");
+  const filters = more.append("div").attr("class", "dash__filters");
+  [["age", "Age group", AGE_GROUPS], ["area", "Home area", AREAS]].forEach(([key, label, vals]) => {
+    const l = filters.append("label").attr("for", `${key}-${k}`).text(label);
+    const s = l.append("select").attr("id", `${key}-${k}`);
+    s.selectAll("option").data(["All", ...vals]).join("option").attr("value", d => d).text(d => ageLabel(d));
+    s.on("change", function () {
+      dash[key] = this.value;
+      announce(`Numbers for ${user}, age group ${dash.age === "All" ? "all" : ageLabel(dash.age)}, home area ${dash.area === "All" ? "all" : dash.area}.`);
+      drawDashboard();
+    });
+  });
+
   const cards = panel.append("ol").attr("class", "acards");
   cfg.cards.forEach((card, i) => {
     const li = cards.append("li").attr("class", "acard");
@@ -105,20 +120,6 @@ function buildPanel(parent, user, active) {
     if (card.tool === "impact") renderWhatIf(`#tool-${k}-${i}`, "impact", `${k}-${i}`, {});
   });
   if (cfg.remote) panel.append("p").attr("class", "remote").attr("id", `remote-${k}`);
-
-  const more = panel.append("details").attr("class", "narrow");
-  more.append("summary").text("Narrow it down by age or home area");
-  const filters = more.append("div").attr("class", "dash__filters");
-  [["age", "Age group", AGE_GROUPS], ["area", "Home area", AREAS]].forEach(([key, label, vals]) => {
-    const l = filters.append("label").attr("for", `${key}-${k}`).text(label);
-    const s = l.append("select").attr("id", `${key}-${k}`);
-    s.selectAll("option").data(["All", ...vals]).join("option").attr("value", d => d).text(d => ageLabel(d));
-    s.on("change", function () {
-      dash[key] = this.value;
-      announce(`Numbers for ${user}, age group ${dash.age === "All" ? "all" : ageLabel(dash.age)}, home area ${dash.area === "All" ? "all" : dash.area}.`);
-      drawDashboard();
-    });
-  });
 }
 
 // Numbers for one road user under the current filters.
