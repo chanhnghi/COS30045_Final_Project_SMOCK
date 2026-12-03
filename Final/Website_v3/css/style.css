@@ -67,6 +67,8 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 .block { min-height: calc(100vh - var(--nav)); display: flex; align-items: center; padding-block: 32px 40px; }
 .block > .wrap { width: min(100% - 2 * var(--gutter), 1280px); }
 .block--yellow { background: var(--yellow-band); }
+/* The off-white is close to the white section above it, so a thin line marks where it starts. */
+#remote { background: var(--surface); border-top: 1px solid var(--grey-pale); }
 
 .hero__grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
 @media (min-width: 900px) { .hero__grid { grid-template-columns: 6fr 5fr; gap: 56px; } }
@@ -79,7 +81,8 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 .hero__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
 
 /* Story block: narrow text column beside a large chart */
-.story { display: grid; grid-template-columns: 1fr; gap: 20px 40px; align-items: start; }
+/* Text column sits level with the middle of the chart, so a short text column leaves no gap below it. */
+.story { display: grid; grid-template-columns: 1fr; gap: 20px 40px; align-items: center; }
 @media (min-width: 900px) { .story { grid-template-columns: minmax(280px, 34ch) minmax(0, 1fr); } }
 .story__text h2 { margin-bottom: 18px; }
 .story__chart { margin: 0; min-width: 0; }
