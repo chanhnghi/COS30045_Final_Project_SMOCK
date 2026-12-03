@@ -44,8 +44,9 @@ For the final submission, the team iterated in three versions kept side by side 
 v3 starts from v2 and adds:
 
 - **Data from KNIME:** the seven CSV files are the ones written by `Final/SMOCK_FinalProject_v2.knwf`.
-- **Usability fixes (v1 test, 3 participants):** the hero shows the real 102 admissions a day; "unspecified" in the stacked bars is white with an outline so it no longer looks like "other vehicle", and the chart uses whole-number percentages; a "how to read it" line above the severity chart; filtered dashboard numbers say they cover the five main groups and explain why they are lower.
-- **Tutor feedback (Stand-ups 1 and 3):** the remote-areas section from v1 (First Nations share, road-rules research box, photo) without an extra chart; a "Why it is hard to fix" section that leads to one action, slowing down; a 40 km/h school-zone photo in the pedestrian section.
+- **Usability fixes (v1 test, 3 participants):** the hero shows the real 102 admissions a day; a "how to read it" line under the severity chart; filtered dashboard numbers say they cover the five main groups and explain why they are lower.
+- **Tutor feedback (Stand-ups 1 and 3):** the remote-areas section from v1 (First Nations share in dark callouts, road-rules research box, photo) without an extra chart; a "Why it is hard to fix" section that leads to one action, slowing down; a 40 km/h school-zone photo in the pedestrian section.
+- **Team review:** the age and home-area filter sits right under the dashboard numbers it changes. A white, outlined "unspecified" segment with whole-number labels in the stacked bars was tried and reverted: v2's grey shades and one-decimal labels showed more detail.
 - **Source check:** every research number was checked against its source; the motorcyclist speed-zone figure was corrected.
 
 ## Running the website
@@ -69,7 +70,7 @@ Then open http://localhost:8000.
 | `js/chart-trend-users.js` | Waffle: of every 100 people admitted, how many in each road user group |
 | `js/chart-collisions.js` | 100% horizontal stacked bars: what each road user hit |
 | `js/chart-severity.js` | Paired bars: share of admissions vs share of deaths in hospital |
-| `js/dashboard.js` | "What should I do?" tabs: one dashboard per road user, action cards, "Narrow it down" filters |
+| `js/dashboard.js` | "What should I do?" tabs: one dashboard per road user, age and home-area filter under the numbers, action cards |
 | `js/whatif.js` | Speed what-if tool (Power Model) and 30 vs 50 km/h icon arrays |
 | `js/page.js` | Hero counter, travel chooser and section entrances |
 | `js/main.js` | Loads the CSV files, draws the charts and redraws on resize or a new choice |
