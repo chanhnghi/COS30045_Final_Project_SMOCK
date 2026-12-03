@@ -4,20 +4,26 @@
 // (filters off) and explore.csv (a filter is on). Research numbers and sources are the ones written in the project spec.
 // GenAI: drafted with Claude (prompt: "WAI-ARIA tabs with per-road-user dashboards, filters and charts in D3"); reviewed by the team.
 
-const NRSS = "https://www.roadsafety.gov.au/nrss/fact-sheets/";
+// Tutor: citations link to their entry in the reference list (footer); that entry links out to the DOI or web page.
 const SRC = {
-  risky: { label: "NRSS: Risky road use", href: NRSS + "risky-road-use" },
-  vulnerable: { label: "NRSS: Vulnerable road users", href: NRSS + "vulnerable-road-users" },
-  remote: { label: "NRSS: Remote road safety", href: NRSS + "remote-road-safety" },
-  mcevoy: { label: "McEvoy et al., 2005, BMJ", href: "https://doi.org/10.1136/bmj.38537.397512.55" },
-  liu: { label: "Liu et al., Cochrane review CD004333", href: "https://doi.org/10.1002/14651858.CD004333.pub3" },
-  olivier: { label: "Olivier & Creighton, 2017, Int J Epidemiol", href: "https://doi.org/10.1093/ije/dyw153" },
-  who: { label: "WHO, via UN News, 2023", href: "https://news.un.org/en/story/2023/06/1137412" },
+  risky: { label: "Office of Road Safety, n.d.-c", href: "#ref-nrss-risky" },
+  vulnerable: { label: "Office of Road Safety, n.d.-d", href: "#ref-nrss-vulnerable" },
+  remote: { label: "Office of Road Safety, n.d.-b", href: "#ref-nrss-remote" },
+  mcevoy: { label: "McEvoy et al., 2005", href: "#ref-mcevoy" },
+  liu: { label: "Liu et al., 2008", href: "#ref-liu" },
+  olivier: { label: "Olivier & Creighton, 2017", href: "#ref-olivier" },
+  who: { label: "WHO, as cited in UN News, 2023", href: "#ref-un" },
+  bitre: { label: "BITRE, 2023", href: "#ref-bitre" },
 };
 
-const POWER = { label: "Power Model (Nilsson; Elvik, Christensen & Amundsen, 2004)" };
-const NRSS_SPEED = { label: "NRSS: fatal crash risk doubles with every 5 km/h over the limit in a 60 km/h zone", href: SRC.risky.href };
-const JUREWICZ = { label: "NRSS Vulnerable road users (Jurewicz et al., 2015)", href: SRC.vulnerable.href };
+const POWER = { label: "Nilsson's Power Model, as cited in Elvik et al., 2004", href: "#ref-elvik" };
+const NRSS_SPEED = { label: "Fatal crash risk doubles with every 5 km/h over the limit in a 60 km/h zone (Office of Road Safety, n.d.-c)", href: SRC.risky.href };
+const JUREWICZ = { label: "Jurewicz et al., 2015, as cited in Office of Road Safety, n.d.-d", href: SRC.vulnerable.href };
+
+// The reference list is a closed <details>: open it before the browser jumps to the cited entry.
+document.addEventListener("click", e => {
+  if (e.target.closest('a[href^="#ref"]')) document.getElementById("refs").open = true;
+});
 const speed = (limit, line) => ({ tool: "speed", limit, line });
 const arrays = { tool: "impact" };
 
@@ -47,7 +53,7 @@ const DASH = {
   "Pedestrian": { hook: "Speed decides whether you survive", cards: [
     { action: "Drivers: slow down where people walk.", big: "10% → 90%+", ...arrays, line: "chance of being killed when hit by a car at 30 km/h, then at 50 km/h.", src: [JUREWICZ] },
     { action: "Cross where drivers expect you.", big: "50–60 km/h", line: "zones: where most pedestrian deaths happen.", src: [SRC.vulnerable] },
-    { action: "Look out for children and older people.", big: "OLD75", line: "in hospital per admission for people on foot aged 75+. Children and older people are most at risk.", src: [{ label: "BITRE hospitalised injury data" }, SRC.vulnerable] },
+    { action: "Look out for children and older people.", big: "OLD75", line: "in hospital per admission for people on foot aged 75+. Children and older people are most at risk.", src: [SRC.bitre, SRC.vulnerable] },
   ] },
 };
 
@@ -196,6 +202,6 @@ function drawDashboard() {
 
   if (DASH[user].remote) {
     const fn = dash.data.firstNations.find(d => d.year === 2021 && d.area === "Remote");
-    d3.select(`#remote-${k}`).html(`Driving in remote areas: higher limits (110–130 km/h in the NT), longer distances, help further away. In 2021, ${fmtOne(fn.first_nations_share_pct)}% of remote patients were First Nations people. <a href="${SRC.remote.href}" rel="noopener">${SRC.remote.label}</a>`);
+    d3.select(`#remote-${k}`).html(`Driving in remote areas: higher limits (110–130 km/h in the NT), longer distances, help further away. In 2021, ${fmtOne(fn.first_nations_share_pct)}% of remote patients were First Nations people. (<a href="${SRC.remote.href}">${SRC.remote.label}</a>)`);
   }
 }

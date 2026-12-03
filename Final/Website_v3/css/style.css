@@ -213,7 +213,9 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 @media (min-width: 760px) { .footer__cols { grid-template-columns: 1fr 1fr; } }
 .footer ul { margin: 0; padding-left: 1.2em; }
 .refs { margin-top: 8px; } .refs summary { cursor: pointer; font-weight: 600; min-height: 36px; padding: 6px 0; }
-.refs li { font-size: 0.9375rem; margin-bottom: 4px; }
+.refs li { font-size: 0.9375rem; margin-bottom: 4px; overflow-wrap: anywhere; }
+/* The entry a citation jumped to gets a yellow frame, so the reader sees which one it is. */
+.refs li:target { outline: 2px solid var(--yellow); outline-offset: 4px; }
 .footer__top { display: inline-block; margin-top: 12px; font-weight: 600; }
 
 @media (prefers-reduced-motion: no-preference) {
