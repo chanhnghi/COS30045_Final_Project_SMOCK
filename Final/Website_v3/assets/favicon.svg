@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- SMOCK favicon: a shield (protection) with a winding road, in the site's ink, yellow and red. Drawn by the team with Claude; no third-party artwork. -->
+  <defs>
+    <clipPath id="shield"><path d="M32 6 54 13v17c0 15-9.5 24.5-22 29C19.5 54.5 10 45 10 30V13z"/></clipPath>
+  </defs>
+  <path d="M32 2 58 10v20c0 17.5-11 28.5-26 33C17 58.5 6 47.5 6 30V10z" fill="#c4524a"/>
+  <path d="M32 6 54 13v17c0 15-9.5 24.5-22 29C19.5 54.5 10 45 10 30V13z" fill="#1f1f1d"/>
+  <g clip-path="url(#shield)" fill="none">
+    <path d="M26 64C26 48 42 42 36 28 33 21 38 15 48 11" stroke="#f2cf66" stroke-width="11" stroke-linecap="round"/>
+    <path d="M26 64C26 48 42 42 36 28 33 21 38 15 48 11" stroke="#1f1f1d" stroke-width="1.8" stroke-dasharray="4 3.5"/>
+  </g>
+</svg>

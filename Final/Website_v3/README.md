@@ -79,7 +79,7 @@ Then open http://localhost:8000.
 | `js/a11y.js` | "Display" settings button (bottom right): text size, higher contrast, reduce motion, hide photos, bigger buttons and links |
 | `js/main.js` | Loads the CSV files, draws the charts and redraws on resize or a new choice |
 | `data/*.csv` | Chart data (see `data/README.md`) |
-| `assets/` | Three openly licensed photographs; `credits.json` lists each source and licence (also credited in the page footer) |
+| `assets/` | Three openly licensed photographs; `credits.json` lists each source and licence (also credited in the page footer). `favicon.svg` is the tab icon (a shield with a road, in the site colours), drawn for this project with Claude, so it needs no credit |
 
 Every chart is an SVG `role="group"` with a title and a description generated from the data, focusable marks (Tab, then arrow keys), a live-region announcement of the focused value, and a "Show the data" table. All motion is inside `prefers-reduced-motion: no-preference`: with reduced motion the page is shown complete and still. An axe-core 4.10 scan (WCAG 2.2 AA and best-practice rules) reports no violations at 375, 822 and 1,440 px on the live site (3 December 2026), with every disclosure open and each of the five dashboards checked.
 
