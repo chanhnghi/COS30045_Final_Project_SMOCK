@@ -25,7 +25,9 @@ function drawSeverity(severity, ages) {
     { key: "share_of_deaths_pct", label: "Share of deaths in hospital", words: "of all deaths in hospital" },
   ];
   const desc = `Paired bar chart comparing each group's share of admissions with its share of deaths in hospital. ${rows.map(d => `${d.road_user}: ${fmtOne(d.share_of_cases_pct)}% of admissions, ${fmtOne(d.share_of_deaths_pct)}% of deaths`).join("; ")}. Pedestrians are ${fmtOne(ped.share_of_cases_pct)}% of admissions but ${fmtOne(ped.share_of_deaths_pct)}% of deaths in hospital.`;
-  const margin = { top: 44, right: 56, bottom: 36, left: isNarrow() ? 96 : 116 };
+  const s = textScale(); // label space grows with the reader's text size setting
+  const rowLabelW = d3.max(rows, d => labelWidth(d.road_user, chartFontPx())) + 16;
+  const margin = { top: 44 * s, right: 56 * s, bottom: 36 * s, left: Math.max(isNarrow() ? 96 : 116, rowLabelW) };
   const { g, w, h } = makeSvg("#chart-severity", chartHeight(), margin, "Share of admissions compared with share of deaths in hospital, by road user", desc);
 
   const y0 = d3.scaleBand().domain(rows.map(d => d.road_user)).range([0, h]).padding(0.22);

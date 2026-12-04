@@ -16,8 +16,8 @@ function drawCollisions(collisionData) {
     "Fixed object": c.focus,
     "No collision": d3.interpolateRgb(c.focus, "#ffffff")(0.55),
     "Car, pick-up or van": c.greyDeep,
-    "Heavy vehicle or bus": "#5f7a99",
-    "Other vehicle or person": "#9cbfb0",
+    "Heavy vehicle or bus": c.slate,
+    "Other vehicle or person": c.sage,
     "Other or unspecified": c.greyPale,
   };
 
@@ -47,19 +47,21 @@ function drawCollisions(collisionData) {
     `${fmtOne(ped.pct)}% of pedestrian admissions involved a car, pick-up or van.`;
 
   // Key above the bars: swatch + name, wrapped by hand so it stays readable on phones.
-  const fontPx = narrow ? 12 : 14;
+  // Sizes follow the reader's text size setting (textScale), so key items and row labels never overlap or clip.
+  const fontPx = chartFontPx();
+  const lineH = 22 * fontPx / (narrow ? 12 : 14);
   const boxW = Math.min(document.querySelector("#chart-collisions").clientWidth || MAX_WIDTH, MAX_WIDTH);
   let kx = 0, ky = 0;
   const key = COUNTERPARTIES.map(name => {
     const itemW = 20 + name.length * fontPx * 0.56 + 16;
-    if (kx + itemW > boxW && kx > 0) { kx = 0; ky += 22; }
+    if (kx + itemW > boxW && kx > 0) { kx = 0; ky += lineH; }
     const item = { name, x: kx, y: ky };
     kx += itemW;
     return item;
   });
-  const keyH = ky + 22;
+  const keyH = ky + lineH;
 
-  const margin = { top: keyH + 34 + 16, right: 8, bottom: 8, left: narrow ? 92 : 112 };
+  const margin = { top: keyH + 34 + 16, right: 8, bottom: 8, left: Math.max(narrow ? 92 : 112, d3.max(ROAD_USERS, u => labelWidth(u, fontPx)) + 16) };
   // Rows grow with the screen so the chart fills the block.
   const rowH = Math.min(104, Math.max(58, (chartHeight() - margin.top - margin.bottom) / rows.length));
   const zone = 22, barH = Math.round(rowH - zone - 12);

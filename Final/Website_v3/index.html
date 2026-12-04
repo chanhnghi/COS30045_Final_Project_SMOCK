@@ -13,15 +13,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <link rel="stylesheet" href="css/style.css?v=20261204b">
+  <script>
+    document.documentElement.classList.replace("no-js", "js");
+    // Display settings saved by js/a11y.js, applied before the first paint so the page does not flash the default look.
+    try {
+      var a11y = JSON.parse(localStorage.getItem("smock-a11y") || "{}");
+      document.documentElement.dataset.text = a11y.text || 0;
+      ["contrast", "still", "nophotos", "big"].forEach(function (k) { if (a11y[k]) document.documentElement.classList.add("a11y-" + k); });
+    } catch (e) { /* no storage: defaults */ }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to the story</a>
   <header class="nav">
     <div class="wrap nav__bar">
       <a class="wordmark" href="#top">SMOCK</a>
-      <button type="button" class="chip" id="chip"><span id="chip-text">Choose how you travel</span></button>
+      <div class="chip-wrap">
+        <button type="button" class="chip" id="chip" aria-expanded="false" aria-controls="chip-menu"><span id="chip-text">Choose how you travel</span></button>
+        <div class="chip-menu" id="chip-menu" role="group" aria-label="How you travel" hidden></div>
+      </div>
       <nav aria-label="Sections">
         <a href="#trend">The problem</a>
         <a href="#collisions">What people hit</a>
@@ -243,15 +254,37 @@
   <div id="tooltip" class="tooltip" aria-hidden="true"></div>
   <div id="announcer" class="sr-only" aria-live="polite"></div>
 
+  <div class="a11y">
+    <div class="a11y__panel" id="a11y-panel" role="group" aria-labelledby="a11y-title" hidden>
+      <p class="a11y__title" id="a11y-title">Display settings</p>
+      <div class="a11y__size">
+        <span>Text size</span>
+        <button type="button" id="a11y-smaller" aria-label="Smaller text">A−</button>
+        <output id="a11y-size" aria-live="polite">100%</output>
+        <button type="button" id="a11y-larger" aria-label="Larger text">A+</button>
+      </div>
+      <label><input type="checkbox" data-key="contrast"> Higher contrast</label>
+      <label><input type="checkbox" data-key="still"> Reduce motion</label>
+      <label><input type="checkbox" data-key="nophotos"> Hide photos</label>
+      <label><input type="checkbox" data-key="big"> Bigger buttons and links</label>
+      <button type="button" class="a11y__reset" id="a11y-reset">Reset</button>
+    </div>
+    <button type="button" class="a11y__btn" id="a11y-btn" aria-expanded="false" aria-controls="a11y-panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2" fill="currentColor"/><path d="M4.5 8.5l7.5 1.6 7.5-1.6M12 10.1v4.6l-3.4 6.8M12 14.7l3.4 6.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="a11y__label">Display</span>
+    </button>
+  </div>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-  <script src="js/shared-constants.js"></script>
-  <script src="js/tooltip.js"></script>
-  <script src="js/chart-trend-users.js"></script>
-  <script src="js/chart-collisions.js"></script>
-  <script src="js/chart-severity.js"></script>
-  <script src="js/whatif.js"></script>
-  <script src="js/dashboard.js"></script>
-  <script src="js/page.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/shared-constants.js?v=20261204b"></script>
+  <script src="js/tooltip.js?v=20261204b"></script>
+  <script src="js/chart-trend-users.js?v=20261204b"></script>
+  <script src="js/chart-collisions.js?v=20261204b"></script>
+  <script src="js/chart-severity.js?v=20261204b"></script>
+  <script src="js/whatif.js?v=20261204b"></script>
+  <script src="js/dashboard.js?v=20261204b"></script>
+  <script src="js/page.js?v=20261204b"></script>
+  <script src="js/a11y.js"></script>
+  <script src="js/main.js?v=20261204b"></script>
 </body>
 </html>

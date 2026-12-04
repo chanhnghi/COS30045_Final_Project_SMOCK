@@ -13,7 +13,24 @@ const fmtYear = d3.format("d");
 const ageLabel = a => a.replace("-", "–");
 
 const isNarrow = () => window.innerWidth < 560;
-const motionOK = () => window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
+// 1 at the default text size, 1.15 or 1.3 when the reader enlarges text (js/a11y.js): chart margins sized for labels multiply by it.
+const textScale = () => parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+// Width of a bold chart label in px, so a margin can fit the longest row label at any text size.
+const labelCtx = document.createElement("canvas").getContext("2d");
+function labelWidth(text, px) {
+  labelCtx.font = `600 ${px}px "Work Sans", system-ui, sans-serif`;
+  return labelCtx.measureText(text).width;
+}
+// Chart text size in px right now: resolves --chart-font on a throwaway element.
+function chartFontPx() {
+  const probe = document.body.appendChild(document.createElement("span"));
+  probe.style.fontSize = "var(--chart-font)";
+  const px = parseFloat(getComputedStyle(probe).fontSize);
+  probe.remove();
+  return px;
+}
+// Motion only when the system allows it and the reader has not ticked "Reduce motion" (js/a11y.js).
+const motionOK = () => !document.documentElement.classList.contains("a11y-still") && window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
 
 // Colours live in CSS variables so the stylesheet is the single source.
 function chartColors() {
@@ -22,7 +39,7 @@ function chartColors() {
   return {
     focus: read("--red"), context: read("--grey"), contextLine: read("--grey-line"),
     neutral: read("--grey-dark"), greyDeep: read("--grey-deep"), greyPale: read("--grey-pale"), accent: read("--yellow"), band: read("--yellow-band"),
-    ink: read("--ink"), text: read("--muted"),
+    ink: read("--ink"), text: read("--muted"), slate: read("--slate"), sage: read("--sage"),
   };
 }
 
@@ -46,6 +63,7 @@ const onUserChange = fn => selection.listeners.push(fn);
 function syncChooser() {
   d3.selectAll(".chooser button[data-user]").attr("aria-pressed", function () { return String(this.dataset.user === selection.user); });
   d3.selectAll(".chooser .chooser__all").attr("aria-pressed", String(selection.user === null));
+  d3.selectAll(".chip-menu button").attr("aria-pressed", function () { return String((this.dataset.user || null) === selection.user); });
   d3.select("#chip-text").text(selection.user ? `You: ${selection.user} · Change` : "Choose how you travel");
 }
 function setUser(user) {

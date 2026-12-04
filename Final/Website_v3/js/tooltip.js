@@ -22,3 +22,6 @@ function showTooltip(event, html) {
 function hideTooltip() {
   tooltip.style("opacity", 0);
 }
+
+// WCAG 1.4.13: Escape dismisses the tooltip without moving the pointer or the focus.
+d3.select(document).on("keydown.tooltip", event => { if (event.key === "Escape") hideTooltip(); });

@@ -15,6 +15,8 @@
   --grey-deep: #4a4a47;    /* darkest context fill (stacked bars) */
   --grey-pale: #dedcd6;    /* lightest context fill */
   --surface: #f6f5f1;
+  --slate: #5f7a99;        /* heavy vehicle or bus (collisions chart) */
+  --sage: #9cbfb0;         /* other vehicle or person (collisions chart) */
 
   --nav: 52px;
   --gutter: clamp(16px, 4vw, 32px);
@@ -164,8 +166,10 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 .acard__line { margin: 0 0 12px; font-size: clamp(1rem, 0.9rem + 0.3vw, 1.1875rem); line-height: 1.45; max-width: none; }
 /* Source always last, pinned to the bottom of the card, so every card reads the same way */
 .acard__src { order: 9; margin: auto 0 0; padding-top: 12px; font-size: 0.875rem; color: var(--muted); max-width: none; }
-.acard__src span + span::before { content: " · "; }
-.acard__src a { color: var(--muted); }
+/* One citation per line, each link at least 24px tall with a gap between, so two links never share a tap area (WCAG 2.5.8). */
+.acard__src span { display: block; }
+.acard__src span + span { margin-top: 6px; }
+.acard__src a { color: var(--muted); display: inline-block; padding-block: 4px; }
 .remote { font-size: 0.9375rem; color: var(--muted); margin: 20px 0 0; max-width: none; }
 .narrow { margin-top: 12px; border-top: 1px solid var(--grey-pale); }
 .narrow summary { cursor: pointer; font-weight: 600; padding: 8px 0; min-height: 44px; }
@@ -187,6 +191,12 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 .chooser__all[aria-pressed="true"] { text-decoration-thickness: 3px; }
 .chip { font: inherit; font-weight: 600; font-size: 0.9375rem; background: var(--yellow-band); color: var(--ink); border: 0; border-radius: 4px; padding: 6px 12px; min-height: 36px; cursor: pointer; white-space: nowrap; flex-shrink: 0; }
 .chip:hover { background: var(--yellow); }
+.chip-wrap { position: relative; flex-shrink: 0; }
+.chip-menu { position: absolute; top: calc(100% + 8px); left: 0; z-index: 20; display: grid; gap: 2px; min-width: 200px; padding: 6px; background: #fff; border: 2px solid var(--ink); border-radius: 4px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+.chip-menu[hidden] { display: none; }
+.chip-menu button { font: inherit; font-weight: 600; font-size: 0.9375rem; text-align: left; min-height: 44px; padding: 8px 12px; background: none; color: var(--ink); border: 0; border-radius: 3px; cursor: pointer; }
+.chip-menu button:hover { background: var(--grey-pale); }
+.chip-menu button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .nav nav { min-width: 0; }
 .foryou { border-left: 4px solid var(--red); padding-left: 12px; font-size: 1rem; }
 .foryou:empty { display: none; }
@@ -227,3 +237,45 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
   html { scroll-behavior: smooth; }
   .button, .tabs [role="tab"] { transition: background-color 160ms var(--ease), color 160ms var(--ease); }
 }
+
+/* Display settings (js/a11y.js): a fixed button in the bottom-right corner opens a small panel above it.
+   Near-black with a white ring, so it stands out on white, yellow and the dark footer alike. */
+.a11y { position: fixed; right: 16px; bottom: 16px; z-index: 25; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.a11y__btn { font: inherit; font-weight: 600; font-size: 0.9375rem; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 16px 8px 12px; background: var(--ink); color: #fff; border: 0; border-radius: 24px; box-shadow: 0 0 0 2px #fff; cursor: pointer; }
+.a11y__btn svg { width: 24px; height: 24px; }
+.a11y__btn:hover { background: #3a3a37; }
+.a11y__btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+@media (max-width: 560px) { .a11y__btn { padding: 12px; } .a11y__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+.a11y__panel { display: grid; gap: 4px; width: min(280px, calc(100vw - 32px)); padding: 14px 16px; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 4px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+.a11y__panel[hidden] { display: none; }
+.a11y__title { font-weight: 600; margin: 0 0 4px; }
+.a11y__size { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.a11y__size span { margin-right: auto; }
+.a11y__size button, .a11y__reset { font: inherit; font-weight: 600; min-width: 44px; min-height: 44px; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 4px; cursor: pointer; }
+.a11y__size button:hover, .a11y__reset:hover { background: var(--grey-pale); }
+.a11y__size output { min-width: 3.5em; text-align: center; font-weight: 600; }
+.a11y__panel label { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
+.a11y__panel input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
+.a11y__reset { justify-self: start; margin-top: 4px; padding: 0 16px; }
+
+/* Text size: the whole page is sized in rem, so changing the root size scales it; chart text gets its own range. */
+html[data-text="1"] { font-size: 115%; --chart-font: clamp(14px, 0.8rem + 0.25vw, 16px); }
+html[data-text="2"] { font-size: 130%; --chart-font: clamp(15px, 0.85rem + 0.25vw, 18px); }
+/* On phones the charts have no room for bigger labels, so they keep their default size; the page text and the data tables still grow. */
+@media (max-width: 559px) { html[data-text] { --chart-font: 12px; } }
+
+/* Higher contrast: grey text and red reach 7:1 (WCAG AAA 1.4.6), context lines 4.5:1, and bars without an outline get one. */
+html.a11y-contrast { --muted: #454542; --red: #8f312b; --red-text: #7a2924; --grey-line: #6f6d68; --slate: #3f5673; }
+html.a11y-contrast .chart rect:not([stroke]) { stroke: var(--ink); stroke-width: 1px; }
+
+/* Reduce motion: the same as the system setting, for readers who cannot change it. */
+html.a11y-still { scroll-behavior: auto !important; }
+html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after { transition: none !important; animation: none !important; }
+
+/* Hide photos: every photo has its point in the text too, so the layout simply closes up. */
+html.a11y-nophotos :is(.hero__photo, .photo) { display: none; }
+html.a11y-nophotos :is(.hero__grid, .why) { grid-template-columns: 1fr; }
+
+/* Bigger buttons and links: controls and stand-alone links at least 44 x 44px (WCAG AAA 2.5.5); links inside sentences are exempt. */
+html.a11y-big :is(button, select, summary) { min-height: 44px; }
+html.a11y-big :is(.wordmark, .nav nav a, .footer__top, .acard__src a) { display: inline-flex; align-items: center; min-height: 44px; }
