@@ -29,8 +29,7 @@ Readers first choose how they usually travel (driver, passenger, motorcyclist, c
 | `Final/Website_v3/` | **Submitted website** (HTML, CSS, D3 v7 modules, data, photos). See its `README.md` for the code structure, accessibility and change log |
 | `Final/Website_v2/` | Hy's redesign after the Stand-up 3 feedback (v2) |
 | `Final/Website/` | Stand-up 3 story with seven charts (v1), used in the usability test |
-| `Final/SMOCK_FinalProject_v2.knwf` | **Final KNIME workflow** (69 nodes, team name in the file and workflow name). It holds the raw BITRE workbooks and writes all seven CSV files the website loads |
-| `Final/SMOCK_FinalProject.knwf` | Earlier export of the same workflow before the layout was tidied |
+| `Final/SMOCK_FinalProject.knwf` | **Final KNIME workflow** (69 nodes, team name in the file and workflow name). It holds the raw BITRE workbooks and writes all seven CSV files the website loads |
 | `Stand Up 3/` | Stand-up 3 snapshot: website, Design Book draft and workflow |
 | `Standup2/` | Stand-up 2 materials: slides, dashboard prototype, Design Book draft and workflow |
 
