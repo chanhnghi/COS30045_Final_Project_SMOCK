@@ -47,6 +47,19 @@ function initA11y() {
   const outside = event => { if (isOpen() && !event.target.closest(".a11y")) close(false); };
   d3.select(document).on("click.a11y", outside).on("focusin.a11y", outside);
 
+  // WCAG 2.4.11: a focused item that is already on screen is not scrolled by the browser, so it can sit right under
+  // the fixed Display button or the sticky nav. Nudge the page so it is fully in view.
+  document.addEventListener("focusin", event => {
+    const el = event.target;
+    if (el.closest(".a11y, .nav") || !el.getBoundingClientRect) return;
+    const r = el.getBoundingClientRect();
+    const b = btn.node().getBoundingClientRect();
+    const navBottom = document.querySelector(".nav").getBoundingClientRect().bottom;
+    const underButton = r.bottom > b.top - 8 && r.right > b.left - 8 && r.top < b.bottom;
+    if (underButton) window.scrollBy({ top: r.bottom - b.top + 16, behavior: "instant" });
+    else if (r.top < navBottom && r.bottom > 0) window.scrollBy({ top: r.top - navBottom - 8, behavior: "instant" });
+  });
+
   apply();
 }
 

@@ -74,20 +74,22 @@ function drawCollisions(collisionData) {
   keyItem.append("rect").attr("width", 14).attr("height", 14).attr("fill", d => fills[d.name]);
   keyItem.append("text").attr("class", "value-label").attr("x", 20).attr("y", 7).attr("dy", "0.35em").text(d => d.name);
 
-  // Each row fades unless it is the chosen road user (or nothing is chosen).
+  // Rows other than the chosen road user fade, but only their bars and bracket: the colour is mixed with the
+  // background instead of using opacity, so every label keeps full contrast (WCAG 1.4.3).
+  const faded = user => focus && user !== focus;
+  const shade = (user, col) => (faded(user) ? d3.interpolateRgb(c.band, col)(0.3) : col);
   const row = g.selectAll(".row").data(rows).join("g").attr("class", "row")
-    .attr("transform", (r, i) => `translate(0,${i * rowH})`)
-    .attr("opacity", r => (!focus || r.user === focus ? 1 : 0.3));
+    .attr("transform", (r, i) => `translate(0,${i * rowH})`);
 
   row.append("text")
     .attr("class", r => (!focus || r.user === focus ? "value-label value-label--strong" : "value-label"))
     .attr("x", -8).attr("text-anchor", "end").attr("y", zone + barH / 2).attr("dy", "0.35em").text(r => r.user);
 
   // Bracket over the red part, with the combined share at its end.
-  row.filter(r => r.solo > 0).append("path").attr("fill", "none").attr("stroke", c.focus).attr("stroke-width", 2)
+  row.filter(r => r.solo > 0).append("path").attr("fill", "none").attr("stroke", r => shade(r.user, c.focus)).attr("stroke-width", 2)
     .attr("d", r => `M0,${zone - 2}V${zone - 7}H${x(r.solo)}V${zone - 2}`);
   // A group with no single-vehicle cases (people on foot are always hit by something) gets words, not "0.0%".
-  row.append("text").attr("class", r => (r.solo > 0 ? "value-label value-label--strong value-label--focus" : "value-label"))
+  row.append("text").attr("class", r => (r.solo > 0 && !faded(r.user) ? "value-label value-label--strong value-label--focus" : "value-label"))
     .attr("x", r => (r.solo > 0 ? x(r.solo) + 6 : 0)).attr("y", zone - 9)
     .text(r => (r.solo > 0 ? `${fmtOne(r.solo)}%` : "None: a vehicle is always involved"));
   g.append("text").attr("class", "value-label value-label--focus").attr("x", 0).attr("y", -6).text("No other vehicle");
@@ -95,7 +97,7 @@ function drawCollisions(collisionData) {
   const marks = row.selectAll("rect.seg").data(r => r.segs).join("rect").attr("class", "seg")
     .attr("x", s => x(s.x0)).attr("y", zone).attr("height", barH)
     .attr("width", s => Math.max(0, x(s.pct) - 1))
-    .attr("fill", s => fills[s.group]);
+    .attr("fill", s => shade(s.user, fills[s.group]));
   wireMarks(marks,
     s => `${s.user}: ${s.group} — ${fmtInt(s.n)} admissions, ${fmtOne(s.pct)}% of ${s.user} admissions`,
     s => `<strong>${s.user}</strong>: ${s.group}<br>${fmtInt(s.n)} admissions<br>${fmtOne(s.pct)}% of ${s.user} admissions`);
@@ -103,7 +105,7 @@ function drawCollisions(collisionData) {
   // Percentages inside segments wide enough to hold them (7% or more).
   row.selectAll("text.seg-label").data(r => r.segs.filter(s => s.pct >= 7)).join("text").attr("class", "seg-label")
     .attr("x", s => x(s.x0 + s.pct / 2)).attr("y", zone + barH / 2).attr("dy", "0.35em").attr("text-anchor", "middle")
-    .attr("pointer-events", "none").attr("fill", s => textOn(fills[s.group])).style("font-weight", 600)
+    .attr("pointer-events", "none").attr("fill", s => textOn(shade(s.user, fills[s.group]))).style("font-weight", 600)
     .text(s => `${Math.round(s.pct)}%`);
 
   const foryou = d3.select("#foryou-collisions");

@@ -25,7 +25,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: auto; scroll-padding-top: var(--nav); }
+/* Bottom padding keeps a focused item clear of the fixed Display button (WCAG 2.4.11). */
+html { scroll-behavior: auto; scroll-padding-top: var(--nav); scroll-padding-bottom: 88px; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Work Sans", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.55; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-underline-offset: 3px; }
@@ -72,7 +73,7 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 /* The off-white is close to the white section above it, so a thin line marks where it starts. */
 #remote { background: var(--surface); border-top: 1px solid var(--grey-pale); }
 
-.hero__grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: center; }
 @media (min-width: 900px) { .hero__grid { grid-template-columns: 6fr 5fr; gap: 56px; } }
 .hero__lead { font-size: 1.1875rem; max-width: 46ch; }
 .counter { margin: 8px 0 24px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
@@ -180,8 +181,10 @@ svg [tabindex]:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid 
 /* Chooser, nav chip, "For you" text */
 .chooser { margin: 4px 0 20px; }
 .chooser__q { font-weight: 600; font-size: 1.125rem; margin: 0 0 8px; }
-.chooser__row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; max-width: 640px; }
-@media (max-width: 560px) { .chooser__row { grid-template-columns: repeat(3, 1fr); } }
+/* minmax(0, 1fr) and anywhere-wrapping let the buttons shrink with large text on a 320px screen instead of widening the page. */
+.chooser__row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; max-width: 640px; }
+.chooser__row span { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .chooser__row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .chooser__row button { font: inherit; font-weight: 600; font-size: 0.9375rem; line-height: 1.2; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 6px; padding: 10px 6px; min-height: 96px; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 4px; cursor: pointer; }
 .chooser__row svg { width: 36px; height: 36px; }
 .chooser__row button:hover { background: var(--grey-pale); }
@@ -276,6 +279,19 @@ html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after { transit
 html.a11y-nophotos :is(.hero__photo, .photo) { display: none; }
 html.a11y-nophotos :is(.hero__grid, .why) { grid-template-columns: 1fr; }
 
-/* Bigger buttons and links: controls and stand-alone links at least 44 x 44px (WCAG AAA 2.5.5); links inside sentences are exempt. */
-html.a11y-big :is(button, select, summary) { min-height: 44px; }
-html.a11y-big :is(.wordmark, .nav nav a, .footer__top, .acard__src a) { display: inline-flex; align-items: center; min-height: 44px; }
+/* Bigger buttons and links: every control and stand-alone link at least 48px tall with more padding and slightly larger
+   text, so the change is easy to see and tap (beyond the 44 x 44px of WCAG AAA 2.5.5). Links inside sentences are exempt. */
+html.a11y-big { --nav: 64px; }
+html.a11y-big :is(button, select, summary) { min-height: 48px; }
+html.a11y-big :is(.button, .chip, .tabs [role="tab"], .chooser__all, .a11y__btn, .dash__filters select, .whatif select, .data summary, .narrow summary, .refs summary, .research summary) { font-size: 1.125rem; padding-block: 12px; }
+html.a11y-big :is(.button, .chip, .tabs [role="tab"]) { padding-inline: 22px; }
+html.a11y-big :is(.dash__filters select, .whatif select) { min-height: 52px; }
+html.a11y-big :is(.wordmark, .nav nav a, .footer__top, .acard__src a) { display: inline-flex; align-items: center; min-height: 48px; }
+html.a11y-big .nav nav a { font-size: 1.0625rem; }
+html.a11y-big .chip-menu button, html.a11y-big .a11y__panel label { min-height: 52px; font-size: 1.0625rem; }
+html.a11y-big .chooser__row button { min-height: 112px; font-size: 1rem; }
+html.a11y-big .chooser__row svg { width: 44px; height: 44px; }
+html.a11y-big input[type="checkbox"] { width: 26px; height: 26px; }
+html.a11y-big input[type="range"] { height: 48px; }
+/* Phones: the top bar has no room for larger text, so the chip keeps a fixed 15px size and may wrap onto two lines. */
+@media (max-width: 559px) { .wordmark { font-size: 22px; } .chip-wrap { flex: 0 1 auto; min-width: 0; } .nav nav { flex: 1 1 0; min-width: 76px; } .chip { font-size: 15px !important; padding: 4px 10px !important; white-space: normal; line-height: 1.2; text-align: left; } .chip__you { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }

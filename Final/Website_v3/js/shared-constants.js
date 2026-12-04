@@ -64,7 +64,7 @@ function syncChooser() {
   d3.selectAll(".chooser button[data-user]").attr("aria-pressed", function () { return String(this.dataset.user === selection.user); });
   d3.selectAll(".chooser .chooser__all").attr("aria-pressed", String(selection.user === null));
   d3.selectAll(".chip-menu button").attr("aria-pressed", function () { return String((this.dataset.user || null) === selection.user); });
-  d3.select("#chip-text").text(selection.user ? `You: ${selection.user} · Change` : "Choose how you travel");
+  d3.select("#chip-text").html(selection.user ? `<span class="chip__you">You: </span>${selection.user} · Change` : "Choose how you travel");
 }
 function setUser(user) {
   selection.user = user;
